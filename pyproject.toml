@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiaomi-group-monitor"
+version = "0.1.0"
+description = "Local Xiaomi Group long-term thesis monitor covering price, EV/AI/robotics, Tesla read-throughs, and risk signals."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+xiaomi-monitor = "xiaomi_group_monitor.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+

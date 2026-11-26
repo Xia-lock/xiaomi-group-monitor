@@ -1,0 +1,3373 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "break_before": true,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 26.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-03T09:37:51+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 66.5,
+      "market_date": "Aug 3, 4:08:10 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 63.0,
+      "run_date": "2026-08-03",
+      "run_id": "a25f12fe-fb1c-47f5-bd97-37a01fd69da4",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 63.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 63.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 57.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 10,
+          "ok_latest_only": 2,
+          "missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [
+        "首个历史记录"
+      ],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 53.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-03T09:40:30+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 66.5,
+      "market_date": "Aug 3, 4:08:10 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-03",
+      "run_id": "a7dbc9a1-474e-4c9a-b4b6-1ae58a68bc34",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 63.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 57.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 10,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 53.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-03T09:43:41+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 66.5,
+      "market_date": "Aug 3, 4:08:10 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-03",
+      "run_id": "cbb435d1-4148-41c6-88ae-2037fad223a0",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 63.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 57.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 10,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 53.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-03T22:46:47+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 66.9,
+      "market_date": "Aug 3, 4:08:10 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "b5735f5c-3412-4f16-9515-e440a7fc462a",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 63.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 60.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 10,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 53.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-03T23:02:44+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 66.9,
+      "market_date": "Aug 3, 4:08:10 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "fd6c6c36-02c2-42be-9024-30baec11f83b",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 63.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 60.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 10,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-03T23:08:33+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 67.4,
+      "market_date": "Aug 3, 4:08:10 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "1150a453-192a-4811-aec5-f01b6aeffb1b",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 63.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 63.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-03T23:12:46+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 67.4,
+      "market_date": "Aug 3, 4:08:10 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "88540449-b13a-4056-aa1f-ec081fb87370",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 63.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 63.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-04T12:38:05+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 68.0,
+      "market_date": "Aug 4, 4:08:19 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "d71e913c-625d-4b82-9557-46b0236ff843",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 67.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 63.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-04T12:41:00+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 68.0,
+      "market_date": "Aug 4, 4:08:19 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "93df6cc4-1700-4020-b698-6dabca3f54d2",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 67.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 63.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-04T12:59:45+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 68.0,
+      "market_date": "Aug 4, 4:08:19 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "be2e50a6-8203-4da3-8f18-3f997537d7f3",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 67.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 63.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-04T13:04:17+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 68.0,
+      "market_date": "Aug 4, 4:08:19 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "6db4114a-b0e8-403e-a1f0-0637dd95e524",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 67.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 63.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-04T13:09:17+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 68.0,
+      "market_date": "Aug 4, 4:08:19 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "1defef35-2478-4c00-982d-e269aab05364",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 67.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 63.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-04T13:15:41+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 68.0,
+      "market_date": "Aug 4, 4:08:19 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "e393dc13-9ff3-4be9-8474-87d8abf70a12",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 67.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 63.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-04T13:24:08+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 68.0,
+      "market_date": "Aug 4, 4:08:19 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.96,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-04",
+      "run_id": "c79a4f74-e4a3-4e9e-b90a-eca26de1f9db",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 67.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 63.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 50.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-05T14:24:10+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 66.9,
+      "market_date": "Aug 5, 4:08:59 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 27.64,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-05",
+      "run_id": "0c875956-d9df-49dc-9c6f-f3aa361f7596",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 63.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 60.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "2c43f30051445f28",
+      "confidence": 53.0,
+      "financial_as_of": "2026-05-26",
+      "financial_period": "2026 Q1",
+      "generated_at": "2026-08-07T04:31:10+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 66.9,
+      "market_date": "Aug 7, 11:59:55 AM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "74d1c05e774c5388",
+      "model_version": "legacy-unversioned",
+      "price": 26.72,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 51.0,
+      "run_date": "2026-08-07",
+      "run_id": "bb91031c-c2bc-4ccc-a617-b3de504b9bad",
+      "scoring_basis": "旧版六模块：未保存算法版本",
+      "segment_id": "segment-1",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-1",
+        "long_thesis_score": "segment-1",
+        "risk_score": "segment-1"
+      },
+      "pillars": {
+        "fundamentals": {
+          "available": null,
+          "score": 71.8
+        },
+        "risk": {
+          "available": null,
+          "score": 51.0
+        },
+        "robotics_signal": {
+          "available": null,
+          "score": 94.0
+        },
+        "technology_flow": {
+          "available": null,
+          "score": 63.0
+        },
+        "tesla_readthrough": {
+          "available": null,
+          "score": 60.0
+        },
+        "valuation_window": {
+          "available": null,
+          "score": 35.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 12,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": true,
+      "comparable_group_id": "6646c711e7134478",
+      "confidence": 57.5,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-02T20:07:07+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 64.3,
+      "market_date": "Sep 2, 4:08:05 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "60c20839bef6b2aa",
+      "model_version": "2.0.0",
+      "price": 28.06,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 77.0,
+      "run_date": "2026-09-03",
+      "run_id": "158f996c-495d-45d5-b0a5-1062487fa42d",
+      "scoring_basis": "v2 深度模型：早期评分口径",
+      "segment_id": "segment-2",
+      "version_changed": true,
+      "metric_segment_ids": {
+        "confidence": "segment-2",
+        "long_thesis_score": "segment-2",
+        "risk_score": "segment-2"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": null,
+          "score": 35.0
+        },
+        "core_devices": {
+          "available": null,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": null,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": null,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": null,
+          "score": 72.0
+        },
+        "vla_data_loop": {
+          "available": null,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": null,
+          "score": 39.0
+        },
+        "tesla_v3_readthrough": {
+          "available": null,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 18,
+          "ok_latest_only": 2,
+          "missing": 1,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [
+        "评分版本、权重或校验口径变化",
+        "财务观察期或发布日期变化"
+      ],
+      "change_notes": [
+        "模型版本 legacy-unversioned → 2.0.0"
+      ],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "6646c711e7134478",
+      "confidence": 66.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-02T20:09:17+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 61.7,
+      "market_date": "Sep 2, 4:08:05 PM GMT+8  ·   HKD",
+      "measurement_revision": null,
+      "methodology_key": "60c20839bef6b2aa",
+      "model_version": "2.0.0",
+      "price": 28.06,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-03",
+      "run_id": "b5c31b2a-e48f-4a5e-881c-e07294f48789",
+      "scoring_basis": "v2 深度模型：早期评分口径",
+      "segment_id": "segment-2",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-2",
+        "long_thesis_score": "segment-2",
+        "risk_score": "segment-2"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": null,
+          "score": 9.0
+        },
+        "core_devices": {
+          "available": null,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": null,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": null,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": null,
+          "score": 72.0
+        },
+        "vla_data_loop": {
+          "available": null,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": null,
+          "score": 39.0
+        },
+        "tesla_v3_readthrough": {
+          "available": null,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 18,
+          "ok_fallback": 1,
+          "ok_latest_only": 2,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "6646c711e7134478",
+      "confidence": 81.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-02T20:11:54+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 61.7,
+      "market_date": "2026-09-02",
+      "measurement_revision": null,
+      "methodology_key": "60c20839bef6b2aa",
+      "model_version": "2.0.0",
+      "price": 28.06,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-03",
+      "run_id": "0601c9d5-f0b7-4f87-9024-24f8614873dd",
+      "scoring_basis": "v2 深度模型：早期评分口径",
+      "segment_id": "segment-2",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-2",
+        "long_thesis_score": "segment-2",
+        "risk_score": "segment-2"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": null,
+          "score": 9.0
+        },
+        "core_devices": {
+          "available": null,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": null,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": null,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": null,
+          "score": 72.0
+        },
+        "vla_data_loop": {
+          "available": null,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": null,
+          "score": 39.0
+        },
+        "tesla_v3_readthrough": {
+          "available": null,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 18,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "6646c711e7134478",
+      "confidence": 81.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-02T20:15:24+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 61.1,
+      "market_date": "2026-09-02",
+      "measurement_revision": null,
+      "methodology_key": "60c20839bef6b2aa",
+      "model_version": "2.0.0",
+      "price": 28.06,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-03",
+      "run_id": "eb55b48e-cdb8-4797-9aea-57334fdd37c9",
+      "scoring_basis": "v2 深度模型：早期评分口径",
+      "segment_id": "segment-2",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-2",
+        "long_thesis_score": "segment-2",
+        "risk_score": "segment-2"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": null,
+          "score": 9.0
+        },
+        "core_devices": {
+          "available": null,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": null,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": null,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": null,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": null,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": null,
+          "score": 39.0
+        },
+        "tesla_v3_readthrough": {
+          "available": null,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 18,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "6646c711e7134478",
+      "confidence": 81.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-02T20:18:28+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 61.1,
+      "market_date": "2026-09-02",
+      "measurement_revision": null,
+      "methodology_key": "60c20839bef6b2aa",
+      "model_version": "2.0.0",
+      "price": 28.06,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-03",
+      "run_id": "ffda608d-75c3-400f-b21a-9112b235ed44",
+      "scoring_basis": "v2 深度模型：早期评分口径",
+      "segment_id": "segment-2",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-2",
+        "long_thesis_score": "segment-2",
+        "risk_score": "segment-2"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": null,
+          "score": 9.0
+        },
+        "core_devices": {
+          "available": null,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": null,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": null,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": null,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": null,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": null,
+          "score": 39.0
+        },
+        "tesla_v3_readthrough": {
+          "available": null,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": null,
+        "counts": {
+          "ok": 18,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {}
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": true,
+      "comparable_group_id": "40b4b06054f60827",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-12T04:27:17+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.7,
+      "market_date": "2026-09-11",
+      "measurement_revision": null,
+      "methodology_key": "df95b5a84596a72b",
+      "model_version": "2.1.0",
+      "price": 26.36,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-12",
+      "run_id": "ca1b3e99-842b-4257-a3bc-cd260910b212",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-3",
+      "version_changed": true,
+      "metric_segment_ids": {
+        "confidence": "segment-3",
+        "long_thesis_score": "segment-3",
+        "risk_score": "segment-3"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.4
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-09-11"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-09-11"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Closed: Sep 11, 4:00:00 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [
+        "评分版本、权重或校验口径变化"
+      ],
+      "change_notes": [
+        "模型版本 2.0.0 → 2.1.0"
+      ],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "40b4b06054f60827",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-12T14:05:09+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.7,
+      "market_date": "2026-09-11",
+      "measurement_revision": null,
+      "methodology_key": "df95b5a84596a72b",
+      "model_version": "2.1.0",
+      "price": 26.36,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-12",
+      "run_id": "1dc4bfd1-69d6-48a0-a4b3-3b71bae456d0",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-3",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-3",
+        "long_thesis_score": "segment-3",
+        "risk_score": "segment-3"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.4
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-09-11"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-09-11"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Closed: Sep 11, 4:00:00 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "40b4b06054f60827",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-13T16:38:02+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.7,
+      "market_date": "2026-09-11",
+      "measurement_revision": null,
+      "methodology_key": "df95b5a84596a72b",
+      "model_version": "2.1.0",
+      "price": 26.36,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-14",
+      "run_id": "a7edfef7-e330-4607-9dbb-165f17fc6959",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-3",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-3",
+        "long_thesis_score": "segment-3",
+        "risk_score": "segment-3"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.4
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-09-11"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-09-11"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Closed: Sep 11, 4:00:00 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "40b4b06054f60827",
+      "confidence": 29.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-14T12:22:16+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.7,
+      "market_date": "2026-09-11",
+      "measurement_revision": null,
+      "methodology_key": "df95b5a84596a72b",
+      "model_version": "2.1.0",
+      "price": 26.36,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-14",
+      "run_id": "bdb15139-aa2c-444f-9c1a-0f1ee2d988df",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-3",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-3",
+        "long_thesis_score": "segment-3",
+        "risk_score": "segment-3"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.4
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": false,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "stale",
+            "quote_date": "2026-09-11"
+          },
+          "hstech": {
+            "status": "stale",
+            "quote_date": "2026-09-11"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Closed: Sep 11, 4:00:00 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "40b4b06054f60827",
+      "confidence": 29.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-14T12:27:19+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.7,
+      "market_date": "2026-09-11",
+      "measurement_revision": null,
+      "methodology_key": "df95b5a84596a72b",
+      "model_version": "2.1.0",
+      "price": 26.36,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-14",
+      "run_id": "0d9c5a01-1ee5-4aef-9ac7-60e88281524e",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-3",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-3",
+        "long_thesis_score": "segment-3",
+        "risk_score": "segment-3"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.4
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": false,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "stale",
+            "quote_date": "2026-09-11"
+          },
+          "hstech": {
+            "status": "stale",
+            "quote_date": "2026-09-11"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Closed: Sep 11, 4:00:00 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": true,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-14T12:32:03+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.6,
+      "market_date": "2026-09-14",
+      "measurement_revision": null,
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.1",
+      "price": 27.16,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-14",
+      "run_id": "a639ab82-01cb-4047-9a30-76a44e72166b",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": true,
+      "metric_segment_ids": {
+        "confidence": "segment-4",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 6.2
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-09-14"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-09-14"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Closed: Sep 11, 4:00:00 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [
+        "评分版本、权重或校验口径变化"
+      ],
+      "change_notes": [
+        "模型版本 2.1.0 → 2.1.1"
+      ],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-17T10:30:11+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.7,
+      "market_date": "2026-09-17",
+      "measurement_revision": null,
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.1",
+      "price": 26.14,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-17",
+      "run_id": "159c1929-b219-402d-88b9-6d5378105897",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.4
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-09-17"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-09-17"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Closed: Sep 16, 4:00:01 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-17T10:52:08+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.7,
+      "market_date": "2026-09-17",
+      "measurement_revision": null,
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.1",
+      "price": 26.14,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-17",
+      "run_id": "8abeb48a-04ea-498c-85e4-c9e0c2f7edf3",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.4
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-09-17"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-09-17"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Closed: Sep 16, 4:00:01 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-18T16:35:57+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.8,
+      "market_date": "2026-09-18",
+      "measurement_revision": null,
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.1",
+      "price": 26.4,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-19",
+      "run_id": "90793891-7f45-48af-a19f-aba3e0dd06da",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.9
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-09-18"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-09-18"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Sep 18, 12:34:38 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-18T16:47:44+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.8,
+      "market_date": "2026-09-18",
+      "measurement_revision": null,
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.1",
+      "price": 26.4,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-19",
+      "run_id": "e61459c5-ebd1-4331-8fcb-3010c23bff03",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.9
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-09-18"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-09-18"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Sep 18, 12:44:41 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 0.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-22T16:08:47+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 58.5,
+      "market_date": "2026-09-18",
+      "measurement_revision": null,
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.1",
+      "price": 26.4,
+      "provenance": "sqlite",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-23",
+      "run_id": "7f874208-5458-4140-85b4-ed4148b061c8",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.4
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 62.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 62.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": false,
+        "counts": {
+          "ok_cached": 3,
+          "missing": 1,
+          "optional_missing": 18
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "stale",
+            "quote_date": "2026-09-18"
+          },
+          "hstech": {
+            "status": "stale",
+            "quote_date": "2026-09-11"
+          },
+          "tesla": {
+            "status": "missing",
+            "quote_date": null
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-09-22T16:10:57+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 61.1,
+      "market_date": "2026-09-22",
+      "measurement_revision": null,
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.1",
+      "price": 27.2,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-09-23",
+      "run_id": "4a629aa2-49af-492f-b9f1-766939a25b93",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 11.4
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-09-22"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-09-22"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Closed: Sep 21, 4:00:01 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 65.0,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-10-09T17:13:01+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 61.2,
+      "market_date": "2026-10-09",
+      "measurement_revision": null,
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.2",
+      "price": 25.96,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-10-10",
+      "run_id": "18fc0482-b3bd-4ba4-ae1e-734344bec33f",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": true,
+      "metric_segment_ids": {
+        "confidence": "segment-4",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 11.6
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-10-09"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-10-09"
+          },
+          "tesla": {
+            "status": "unverifiable",
+            "quote_date": "Oct 9, 1:10:29 PM GMT-4  ·   USD"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [
+        "模型版本 2.1.1 → 2.1.2"
+      ],
+      "measurement_break_metrics": [],
+      "measurement_change_notes": [],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 82.5,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-10-10T16:49:32+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 61.2,
+      "market_date": "2026-10-09",
+      "measurement_revision": "google-quote-date-v1",
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.3",
+      "price": 25.96,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-10-11",
+      "run_id": "1727918a-09a0-4bdf-aaab-21307b442e02",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": true,
+      "metric_segment_ids": {
+        "confidence": "segment-4:google-quote-date-v1",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 11.6
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-10-09"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-10-09"
+          },
+          "tesla": {
+            "status": "current",
+            "quote_date": "2026-10-09"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [
+        "模型版本 2.1.2 → 2.1.3"
+      ],
+      "measurement_break_metrics": [
+        "confidence"
+      ],
+      "measurement_change_notes": [
+        "Google报价时间现可规范为交易日期，并保留原文及年份推断依据；覆盖分变化不代表投资判断变化。八因子和风险公式、权重不变。"
+      ],
+      "metric_breaks": [
+        "confidence"
+      ]
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 82.5,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-10-18T16:10:01+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 61.0,
+      "market_date": "2026-10-16",
+      "measurement_revision": "google-quote-date-v1+hk-calendar-2026",
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.3",
+      "price": 26.66,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-10-19",
+      "run_id": "df9cb7ee-eab8-4684-8f79-a97653ba0931",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4:google-quote-date-v1+hk-calendar-2026",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 10.2
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-10-16"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-10-16"
+          },
+          "tesla": {
+            "status": "current",
+            "quote_date": "2026-10-16"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [
+        "confidence"
+      ],
+      "measurement_change_notes": [
+        "10月19日新增官方2026港股交易假日日历及统一完整收盘对齐；仅日期/覆盖判断修正，八因子、风险公式、权重不变，旧分不回算。沿用Google报价日期归一，覆盖分变化不代表投资判断变化。"
+      ],
+      "metric_breaks": [
+        "confidence"
+      ]
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 82.5,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-10-23T08:52:27+00:00",
+      "assessment_as_of": "2026-10-20T16:10:00+08:00",
+      "report_kind": "retrospective_close_review",
+      "long_thesis_score": 60.8,
+      "market_date": "2026-10-20",
+      "measurement_revision": "google-quote-date-v1+hk-calendar-2026",
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.3",
+      "price": 27.06,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-10-23",
+      "run_id": "19be517b-253b-487b-81c0-dac56369c540",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4:google-quote-date-v1+hk-calendar-2026",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.5
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-10-20"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-10-20"
+          },
+          "tesla": {
+            "status": "current",
+            "quote_date": "2026-10-19"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [
+        "confidence"
+      ],
+      "measurement_change_notes": [
+        "10月19日新增官方2026港股交易假日日历及统一完整收盘对齐；仅日期/覆盖判断修正，八因子、风险公式、权重不变，旧分不回算。沿用Google报价日期归一，覆盖分变化不代表投资判断变化。"
+      ],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 82.5,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-10-23T09:51:43+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 60.5,
+      "market_date": "2026-10-23",
+      "measurement_revision": "google-quote-date-v1+hk-calendar-2026",
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.3",
+      "price": 26.8,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 84.0,
+      "run_date": "2026-10-23",
+      "run_id": "dafd3a93-d6d3-4686-9d15-c34a416e8335",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4:google-quote-date-v1+hk-calendar-2026",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 4.7
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 2,
+          "ok_latest_only": 1,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-10-23"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-10-23"
+          },
+          "tesla": {
+            "status": "current",
+            "quote_date": "2026-10-22"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [
+        "confidence"
+      ],
+      "measurement_change_notes": [
+        "10月19日新增官方2026港股交易假日日历及统一完整收盘对齐；仅日期/覆盖判断修正，八因子、风险公式、权重不变，旧分不回算。沿用Google报价日期归一，覆盖分变化不代表投资判断变化。"
+      ],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 87.5,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-11-07T14:15:15+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 63.4,
+      "market_date": "2026-11-06",
+      "measurement_revision": "google-quote-date-v1+hk-calendar-2026",
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.3",
+      "price": 30.38,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 72.0,
+      "run_date": "2026-11-07",
+      "run_id": "0e55555c-f48f-4835-8c1d-18a5ef899b4f",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4:google-quote-date-v1+hk-calendar-2026",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 34.1
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 3,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-11-06"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-11-06"
+          },
+          "tesla": {
+            "status": "current",
+            "quote_date": "2026-11-06"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [
+        "confidence"
+      ],
+      "measurement_change_notes": [
+        "10月19日新增官方2026港股交易假日日历及统一完整收盘对齐；仅日期/覆盖判断修正，八因子、风险公式、权重不变，旧分不回算。沿用Google报价日期归一，覆盖分变化不代表投资判断变化。"
+      ],
+      "metric_breaks": []
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "af7f19aa1e8ef50a",
+      "confidence": 87.5,
+      "financial_as_of": "2026-08-18",
+      "financial_period": "2026 Q2",
+      "generated_at": "2026-11-11T08:59:54+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": 63.2,
+      "market_date": "2026-11-11",
+      "measurement_revision": "google-quote-date-v1+hk-calendar-2026",
+      "methodology_key": "58ca0b5edccb3244",
+      "model_version": "2.1.3",
+      "price": 30.1,
+      "provenance": "dated_json",
+      "reconciled_conflict": false,
+      "risk_score": 72.0,
+      "run_date": "2026-11-11",
+      "run_id": "9d9d9445-652a-410b-b0cd-50a8af46b538",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-4",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-4:google-quote-date-v1+hk-calendar-2026",
+        "long_thesis_score": "segment-4",
+        "risk_score": "segment-4"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 31.9
+        },
+        "core_devices": {
+          "available": true,
+          "score": 57.0
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 81.0
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 77.8
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 68.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 3,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-11-11"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-11-11"
+          },
+          "tesla": {
+            "status": "current",
+            "quote_date": "2026-11-10"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [
+        "confidence"
+      ],
+      "measurement_change_notes": [
+        "10月19日新增官方2026港股交易假日日历及统一完整收盘对齐；仅日期/覆盖判断修正，八因子、风险公式、权重不变，旧分不回算。沿用Google报价日期归一，覆盖分变化不代表投资判断变化。"
+      ],
+      "metric_breaks": []
+    },
+    {
+      "break_before": true,
+      "comparable_group_id": "a6673f76b9c13081",
+      "confidence": 84.3,
+      "financial_as_of": "2026-11-24",
+      "financial_period": "2026 Q3",
+      "generated_at": "2026-11-26T17:35:17+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": null,
+      "market_date": "2026-11-26",
+      "measurement_revision": "google-quote-date-v1+hk-calendar-2026+us-calendar-2026",
+      "methodology_key": "5d36f30ac962e93f",
+      "model_version": "2.1.4",
+      "price": 26.6,
+      "provenance": "current_snapshot",
+      "reconciled_conflict": false,
+      "risk_score": 74.0,
+      "run_date": "2026-11-27",
+      "run_id": "cab603a9-a26c-4c61-a711-5172b019019d",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-5",
+      "version_changed": true,
+      "metric_segment_ids": {
+        "confidence": "segment-5:google-quote-date-v1+hk-calendar-2026+us-calendar-2026",
+        "long_thesis_score": "segment-5",
+        "risk_score": "segment-5"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 7.0
+        },
+        "core_devices": {
+          "available": false,
+          "score": null
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 90.4
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 32.5
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 62.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 16,
+          "ok_fallback": 3,
+          "optional_missing": 3
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-11-26"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-11-26"
+          },
+          "tesla": {
+            "status": "current",
+            "quote_date": "2026-11-25"
+          }
+        }
+      },
+      "break_reasons": [
+        "评分版本、权重或校验口径变化",
+        "财务观察期或发布日期变化"
+      ],
+      "change_notes": [
+        "模型版本 2.1.3 → 2.1.4"
+      ],
+      "measurement_break_metrics": [
+        "confidence"
+      ],
+      "measurement_change_notes": [
+        "Q3财务期升级；亏损改用明确前一季对照。风险分仅校验其实际使用的字段，其他模块缺失不再连带隐藏风险分；加分/罚分数值与八权重未改。美股2026假日及半日收盘核验单列。旧评分不回算。"
+      ],
+      "metric_breaks": [
+        "confidence"
+      ]
+    }
+  ]
+}

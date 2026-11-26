@@ -1,0 +1,141 @@
+{
+  "as_of": "2026-11-27",
+  "evidence_ladder": [
+    "announcement_or_demo",
+    "open_model_or_reproducible_benchmark",
+    "factory_pilot_with_task_metrics",
+    "repeatable_multi-site_deployment",
+    "external_revenue_and_unit_economics"
+  ],
+  "hstech_benchmark": {
+    "note": "Use the ETF only when the index history is unavailable; label proxy use explicitly.",
+    "primary_symbol": "^HSTECH",
+    "proxy_name": "CSOP Hang Seng TECH Index ETF",
+    "proxy_symbol": "3033.HK"
+  },
+  "invalidation_thresholds": {
+    "aiot_device_yoy_pct": 10.0,
+    "hstech_drawdown_pct": 30.0,
+    "robotics_no_product_evidence_days": 180,
+    "smart_ev_segment_gross_margin_pct": 16.0,
+    "smart_ev_segment_operating_loss_rmb_billion": 3.5,
+    "smartphone_gross_margin_pct": 8.0
+  },
+  "purpose": "Xiaomi deep-investment and monitoring model; research and risk reference only",
+  "score_history_metadata": {
+    "measurement_break_metrics": [
+      "confidence"
+    ],
+    "measurement_change_notes": [
+      "Q3财务期升级；亏损改用明确前一季对照。风险分仅校验其实际使用的字段，其他模块缺失不再连带隐藏风险分；加分/罚分数值与八权重未改。美股2026假日及半日收盘核验单列。旧评分不回算。"
+    ],
+    "measurement_revision": "google-quote-date-v1+hk-calendar-2026+us-calendar-2026"
+  },
+  "tesla_optimus_v3": {
+    "as_of": "2026-11-27",
+    "milestones": [
+      {
+        "evidence": "Tesla 2025 Q4 update described Gen 3 as its first design intended for mass production.",
+        "id": "production_design_declared",
+        "label": "量产设计定位",
+        "met": true
+      },
+      {
+        "evidence": "Q3 2026 update discloses Optimus production-quality manufacturing, but does not identify a final Gen 3 reveal or full V3 specifications.",
+        "id": "public_final_v3_unveil",
+        "label": "正式公开 V3 整机",
+        "met": false
+      },
+      {
+        "evidence": "Tesla Q2 2026 update states that first-generation Optimus lines are being installed in Fremont.",
+        "id": "production_line_installing",
+        "label": "生产线安装",
+        "met": true
+      },
+      {
+        "evidence": "Production began in Fremont and California is Early Ramp in Q3. The original model gate also requires disclosed quantity or cadence; neither was provided, so this conjunctive gate remains unmet.",
+        "id": "initial_production_started",
+        "label": "初产启动且披露数量/节拍",
+        "met": false
+      },
+      {
+        "evidence": "Q3 update does not disclose comparable Gen 3 task success rate, uptime, intervention rate or labor substitution data.",
+        "id": "repeatable_factory_tasks",
+        "label": "可重复工厂任务",
+        "met": false
+      },
+      {
+        "evidence": "No external shipment, price, service revenue or gross-margin disclosure.",
+        "id": "external_customer_deployment",
+        "label": "外部客户部署",
+        "met": false
+      }
+    ],
+    "official_sources": [
+      "https://ir.tesla.com/_flysystem/s3/sec/000162828026003837/tsla-20260128-gen.pdf",
+      "https://ir.tesla.com/_flysystem/s3/sec/000162828026049213/tsla-20260722-gen.pdf",
+      "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments",
+      "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+      "https://www.sec.gov/Archives/edgar/data/1318605/000110465926120263/tm267596d8_defa14a.htm",
+      "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf"
+    ],
+    "official_stage": "early_manufacturing_ramp_unquantified",
+    "official_status_cn": "截至11月27日凌晨，原量产设计与产线安装闸门仍已核验；新增软件、演示和股东会预告不等于正式V3整机发布、量产节拍或外部付费交付。保持原六项门槛，细节见本期事件。"
+  },
+  "valuation": {
+    "cash_resources_rmb_billion": 196.9,
+    "diluted_shares_billion": 26.178124,
+    "fx_fallback_hkd_per_rmb": 1.08,
+    "method": "quarterly revenue run-rate SOTP",
+    "scenarios": {
+      "base": {
+        "capital_resource_haircut": 0.65,
+        "multiples": {
+          "ai_other": 5.0,
+          "internet_services": 5.0,
+          "iot_lifestyle": 0.9,
+          "smart_ev": 2.5,
+          "smartphones": 0.8
+        }
+      },
+      "bear": {
+        "capital_resource_haircut": 0.5,
+        "multiples": {
+          "ai_other": 2.0,
+          "internet_services": 3.8,
+          "iot_lifestyle": 0.65,
+          "smart_ev": 1.5,
+          "smartphones": 0.55
+        }
+      },
+      "bull": {
+        "capital_resource_haircut": 0.8,
+        "multiples": {
+          "ai_other": 9.0,
+          "internet_services": 6.3,
+          "iot_lifestyle": 1.15,
+          "smart_ev": 3.7,
+          "smartphones": 1.05
+        }
+      }
+    },
+    "total_borrowings_rmb_billion": 45.453711,
+    "warnings": [
+      "This is a sensitivity framework, not a target price.",
+      "Quarterly annualization ignores seasonality.",
+      "AI and other initiatives revenue is bundled and must not be treated as pure cloud or model revenue.",
+      "Cash resources include deposits and financial investments; scenario haircuts are deliberately explicit."
+    ]
+  },
+  "version": "2.1.4",
+  "weights": {
+    "ai_cloud_models": 0.14,
+    "core_devices": 0.18,
+    "ecosystem_aiot": 0.14,
+    "ev_manufacturing": 0.18,
+    "hstech_cycle": 0.1,
+    "supply_chain": 0.06,
+    "tesla_v3_readthrough": 0.06,
+    "vla_data_loop": 0.14
+  }
+}

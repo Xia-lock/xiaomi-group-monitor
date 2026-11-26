@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>小米集团深度投资与监测模型</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">01810.HK · HSTECH Cycle · Optimus V3 · VLA</p>
+        <h1>小米集团深度投资与监测模型</h1>
+      </div>
+      <div class="actions">
+        <button class="button button-secondary" id="export-share" type="button">导出离线分享版</button>
+        <a class="button button-secondary" id="reportLink" href="/api/report" target="_blank" rel="noreferrer">Markdown 报告</a>
+        <button class="button" id="refreshButton" type="button">刷新数据</button>
+        <span class="refresh-status" id="refreshStatus">可手动刷新</span>
+      </div>
+    </header>
+    <p class="share-export-note" id="export-share-status" role="status" aria-live="polite"></p>
+
+    <main class="shell">
+      <section class="summary-band" aria-label="核心状态">
+        <div class="summary-copy">
+          <div class="status-line">
+            <span id="runDate">读取中</span>
+            <span id="generatedAt"></span>
+          </div>
+          <p class="score-history-break-note" id="assessmentNotice" role="note" hidden></p>
+          <h2 id="stance">正在加载最新监测结果</h2>
+          <p id="oneLine">
+            把恒科周期、手机与手表入口、汽车制造、AIoT、云/大模型、VLA 数据闭环和供应链兑现放在同一张证据表里。
+          </p>
+        </div>
+        <div class="score-grid">
+          <article class="score-card">
+            <span>长期逻辑</span>
+            <strong id="longScore">-</strong>
+            <div class="meter"><i id="longMeter"></i></div>
+          </article>
+          <article class="score-card">
+            <span>风险观察分</span>
+            <strong id="riskScore">-</strong>
+            <div class="meter meter-risk"><i id="riskMeter"></i></div>
+          </article>
+          <article class="score-card">
+            <span>数据覆盖分</span>
+            <strong id="confidenceScore">-</strong>
+            <div class="meter meter-confidence"><i id="confidenceMeter"></i></div>
+          </article>
+        </div>
+        <p class="score-definition" id="scoreDefinition">三项均为 0–100 的规则评分。风险观察分越高表示待关注因素越多；数据覆盖分反映来源可用程度，均不代表涨跌概率或统计置信度。</p>
+        <div class="model-coverage" id="modelCoverage"></div>
+      </section>
+
+      <section class="panel" id="referenceComparison" aria-label="本次与上次参数对照" hidden>
+        <div class="panel-head compact"><div><h2>本次与上次：参考值怎么变了？</h2></div>
+          <div class="score-history-controls"><label>参数分类<select id="referenceGroup" aria-label="参数分类"></select></label></div></div>
+        <p class="panel-note" id="referenceScope"></p>
+        <div class="score-history-table-wrap"><table class="valuation-table"><thead><tr><th>指标</th><th id="referencePrevious">上次</th><th id="referenceCurrent">本次</th><th>变化</th><th>观察口径</th></tr></thead><tbody id="referenceRows"></tbody></table></div>
+      </section>
+      <section class="panel score-history-panel" aria-label="历次查询评分走势">
+        <div class="panel-head compact">
+          <div><p class="eyebrow">Score History</p><h2>历次评分 · 小米与恒科联动</h2></div>
+          <div class="score-history-controls" id="scoreHistoryControls">
+            <label>时间范围<select id="scoreHistoryRange"><option value="30">最近30天</option><option value="all">全部时间</option></select></label>
+            <label>比较口径<select id="scoreHistoryBasis"><option value="comparable">当前可比口径</option><option value="all">全部口径</option></select></label>
+            <label>查询频率<select id="scoreHistoryFrequency"><option value="daily">每日末次</option><option value="all">全部查询</option></select></label>
+          </div>
+        </div>
+        <p class="panel-note" id="scoreHistoryScope">正在读取历史评分</p>
+        <div class="score-history-metrics" id="scoreHistoryMetrics"></div>
+        <div class="score-history-legend" aria-label="评分含义">
+          <span class="score-history-legend-thesis">长期逻辑：高表示证据较强</span>
+          <span class="score-history-legend-risk">风险观察：高表示压力较大</span>
+          <span class="score-history-legend-coverage">数据覆盖：可用程度，非上涨信心</span>
+          <span class="comparison-legend-xiaomi">小米收盘：下轨基准100</span>
+          <span class="comparison-legend-hstech" id="comparisonBenchmarkLegend">恒科：下轨基准100</span>
+        </div>
+        <div class="comparison-summary" id="comparisonSummary" hidden></div>
+        <div class="score-history-chart" id="scoreHistoryChart"></div>
+        <p class="panel-note" id="scoreHistoryChartNote"></p>
+        <div id="comparisonPanel" hidden>
+          <p class="comparison-readout" id="comparisonReadout" aria-live="polite"></p>
+          <div class="comparison-event-controls"><label for="comparisonEventSelection">新闻与模型调整</label><select id="comparisonEventSelection"><option value="">选择时间标记查看依据</option></select><span id="comparisonEventCount"></span></div>
+          <div class="comparison-event-detail" id="comparisonEventDetail" aria-live="polite"></div>
+          <details class="evidence-details"><summary>联动口径、价格来源与收盘数据</summary><div id="comparisonEvidence"></div><div class="score-history-table-wrap"><table class="valuation-table"><thead><tr><th>收盘日期</th><th>小米 HKD</th><th id="comparisonBenchmarkUnit">恒科 点</th><th>小米 基准100</th><th>恒科 基准100</th></tr></thead><tbody id="comparisonMarketRows"></tbody></table></div></details>
+        </div>
+        <div class="score-history-picker" id="scoreHistoryPicker">
+          <label for="scoreHistorySelection">查看一次查询</label><select id="scoreHistorySelection" aria-label="选择查询时间查看评分详情"></select>
+          <button class="tab" id="scoreHistoryPrevious" type="button" aria-label="查看上一次显示的查询">上一次</button>
+          <button class="tab" id="scoreHistoryNext" type="button" aria-label="查看下一次显示的查询">下一次</button>
+        </div>
+        <div class="score-history-detail" id="scoreHistoryDetail" aria-live="polite"></div>
+        <details class="evidence-details" id="scoreHistoryTableDetails"><summary id="scoreHistoryTableSummary">查看本窗口查询记录</summary><div class="score-history-table-wrap"><table class="valuation-table score-history-table"><thead><tr><th>查询时间（北京时间）</th><th>长期逻辑</th><th>风险观察</th><th>数据覆盖</th><th>版本 / 财务期</th><th>比较状态</th></tr></thead><tbody id="scoreHistoryRows"></tbody></table></div></details>
+        <details class="evidence-details" id="scoreHistoryMethodDetails"><summary>评分历史的来源与比较规则</summary><div class="score-history-method" id="scoreHistoryMethod"></div></details>
+      </section>
+
+      <section class="panel outlook-panel" aria-label="今日与未来走势">
+        <div class="panel-head compact">
+          <div><p class="eyebrow">Today & Outlook</p><h2>今日走势与未来观察</h2></div>
+          <span class="pill" id="outlookAsOf">等待更新</span>
+        </div>
+        <p class="outlook-summary" id="outlookSummary"></p>
+        <div class="today-head"><h3 id="todayLabel">最近交易日</h3><span id="todayPhase"></span></div>
+        <div class="today-grid" id="todayFacts"></div>
+        <div class="horizon-grid" id="horizonCards"></div>
+        <div class="outlook-limitations" id="outlookLimitations"></div>
+      </section>
+
+      <section class="panel reviewed-panel" aria-label="已审阅的重要事件">
+        <div class="panel-head compact"><div><p class="eyebrow">Reviewed Evidence</p><h2>近期事件与投资影响</h2></div><span class="pill" id="reviewedAt">等待核验</span></div>
+        <p class="panel-note">下列记录区分公司披露、媒体报道和待核验事项。日期以记录注明的事件或报道时间为准，观察期另行注明。</p>
+        <p class="panel-note" id="refreshReviewSummary" hidden></p>
+        <div id="refreshAnalysis" hidden></div>
+        <div class="reviewed-events" id="recentReviewedEvents"></div>
+        <details class="evidence-details" id="historicalReviewedDetails"><summary id="historicalReviewedSummary">历史依据</summary><div class="reviewed-events" id="historicalReviewedEvents"></div></details>
+        <details class="evidence-details" id="metricNotesDetails"><summary>指标口径与证据边界</summary><div class="metric-notes" id="reviewedMetricNotes"></div></details>
+      </section>
+
+      <section class="market-strip" aria-label="行情">
+        <article class="quote-panel" id="xiaomiQuote"></article>
+        <article class="quote-panel" id="hstechQuote"></article>
+        <article class="quote-panel" id="teslaQuote"></article>
+      </section>
+
+      <section class="panel history-panel" aria-label="小米与恒科历史走势">
+        <div class="panel-head compact">
+          <div><p class="eyebrow">Aligned Price History</p><h2>小米与恒科：同日起点的价格走势</h2></div>
+          <div class="tabs" id="historyTabs" role="group" aria-label="历史图观察窗口">
+            <button class="tab" data-sessions="20" aria-pressed="false" type="button">20 交易日</button>
+            <button class="tab is-active" data-sessions="60" aria-pressed="true" type="button">60 交易日</button>
+            <button class="tab" data-sessions="120" aria-pressed="false" type="button">120 交易日</button>
+          </div>
+        </div>
+        <div class="chart-legend"><span class="legend-xiaomi">小米</span><span class="legend-hstech" id="benchmarkLegend">恒生科技指数</span><span id="chartRange"></span></div>
+        <div id="historyChart" class="history-chart" aria-live="polite"></div>
+        <div class="chart-readout" id="chartReadout" aria-live="polite"></div>
+        <div class="chart-return-grid" id="chartReturns"></div>
+        <p class="panel-note" id="historyDefinition"></p>
+        <details class="evidence-details"><summary>查看本窗口数据与来源</summary><p class="panel-note" id="historySources"></p><div class="history-table-wrap"><table class="valuation-table"><thead><tr><th>日期</th><th>小米收盘 HKD</th><th id="benchmarkTableHeading">恒科收盘 点</th><th>小米基准值</th><th>恒科基准值</th></tr></thead><tbody id="historyRows"></tbody></table></div></details>
+      </section>
+
+      <section class="insight-grid outlook-detail-grid" aria-label="未来情景与技术位置">
+        <article class="panel"><p class="eyebrow">Conditional Scenarios</p><h2>未来走势的条件与验证</h2><div class="scenario-list" id="scenarioList"></div></article>
+        <article class="panel"><p class="eyebrow">Technical Position</p><h2>趋势位置与观察区间</h2><div class="facts facts-grid" id="technicalFacts"></div><p class="panel-note">均线、RSI 和 ATR 由历史行情计算；支撑与阻力为历史区间极值，仅用作后续验证参考。</p></article>
+      </section>
+
+      <section class="insight-grid" aria-label="周期与估值">
+        <article class="panel">
+          <p class="eyebrow">HSTECH Cycle</p>
+          <h2>恒科周期与相对强弱</h2>
+          <div class="cycle-state" id="cycleState"></div>
+          <div class="facts facts-grid" id="cycleFacts"></div>
+        </article>
+        <article class="panel">
+          <p class="eyebrow">SOTP Sensitivity</p>
+          <h2>估值情景（不是目标价）</h2>
+          <div class="valuation-table-wrap">
+            <table class="valuation-table">
+              <thead><tr><th>情景</th><th>每股HKD</th><th>相对现价</th><th>权益值RMB bn</th></tr></thead>
+              <tbody id="valuationRows"></tbody>
+            </table>
+          </div>
+          <p class="panel-note" id="valuationNote"></p>
+          <div class="valuation-warnings" id="valuationWarnings"></div>
+          <details class="evidence-details"><summary>估值假设、收入对账与计算边界</summary><div id="valuationAssumptions"></div></details>
+        </article>
+      </section>
+
+      <section class="panel a-share-panel" id="aSharePanel" aria-label="A股观察池">
+        <div class="panel-head compact">
+          <div>
+            <p class="eyebrow">A-Share Watchlist</p>
+            <h2>持仓观察池</h2>
+          </div>
+        </div>
+        <div class="a-share-grid" id="aShareCards"></div>
+      </section>
+
+      <section class="dashboard-grid">
+        <div class="main-column">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">Evidence-weighted Model</p>
+                <h2>八因子验证框架</h2>
+              </div>
+              <canvas id="moduleCanvas" width="620" height="228" aria-label="模块评分图"></canvas>
+            </div>
+            <div class="module-list" id="moduleList"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head compact">
+              <div>
+                <p class="eyebrow">Narrative to Earnings</p>
+                <h2>全栈叙事证据链</h2>
+              </div>
+            </div>
+            <div class="narrative-grid" id="narrativeChain"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head compact">
+              <div>
+                <p class="eyebrow">Tesla Benchmark</p>
+                <h2>Optimus V3 兑现阶梯</h2>
+              </div>
+              <span class="pill pill-warning" id="v3Score">读取中</span>
+            </div>
+            <p class="panel-note" id="v3Status"></p>
+            <div class="milestone-list" id="v3Milestones"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head compact">
+              <div>
+                <p class="eyebrow">Catalysts</p>
+                <h2>新闻与信号</h2>
+              </div>
+              <div class="tabs" id="newsTabs">
+                <button class="tab is-active" data-filter="all" type="button">全部</button>
+                <button class="tab" data-filter="xiaomi" type="button">小米</button>
+                <button class="tab" data-filter="tesla" type="button">特斯拉</button>
+                <button class="tab" data-filter="flow" type="button">技术扩散</button>
+                <button class="tab" data-filter="risk" type="button">风险</button>
+              </div>
+            </div>
+            <div class="news-list" id="newsList"></div>
+          </section>
+        </div>
+
+        <aside class="side-column">
+          <section class="panel">
+            <p class="eyebrow">Confirm / Watch / Gap</p>
+            <h2>本期监测信号</h2>
+            <div class="alert-list" id="alertList"></div>
+          </section>
+
+          <section class="panel">
+            <p class="eyebrow">Financial Snapshot</p>
+            <h2>基本盘</h2>
+            <div class="facts" id="financialFacts"></div>
+          </section>
+
+          <section class="panel">
+            <p class="eyebrow">Open Source</p>
+            <h2>机器人仓库</h2>
+            <div class="repo-list" id="repoList"></div>
+          </section>
+
+          <section class="panel">
+            <p class="eyebrow">Data Quality</p>
+            <h2>数据源状态</h2>
+            <div class="source-summary" id="sourceSummary"></div>
+            <div class="source-list" id="sourceList"></div>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/comparison.js"></script>
+    <script src="/app.js"></script>
+    <script src="/share-export.js"></script>
+  </body>
+</html>
