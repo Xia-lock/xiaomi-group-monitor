@@ -47,6 +47,15 @@ class OutlookProgressTests(unittest.TestCase):
             self.assertNotIn("首批澎程交付已有媒体报道", text)
         self.assertIn("实际交付", result["horizons"][2]["upside_trigger"])
 
+    def test_latest_month_is_shown_without_inventing_growth_between_lower_bounds(self):
+        data=snapshot([event("xiaomi_october_2026_deliveries", "2026-11-01"),event("xiaomi_november_2026_deliveries", "2026-12-01")])
+        data["generated_at"]="2026-12-03T07:00:00+00:00"
+        result=build_outlook(data)
+        text=result["horizons"][2]["assessment"]
+        self.assertIn("11月全系汽车交付超过5万辆",text)
+        self.assertIn("不能据此断言环比增长",text)
+        self.assertNotIn("高于9月披露",text)
+
     def test_order_only_evidence_does_not_invent_monthly_deliveries(self):
         result = build_outlook(snapshot([event("xiaomi_pengcheng_first_month_orders", "2026-10-07")]))
         self.assertIn("锁单超过7万辆", result["summary"])

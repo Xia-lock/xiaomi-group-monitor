@@ -140,7 +140,10 @@ def build_outlook(snapshot: dict[str, Any]) -> dict[str, Any]:
     first_delivery = observed_event("xiaomi_pengcheng_first_customer_deliveries")
     operating_progress = []
     october_deliveries = observed_event("xiaomi_october_2026_deliveries")
-    if october_deliveries:
+    november_deliveries = observed_event("xiaomi_november_2026_deliveries")
+    if november_deliveries:
+        operating_progress.append("11月全系汽车交付超过5万辆（公司披露，经媒体转引）；10月也只披露超过5万辆，两者都是下界，不能据此断言环比增长或推算精确增速。")
+    elif october_deliveries:
         operating_progress.append("10月全系汽车交付超过5万辆（公司披露，经媒体转引），高于9月披露的4万辆门槛；两项都是下界，不能据此计算精确环比或利润。")
     elif september_deliveries:
         operating_progress.append("公司口径9月汽车交付超过4万辆，其中澎程超过1万辆。")

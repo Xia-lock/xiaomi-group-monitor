@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-03",
   "evidence_ladder": [
     "announcement_or_demo",
     "open_model_or_reproducible_benchmark",
@@ -32,7 +32,7 @@
     "measurement_revision": "google-quote-date-v1+hk-calendar-2026+us-calendar-2026"
   },
   "tesla_optimus_v3": {
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-03",
     "milestones": [
       {
         "evidence": "Tesla 2025 Q4 update described Gen 3 as its first design intended for mass production.",
@@ -80,7 +80,7 @@
       "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf"
     ],
     "official_stage": "early_manufacturing_ramp_unquantified",
-    "official_status_cn": "截至11月27日凌晨，原量产设计与产线安装闸门仍已核验；新增软件、演示和股东会预告不等于正式V3整机发布、量产节拍或外部付费交付。保持原六项门槛，细节见本期事件。"
+    "official_status_cn": "截至12/3香港盘中，量产设计和产线安装保持原2/6已核门槛；美国12/3股东会对应香港12/4，尚未举行，不把会议预期当正式V3发布或商业交付。"
   },
   "valuation": {
     "cash_resources_rmb_billion": 196.9,

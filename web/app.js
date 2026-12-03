@@ -469,6 +469,8 @@ function renderReviewedEvents(evidence) {
     original_wire_reporting_syndicated: "通讯社署名稿转载", financial_media_company_announcement_summary: "财经媒体公告摘要", market_data_vendor: "行情供应商", market_data_provider: "行情数据提供商", financial_market_close_reporting: "财经收市报道",
   };
   const verificationLabels = {
+    media_body_read_company_statement_attributed: "媒体正文已读 · 明确转述公司公告",
+    media_body_read_official_search_index_crosscheck: "媒体正文已读 · 官网检索记录交叉核对",
     issuer_document_mirror_read: "发行人文件公开镜像已读",
     official_page_body_read: "官方页面正文已读",
     report_body_read_official_document_pending: "报道正文已读 · 原公告待取得",

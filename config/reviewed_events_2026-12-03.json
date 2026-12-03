@@ -1,0 +1,4202 @@
+{
+  "reviewed_at": "2026-12-03T07:26:45+00:00",
+  "financial_period": "2026 Q3",
+  "baseline_reviewed_at": "2026-09-12",
+  "previous_reviewed_at": "2026-11-26T17:35:17+00:00",
+  "metric_notes": {
+    "ai_investment_plan": "原8.7十亿美元计划可追溯到媒体报道的三年人民币600亿元折算；本轮未在Q2公告核验该计划。优先保留原币、计划期和管理层来源，不记为已投入。",
+    "ai_other_revenue": "2026Q3汽车/AI等分部其他相关收入12亿元，含AI与汽车售后；不是独立MiMo收入。",
+    "buyback_baseline": "HKD11.7bn累计回购截至2026-08-13，不能把reviewed_at更新为累计统计截止日。",
+    "cash_resources": "2026Q3现金资源1969亿元包含现金、定存及投资；不是可分配净现金，SOTP沿用折扣后减全额借款。",
+    "cloud": "MiMo账务OpenAPI支持区分实付与赠金；未取得全平台实付收入、企业客户留存或推理毛利。",
+    "event_market_attribution": "12/3盘中更新，评分采用12/2完整收盘：小米24.92港元、恒科3540.35点；较11/26分别-6.32%、+3.60%，小米相对-9.91个百分点。完整综合分继续暂停；风险74、覆盖82.8。",
+    "financial_freshness": "最近正式财报仍为11/24披露的2026Q3；同口径高端手机自身销量占比缺失，完整综合分继续暂停。",
+    "latest_hstech_close": "11/26至12/2，小米-6.32%、恒科+3.60%，相对表现-9.91个百分点；恒科20/50/200日线3739.70/3942.48/4592.82。评分周期为深度收缩。同区间相对收益不是对新闻或流动性贡献的因果分解。",
+    "latest_xiaomi_close": "12/2小米开25.34、高25.74、低24.78、收24.92，收盘距26.50为-1.58港元。20/50/200日均线28.41/26.96/28.73单独列示。失守后反弹、重新站稳与持续抬升是不同阶段；不把一次反抽当反转。",
+    "mimo_tokens": "10.5T：OpenRouter，2026-07-20至2026-07-26，公司公告转述；不代表本周、所有平台、付费token、收入或利润。",
+    "mimo_v26_release": "9月22日官方确认V2.6发布，阶段从训练推进至产品可用；不回写9月17日历史，不因发布上调未披露的收入或利润。",
+    "robot_factory_success": "原螺母工位98%和其他两工位90%不移植到新任务；11月出现另一工站8小时作业试验，仍缺多班次/跨厂复验。",
+    "september_deliveries": "公司口径9月交付>4万、澎程>1万，均为下界；首销月锁单>7万涵盖9/7–10/7。不可据此计算精确交付转化率或车型占比。",
+    "share_count": "2026 Q3加权平均摊薄股数26.178124十亿股；用于情景每股换算，不是即时总股本。",
+    "smartphone_shipments": "Omdia 10/29：三季度3,070万部，同比−29%。这是外部sell-in，和公司Q2出货3,120万部、同比−26.5%分列。",
+    "tesla_v3_status": "截至12/3香港盘中，量产设计和产线安装保持原2/6已核门槛；美国12/3股东会对应香港12/4，尚未举行，不把会议预期当正式V3发布或商业交付。",
+    "vla_data": "10万/1万小时分属XR-1不同阶段。新世界模型论文、流程分析数、工站8小时和公寓半小时不是新增训练小时数。",
+    "wearable_rank": "全球第二为腕带综合类别，包括basic bands/basic watches/smartwatches；不是智能手表单独第二。",
+    "q2_financial_raw": {
+      "adjusted_net_profit": 6219.1,
+      "adjusted_net_profit_yoy_pct": -42.6,
+      "capex": 3620.5,
+      "cash_and_equivalents": 37252.4,
+      "cash_resources_rounded": 219300,
+      "ev_segment_other_related_revenue_including_ai_rounded": 1000,
+      "gross_profit": 21608.9,
+      "group_gross_margin_pct": 19.8,
+      "internet_services_gross_margin_pct": 76.8,
+      "internet_services_revenue": 9043.7,
+      "iot_lifestyle_gross_margin_pct": 20.1,
+      "iot_lifestyle_revenue": 31278,
+      "net_operating_cash_flow": 3842.2,
+      "observed_period_end": "2026-06-30",
+      "published_at": "2026-08-18",
+      "q2_weighted_average_diluted_shares_billion": 26.508777,
+      "rd_expense": 9231.3,
+      "revenue": 108921.6,
+      "revenue_yoy_pct": -6.1,
+      "smart_ev_ai_new_initiatives_gross_margin_pct": 19.2,
+      "smart_ev_ai_new_initiatives_operating_loss_rounded": 2600,
+      "smart_ev_ai_new_initiatives_revenue": 24895.8,
+      "smart_ev_deliveries_units": 104199,
+      "smart_ev_deliveries_yoy_pct": 28.2,
+      "smart_ev_revenue_rounded": 23900,
+      "smartphone_asp_rmb": 1351,
+      "smartphone_asp_yoy_pct": 25.9,
+      "smartphone_gross_margin_pct": 8.5,
+      "smartphone_revenue": 42118.7,
+      "smartphone_shipments_million": 31.2,
+      "smartphone_shipments_yoy_pct": -26.5,
+      "total_borrowings": 39276.762,
+      "units": "RMB million except explicitly named counts, percentages and shares",
+      "source_url": "https://ir.mi.com/static-files/4a85fc36-8a6d-4c24-b45b-b18d5d162e6c"
+    },
+    "august_auto_retail": {
+      "measure": "domestic_nev_passenger_retail",
+      "note": "不要并入公司交付序列计算同比；需先统一口径。",
+      "observed_month": "2026-08",
+      "verification_status": "official_document_read",
+      "xiaomi_units": 30153,
+      "source_url": "https://www.cada.cn/Trends/info_91_10566.html"
+    }
+  },
+  "refresh_review": {
+    "checked_at": "2026-12-03T07:26:45+00:00",
+    "window": "2026-11-26/2026-12-02",
+    "window_label": "12/3盘中查询；12/2完整收盘评分",
+    "comparison_date": "2026-11-26",
+    "recent_events_since": "2026-11-27",
+    "mode": "current_close_review",
+    "summary": "12/3盘中更新，评分采用12/2完整收盘：小米24.92港元、恒科3540.35点；较11/26分别-6.32%、+3.60%，小米相对-9.91个百分点。完整综合分继续暂停；风险74、覆盖82.8。",
+    "comparison": {
+      "from": "2026-11-26",
+      "to": "2026-12-02",
+      "xiaomi_return_pct": -6.315789473684208,
+      "hstech_return_pct": 3.5983706816332894,
+      "relative_return_pp": -9.914160155317497,
+      "method": "同区间简单收盘收益差，不含分红；盘中另列"
+    },
+    "limitations": [
+      "本次生成时港股尚未收盘，模型使用12/2完整收盘；12/3盘中数据单列并保留报价时间，不冒充收盘。",
+      "Q3缺少同口径高端手机自身销量占比，完整综合分暂停；权重不重新分配，旧分不回算。",
+      "指标同步不证明预测能力；价格目标情景不是命中率或收益保证。",
+      "本轮为限定经营增量核验，未找到某项新增证据不等于确认期间没有事件。",
+      "交付和汽车调价未直接读取原始微博/公众号帖子，保留为媒体转述公司信息。",
+      "11月公司交付仅下界；本轮未取得可与10月精确对比的11月行业零售、批发和车型明细。",
+      "没有取得本期新增财务数、同口径Q3高端手机销量占比、提价后销量或实际毛利；相关模型数值不变。",
+      "12/2为本轮已读取的最近官方日回购表；未声称完整覆盖所有11/27–12/3资本变动，12/3尚未收盘。",
+      "公开文本仅研究事实及模型边界，不包含私人持仓、成本、账户或交易计划。",
+      "研究截止香港12/3 15:19:14，尚无香港当天完整收盘；本文件不生成行情或交易指令。",
+      "本轮只写研究增量，未修改配置、评分或旧历史。缺失收入、客户、台数保留null。",
+      "官方发布真实性不等于独立性能验收；代码提交、合成数据交付、真实车辆部署及外部付费必须区分。",
+      "世界模型11/1旧论文未当11/27新论文；Studio11/26补录未当12/3发生。",
+      "EMAG监管原站条目未直接检出，使用监管署名转载与Reuters交叉证据，不写已批准或交割。",
+      "部分网页经Jina超时后以网页工具/直接HTML读取；HuggingFace目录访问失败。SEC附加材料图片附件未逐图核验。",
+      "CFM与TrendForce是供应商/机构报价及预测，不是小米采购合同；不能凭现货跌价直接上调利润或评分。"
+    ],
+    "analysis_sections": [
+      {
+        "title": "12/3盘中观察：不进入本次收盘评分",
+        "body": "延迟报价：小米2026-12-03T14:57:07+08:00为24.58港元，较前收-1.36%，盘中低24.18；恒科2026-12-03T14:57:08+08:00为3522.99点，较前收-0.49%。行情抓取时间不同于报价时间。按这次小米延迟报价到15港元仍需变化-38.97%；本次评分和同区间收益继续使用12/2收盘。"
+      },
+      {
+        "title": "价格向15港元靠近，仍有较大距离",
+        "body": "12/3盘中更新，评分采用12/2完整收盘：小米24.92港元、恒科3540.35点；较11/26分别-6.32%、+3.60%，小米相对-9.91个百分点。完整综合分继续暂停；风险74、覆盖82.8。 15港元作为压力情景，距12/2收盘仍需变化-39.81%；观察价不是已验证的估值底部，也不能由价格下跌推导必然到达或届时值得买入。先看盈利、库存现金回收与市场结构是否改善。"
+      },
+      {
+        "title": "固定26.50已失守：观察线不随均线移动",
+        "body": "12/2小米开25.34、高25.74、低24.78、收24.92，收盘距26.50为-1.58港元。20/50/200日均线28.41/26.96/28.73单独列示。失守后反弹、重新站稳与持续抬升是不同阶段；不把一次反抽当反转。"
+      },
+      {
+        "title": "恒科与小米：同区间比较",
+        "body": "11/26至12/2，小米-6.32%、恒科+3.60%，相对表现-9.91个百分点；恒科20/50/200日线3739.70/3942.48/4592.82。评分周期为深度收缩。同区间相对收益不是对新闻或流动性贡献的因果分解。"
+      },
+      {
+        "title": "评分变化与不变：不把新闻热度填进利润",
+        "body": "云/大模型 62.0→62.0，加权变化+0.000；手机/核心设备 None→None，加权变化不可计算；手表/AIoT 90.4→90.4，加权变化+0.000；汽车/制造 32.5→32.5，加权变化+0.000；恒科周期 7.0→6.0，加权变化-0.100；供应链 35.0→35.0，加权变化+0.000；Tesla映射 45→45，加权变化+0.000；VLA数据链 72.0→72.0，加权变化+0.000。Q3财务底稿、八项权重和风险公式不变；完整综合分未恢复。风险分未完整覆盖Q3库存和经营现金流压力。"
+      },
+      {
+        "title": "价格情景与基本面验证同时观察",
+        "body": "价格下跌能减少未来买入所需资金，却也可能反映盈利预期下修。需要同时跟踪：手机毛利是否被存储侵蚀、汽车交付能否转成现金和利润、Q3库存增加能否消化、恒科能否形成更高的低点。跌至某一价位本身不替代这些检查。"
+      },
+      {
+        "title": "11月交付延续规模，盈利仍需季度验证",
+        "body": "小米11月交付超过5万辆，观察月从10月推进到11月。但两个月都只有下界，不能计算精确环比或断言销量持平。11月车型结构、终端优惠和毛利缺少同口径新披露；继续以Q3新能源汽车及AI分部的已核利润与现金流为财务依据。"
+      },
+      {
+        "title": "产品提价需要同时观察需求与成本",
+        "body": "18 Fold四个常规版本上调1000元，YU7 GT则宣布明年1月起上调2万元。前者已有当前标价观察，后者仍是未来安排。提价可能缓冲成本，也可能抑制销量，净影响需要实际销量、成交价和毛利验证；不能把标价增加直接计入利润或高端销量占比。"
+      },
+      {
+        "title": "回购执行和股数分母各自保留日期",
+        "body": "12/2官方回购400万股、支付约9972.4万港元且拟注销。该日B类已发行股数尚未减少，回购不等于已完成注销。即期已发行股数更新只供资本结构监测，不替换Q3加权摊薄股数；单日回购不与截至11/19年内累计计算环比。"
+      },
+      {
+        "title": "Q3底稿与完整评分缺口维持",
+        "body": "12/3本轮复核IR目录及Q3演示后，没有取得比Q3更新的财报，也没有取得自身销量中3000元以上手机占比的Q3补充。6000元以上市场份额4.4%是不同指标。继续保留缺失字段为null及可比子模块，不从涨价、排名或旧Q2比例补出完整评分。"
+      },
+      {
+        "title": "小米数据链新进展：正式应用披露与实车安全分开",
+        "body": "11/27世界模型2.0官方原帖确认合成数据及仿真应用，11/28雷军确认发布。它让汽车—机器人共用架构的叙述更具体，但对应技术报告已于11/1公开，不能重复算新突破。项目闭环碰撞率0.4%来自1000个仿真场景，不是道路事故率；LIBERO Plus和部分生成指标也未全面领先。内部训练与仿真应用不能自动等同把世界模型2.0部署到全部车辆。"
+      },
+      {
+        "title": "MiMo产品继续交付，云收入量化门槛仍未满足",
+        "body": "Code v0.1.18新增动态技能和媒体工具；Studio 11/26日志本轮补读，不冒充12月新发布。基座目录仍V2.6。Q3定性AI收入证据沿用，暂无新增独立MiMo收入、实际付费客户、留存或推理毛利；不能把开源提交数折算为商业兑现。"
+      },
+      {
+        "title": "对标Tesla：电脑操作与制造准备增强，V3仍看交付证据",
+        "body": "Groktimus官方介绍了实时视频到键鼠动作，并称复用驾驶/Optimus技术。EMAG收购申报则是制造资源准备；两者都不能替代V3实体任务成功率和量产实绩。股东会安排为12/3美国中部15:00，香港12/4 05:00；截至本轮尚未召开，不提前写会议结论。"
+      },
+      {
+        "title": "存储成本出现局部缓解，合约与现货仍分化",
+        "body": "12/1 CFM eMMC与部分LPDDR4X下调，LPDDR5X和UFS保持；TrendForce现货观察亦偏弱，但仍预测4Q26传统DRAM合约上涨10–15%。这是分品类、分合同的成本情景变化，不能推导小米Q4毛利已改善；需求走弱也会对销量和定价构成压力。"
+      },
+      {
+        "title": "流动性并非全线收紧：期限与市场分开看",
+        "body": "1个月HIBOR由11/26的2.93506%升至12/3定盘3.53000%；但HKMA同口径日终隔夜由3.52%降至12/2的2.65%。同期美国VIX由11/25的28.29降至12/2的18.38，标普上涨3.04%、纳指上涨4.68%。期限资金成本压力存在，但当前证据不支持把小米此段下跌全归因于美股下跌或普遍流动性枯竭。"
+      },
+      {
+        "title": "估值情景保持原假设，15港元不被设成必达底部",
+        "body": "Q3收入静态年化与原倍数不变，谨慎/基准/乐观每股值为23.02/34.36/46.89港元，本次小幅变化主要来自汇率。季度年化与分部倍数有显著不确定性；这些数不是价格下限。15港元要作为额外压力情景核验盈利下修或更低估值倍数，不能只因价格靠近便断言便宜。"
+      },
+      {
+        "title": "覆盖分变化来自数据源可用性",
+        "body": "覆盖分84.3→82.8：本轮云/大模型自动新闻源读取失败，其他公司原文由人工另行核验；不把人工审阅成功冒充自动抓取健康。Q3必需字段仍缺一项，覆盖分下降不是额外的股价预测信号。"
+      }
+    ],
+    "reviewed_sources": [
+      {
+        "title": "公开来源",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/hkfqkline/get?param=hk01810%2Cday%2C%2C%2C260%2Cqfq"
+      },
+      {
+        "title": "公开来源",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/hkfqkline/get?param=hkHSTECH%2Cday%2C%2C%2C260%2Cqfq"
+      },
+      {
+        "title": "公开来源",
+        "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=usTSLA.OQ%2Cday%2C%2C%2C320%2Cqfq"
+      },
+      {
+        "title": "Investing completed daily history",
+        "url": "https://www.investing.com/equities/xiaomi-historical-data"
+      },
+      {
+        "title": "StockAnalysis completed HK daily history",
+        "url": "https://stockanalysis.com/quote/hkg/1810/history/"
+      },
+      {
+        "title": "Investing Hang Seng TECH completed daily history",
+        "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+      },
+      {
+        "title": "StockAnalysis regular session historical table",
+        "url": "https://stockanalysis.com/stocks/tsla/history/"
+      },
+      {
+        "title": "Investing regular session historical table",
+        "url": "https://www.investing.com/equities/tesla-motors-historical-data"
+      },
+      {
+        "title": "IT之家：2026年11月交付超过5万台",
+        "url": "https://www.ithome.com/1/034/798.htm"
+      },
+      {
+        "title": "HKEX：小米12月2日翌日披露报表",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201503_c.pdf"
+      },
+      {
+        "title": "小米IR季度结果目录",
+        "url": "https://ir.mi.com/financial-information/quarterly-results"
+      },
+      {
+        "title": "小米IR当前Q3英文演示",
+        "url": "https://ir.mi.com/static-files/c5e93e1b-97ce-4412-947b-6a8b988ce8b1"
+      },
+      {
+        "title": "IT之家：18 Fold调价",
+        "url": "https://www.ithome.com/0/103/4795.htm"
+      },
+      {
+        "title": "小米商城",
+        "url": "https://www.mi.com/shop"
+      },
+      {
+        "title": "每日经济新闻：YU7 GT未来调价",
+        "url": "https://www.nbd.com.cn/articles/2026-12-01/4663989.html"
+      },
+      {
+        "title": "界面新闻：手机和平板调价",
+        "url": "https://m.jiemian.com/article/15395448.html"
+      },
+      {
+        "title": "MiMo官方模型发布目录",
+        "url": "https://mimo.mi.com/docs/zh-CN/updates/model"
+      },
+      {
+        "title": "MiMo平台日志",
+        "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform"
+      },
+      {
+        "title": "MiMo Studio日志",
+        "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/studio"
+      },
+      {
+        "title": "MiMo Claw日志",
+        "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/claw"
+      },
+      {
+        "title": "MiMo-Code v0.1.18官方发行",
+        "url": "https://github.com/XiaomiMiMo/MiMo-Code/releases/tag/v0.1.18"
+      },
+      {
+        "title": "小米世界模型2.0官方X原帖",
+        "url": "https://x.com/XiaomiTech_/status/2126330215576043763"
+      },
+      {
+        "title": "雷军世界模型发布原帖新浪镜像",
+        "url": "https://sina.cn/news/detail/5370204134838420.html"
+      },
+      {
+        "title": "世界模型2.0项目页",
+        "url": "https://xiaomiautoworldmodel.github.io/CausalWorldModel/"
+      },
+      {
+        "title": "世界模型2.0论文元数据",
+        "url": "https://arxiv.org/abs/2611.01677"
+      },
+      {
+        "title": "IT之家世界模型发布报道",
+        "url": "https://www.ithome.com/1/033/614.htm"
+      },
+      {
+        "title": "CFM LPDDR周表",
+        "url": "https://chinaflashmarket.com/price/lpddr"
+      },
+      {
+        "title": "CFM UFS周表",
+        "url": "https://chinaflashmarket.com/price/ufs"
+      },
+      {
+        "title": "CFM eMMC周表",
+        "url": "https://chinaflashmarket.com/price/emmc"
+      },
+      {
+        "title": "TrendForce DRAM周期双情景",
+        "url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
+      },
+      {
+        "title": "TrendForce DRAM季度研究",
+        "url": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+      },
+      {
+        "title": "TrendForce NAND季度研究",
+        "url": "https://www.trendforce.com/presscenter/news/20261202-13336.html"
+      },
+      {
+        "title": "TrendForce现货周观察",
+        "url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
+      },
+      {
+        "title": "Tesla年度股东会官网",
+        "url": "https://www.votetesla.com/"
+      },
+      {
+        "title": "TeslaSI Groktimus原帖",
+        "url": "https://x.com/TeslaSI/status/2127839462671720813"
+      },
+      {
+        "title": "Tesla AI负责人原帖",
+        "url": "https://x.com/aelluswamy/status/2127840308893532219"
+      },
+      {
+        "title": "Musk Groktimus及明年Optimus预期原帖",
+        "url": "https://x.com/elonmusk/status/2127098052616016315"
+      },
+      {
+        "title": "Reuters EMAG申报记者稿转载",
+        "url": "https://live.euronext.com/en/financial-news/tesla-plans-acquire-german-manufacturing-systems-group-emag"
+      },
+      {
+        "title": "Bundeskartellamt署名通知转载",
+        "url": "https://www.finanznachrichten.de/nachrichten-2026-11/70243411-laufende-fusionskontrollverfahren-tesla-emag-gruppe-vermoegenserwerb-019.htm"
+      },
+      {
+        "title": "Tesla SEC 12/1附加投票材料",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133427/tm267596d18_defa14a.htm"
+      },
+      {
+        "title": "Tesla SEC 12/2附加投票材料",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133875/tm267596d19_defa14a.htm"
+      },
+      {
+        "title": "Humanoids Summit主办方官网",
+        "url": "https://humanoidssummit.com/"
+      },
+      {
+        "title": "Micron官方投资者活动安排",
+        "url": "https://investors.micron.com/news/press-release/2026/Micron-Announces-Participation-in-Investor-Events/default.aspx"
+      },
+      {
+        "title": "HuggingFace XiaomiMiMo目录",
+        "url": "https://huggingface.co/api/models"
+      },
+      {
+        "title": "HuggingFace XiaomiRobotics目录",
+        "url": "https://huggingface.co/api/models"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "xiaomi_q2_2026_results",
+      "date": "2026-08-18",
+      "title": "2026Q2财务底稿重新核验",
+      "summary": "Q2收入1089.216亿元，同比-6.1%；经调整净利润62.191亿元，同比-42.6%。手机毛利率8.5%，汽车及AI等分部毛利率19.2%。",
+      "investment_implication": "新品和AI进展需要传导到毛利、现金流及利润增速，才支持持续估值修复。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://ir.mi.com/static-files/4a85fc36-8a6d-4c24-b45b-b18d5d162e6c"
+    },
+    {
+      "id": "xiaomi_q2_2026_device_ecosystem",
+      "date": "2026-08-18",
+      "title": "AIoT设备和高端手机组合继续扩张",
+      "summary": "Q2手机3120万台、ASP1351元；6月底AIoT连接设备11.608亿台，五件以上设备用户2460万；可穿戴腕带综合出货全球第二。",
+      "investment_implication": "生态规模支持跨端产品分发；监测活跃、付费和毛利转化。可穿戴排名包括手环、基础手表与智能手表，不能改成智能手表单项排名。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://ir.mi.com/static-files/bdeea0b9-246c-45be-8cb4-ab4faaddf80a"
+    },
+    {
+      "id": "mimo_weekly_token_observation",
+      "date": "2026-07-26",
+      "title": "MiMo 10.5T调用量是特定一周观察值",
+      "summary": "公司8月18日公告披露，MiMo-V2.5在OpenRouter的2026-07-20至07-26一周token使用量10.5万亿。",
+      "investment_implication": "仅能证明该平台该周使用热度；当前用量、付费率、留存和推理毛利仍需更新。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_claim_with_explicit_observation_window",
+      "source_url": "https://ir.mi.com/static-files/4a85fc36-8a6d-4c24-b45b-b18d5d162e6c"
+    },
+    {
+      "id": "mimo_paid_product_available",
+      "date": "2026-07-15",
+      "title": "MiMo存在对外收费产品",
+      "summary": "官方Token Plan文档列出人民币39、99、329、659元月费档位，支持MiMo-V2.5系列；这是收费渠道存在的证据。",
+      "investment_implication": "商业化已具备产品载体，但无法据定价或套餐额度推出实际用户量、收入和毛利。",
+      "source_type": "official_company_product_documentation",
+      "verification_status": "official_document_read",
+      "source_url": "https://mimo.mi.com/docs/zh-CN/price/token-plan"
+    },
+    {
+      "id": "xr1_open_source_release",
+      "date": "2026-08-03",
+      "title": "XR-1开放后训练、推理及评测代码和权重",
+      "summary": "官方仓库列100K+小时UMI预训练轨迹和10K+小时跨本体后训练数据，8月3日发布相关代码与检查点。",
+      "investment_implication": "可用于研究复现和任务适配。训练数据规模不是自主运行时长，开源代码与权重不意味着原始训练集全部开放或跨厂商业部署已完成。",
+      "source_type": "official_company_repository",
+      "verification_status": "official_repository_read",
+      "source_url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1"
+    },
+    {
+      "id": "xiaomi_factory_task_success",
+      "date": "2026-08-18",
+      "title": "汽车工厂单工位机器人任务验证",
+      "summary": "8月18日业绩公告回顾7月演示：自攻螺母双侧上料成功率由90.2%升至98%；中控台侧盖分拣及周转箱折叠两个新任务成功率分别90%。具体演示日期未披露。",
+      "investment_implication": "证明限定任务的厂内验证；仍缺样本分母、连续运行时长、人工干预、单位成本、多厂复制与外部收入。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "company_reported_task_metrics",
+      "observed_month": "2026-07",
+      "source_url": "https://ir.mi.com/static-files/4a85fc36-8a6d-4c24-b45b-b18d5d162e6c"
+    },
+    {
+      "id": "xiaomi_september_7_launch",
+      "date": "2026-09-07",
+      "title": "秋季发布会：澎程SUV及自研芯片终端上市",
+      "summary": "新华网9月8日报道：澎程四款SUV起价20.99万元；玄戒O3随小米18 Fold和平板9 Pro Max进入商用，手机定于9月10日开售；O100、D100仍计划明年商用。",
+      "investment_implication": "增强手机、芯片、端侧模型和汽车的产品协同证据；销量、毛利和消费者留存仍待后续验证，不能把明年芯片计划计为当前营收。",
+      "source_type": "news_agency_report_with_company_claims",
+      "verification_status": "journalist_report_read_not_company_filing",
+      "source_url": "https://www.xinhuanet.com/tech/20260908/165881cd696c4f53bc61f77d18ebb183/c.html"
+    },
+    {
+      "id": "xiaomi_august_2026_retail",
+      "date": "2026-09-09",
+      "title": "八月小米汽车零售30153辆",
+      "summary": "乘联分会八月报告列小米汽车零售30153辆；同期全国乘用车零售154.1万辆，同比-23.6%、环比+5.5%。观察期为2026年8月。",
+      "investment_implication": "汽车终端需求仍承压，新车型上市后的交付爬坡和折扣强度是下一阶段重点；零售数据不可直接拼入公司交付同比序列。",
+      "source_type": "official_industry_association",
+      "verification_status": "official_document_read",
+      "source_url": "https://www.cada.cn/Trends/info_91_10566.html"
+    },
+    {
+      "id": "tesla_optimus_q2_status",
+      "date": "2026-07-22",
+      "title": "Optimus产线建设得到确认，V3正式发布与商业交付仍待核验",
+      "summary": "Tesla Q2报告称Fremont首代产线安装，预期年内生产；初期产品用于Optimus Academy采集训练数据，Texas建设中。本轮未取得正式Gen3整机发布、实际初产数量或外部销售的新原始证据。",
+      "investment_implication": "维持量产设计和产线建设证据；无法据此上调为已量产交付。对小米的映射主要是行业情绪及技术参照，订单收入需独立核验。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read_later_milestones_unconfirmed",
+      "source_url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026049213/tsla-20260722-gen.pdf"
+    },
+    {
+      "id": "xiaomi_india_sfio_proposal",
+      "date": "2026-09-09",
+      "title": "印度SFIO建议调查，仍待主管部门批准",
+      "summary": "Reuters署名稿称其审阅的备忘录建议调查小米印度业务，申请仍待批准；小米回应未收到SFIO通知或沟通，并表示遵守当地法律。9月11日出现后续转载，原始报道日期为9月9日。",
+      "investment_implication": "提高海外合规事件监测优先级；不得写成已经立案、违法认定或已确定损失。后续观察是否获批、公司公告与资金影响。",
+      "source_type": "original_wire_reporting_syndicated",
+      "verification_status": "reported_document_and_company_response_not_adjudicated",
+      "source_url": "https://www.business-standard.com/companies/news/sfio-recommends-detailed-probe-into-xiaomi-s-business-fdi-compliance-126090901185_1.html"
+    },
+    {
+      "id": "xiaomi_september_10_buyback_lead",
+      "date": "2026-09-10",
+      "title": "9月10日回购报道待原始公告复核",
+      "summary": "智通报道当日耗资4931.2万港元回购190万股。本轮尚未取得对应HKEX回购原公告。",
+      "investment_implication": "仅作回购事件线索，当前不能据此更新全年累计金额；回购本身也不能保证股价下限。",
+      "source_type": "financial_media_company_announcement_summary",
+      "verification_status": "media_report_read_primary_filing_pending",
+      "source_url": "https://cn.investing.com/news/stock-market-news/article-3560532"
+    },
+    {
+      "id": "xiaomi_september_11_close",
+      "date": "2026-09-11",
+      "title": "小米周五反弹至26.36港元",
+      "summary": "历史行情列收26.36、开25.66、高26.66、低25.44港元，前收25.92，日涨1.70%；两个行情源价格一致，但成交量存在小差异。",
+      "investment_implication": "当日相对恒科偏强；仍需用同源连续序列确认中期趋势，单日反弹不足以证明反转。",
+      "source_type": "market_data_vendor",
+      "verification_status": "close_ohlc_cross_checked_volume_approximate",
+      "source_url": "https://ca.investing.com/equities/xiaomi-historical-data"
+    },
+    {
+      "id": "hstech_september_11_close",
+      "date": "2026-09-11",
+      "title": "恒科跌幅收窄但仍五连跌",
+      "summary": "格隆汇收评列恒科收约4320点、-0.23%，恒指约24805点、-0.60%；主要港股指数连续第五个交易日下跌。",
+      "investment_implication": "小米当日跑赢恒科约1.93个百分点；该差值为报道涨跌幅之差，非回归alpha，指数仍对估值扩张形成约束。",
+      "source_type": "financial_market_close_reporting",
+      "verification_status": "media_close_report_cross_checked",
+      "source_url": "https://www.gelonghui.com/live/2663916"
+    },
+    {
+      "id": "xiaomi_pengcheng_first_customer_deliveries",
+      "date": "2026-09-12",
+      "title": "澎程开始全国交付，徐州举行首批交车",
+      "summary": "新京报贝壳财经9月12日署名记者稿报道，澎程系列当天正式开启全国交付，首站徐州，现场首批20位车主提车。界面当日报道转述雷军此前预告的全国75城覆盖。",
+      "investment_implication": "汽车从发布/预售推进至首批客户交付。交付仪式人数和城市覆盖不是全国交付总量；仍待9月交付、订单转化、车型结构和毛利验证。",
+      "source_type": "journalist_report_syndicated_with_company_claims",
+      "verification_status": "report_body_read_cross_checked",
+      "source_url": "https://k.sina.com.cn/article_5952915720_162d2490806704tp0e.html"
+    },
+    {
+      "id": "xiaomi_pengcheng_shanghai_first_deliveries",
+      "date": "2026-09-13",
+      "title": "上海首批澎程交付报道",
+      "summary": "IT之家稿件的17173转载称，小米汽车宣布上海首批澎程交付，雷军为30位车主及家人交车。本轮经转载搜索索引读取，未取得原始公司帖子。",
+      "investment_implication": "可作为首批交付扩展到另一城市的跟踪线索；证据不足以外推全国爬坡速度或季度财务增量。",
+      "source_type": "technology_news_syndication_company_claim",
+      "verification_status": "media_search_index_read_primary_post_pending",
+      "source_url": "https://news.17173.com/content/09132026/140719277.shtml"
+    },
+    {
+      "id": "xiaomi_september_14_close",
+      "date": "2026-09-14",
+      "title": "小米收盘27.16港元，连续第二日回升",
+      "summary": "9月14日小米收27.16港元，较前收26.36涨3.03%；开/低26.42，高27.34。Google Finance收市后时间戳与StockInvest、Investing香港历史行一致。",
+      "investment_implication": "较恒科当日跑赢约3.09个百分点，短线修复增强；是否形成中期反转仍需同口径连续行情、量价和业务兑现验证。",
+      "source_type": "market_data_vendor",
+      "verification_status": "closed_ohlc_cross_checked",
+      "source_url": "https://www.google.com/finance/quote/1810:HKG"
+    },
+    {
+      "id": "hstech_september_14_close",
+      "date": "2026-09-14",
+      "title": "恒科收4317.94点，微跌0.06%",
+      "summary": "恒科9月14日收4317.94点，较4320.57下降2.63点；开/低4290.58，高4337.68。华盛通与Investing闭盘数据一致。",
+      "investment_implication": "指数较上周五继续小幅回落，小米当日相对强势没有同步转化为恒科趋势反转。",
+      "source_type": "market_data_vendor",
+      "verification_status": "closed_ohlc_cross_checked",
+      "source_url": "https://www.hstong.com/hk/quotes/10001-HSTECH-HK"
+    },
+    {
+      "id": "xiaomi_september_16_buyback_report",
+      "date": "2026-09-16",
+      "published_date": "2026-09-16",
+      "title": "9月16日回购190万股，媒体转述约4986.27万港元",
+      "summary": "财中社9月16日18:06报道小米公告回购190万股；证券时报9月17日统计进一步列金额4986.27万港元、价格区间26.20至26.26港元。回购发生日为9月16日，不是9月17日。",
+      "investment_implication": "增加资本回报的已报道行动，但回购不构成股价下限。未取得HKEX原始表，不将第三方年内累计数直接覆盖既有官方累计基底。",
+      "source_type": "financial_media_company_announcement_summary",
+      "verification_status": "media_report_read_primary_filing_pending",
+      "observed_date": "2026-09-16",
+      "source_url": "https://finance.eastmoney.com/a/202609163876164766.html",
+      "corroborating_source_urls": [
+        "https://stcn.com/article/detail/4188395.html",
+        "https://finance.sina.com.cn/stock/aigc/hkgg/2026-09-16/doc-inirzmzc0509720.shtml"
+      ]
+    },
+    {
+      "id": "hkma_base_rate_september_17",
+      "date": "2026-09-17",
+      "published_at": "2026-09-17T08:05:00+08:00",
+      "title": "金管局基本利率升至4.25%",
+      "summary": "香港政府代金管局发布的9月17日08:05公告索引明确：基本利率设为4.25%，即时生效；因美国9月16日（美国时间）联邦基金目标区间上调25个基点。香港政府新闻网同日标题亦明确上调至4.25厘。",
+      "investment_implication": "提高恒科和远期成长估值对贴现率的压力；这是贴现窗基本利率，不应等同商业银行最优惠贷款利率、实际融资成本或全部HIBOR。",
+      "source_type": "official_government_disclosure",
+      "verification_status": "official_search_index_verified_direct_page_unavailable",
+      "observed_date": "2026-09-17",
+      "source_url": "https://www.info.gov.hk/gia/general/202609/17/P2026091700133.htm",
+      "corroborating_source_urls": [
+        "https://www.info.gov.hk/gia/general/202609/17/P2026091700133.htm",
+        "https://www.news.gov.hk/chi/2026/09/20260917/20260917_112803_072.html",
+        "https://news.rthk.hk/rthk/ch/component/k2/1870378-20260917.htm"
+      ]
+    },
+    {
+      "id": "hyperos4_stable_rollout_plan_september_17",
+      "date": "2026-09-17",
+      "published_at": "2026-09-17T16:06:36+08:00",
+      "title": "澎湃OS4正式版存量机型推送计划公布",
+      "summary": "IT之家9月17日16:06报道并附官方公告截图，称澎湃OS4正式版将于10月15日开始首批存量机型推送；快科技同日转述相同起始日期。当前证据是计划公布，不是已完成全量推送。",
+      "investment_implication": "为MiMo和超级小爱向存量设备扩展提供后续观察日期；需等待实际覆盖、活跃、留存和付费，不据推送计划提高云/AI收入或利润。",
+      "source_type": "news_agency_report_with_company_claims",
+      "verification_status": "media_search_index_read_primary_post_pending",
+      "observed_date": "2026-09-17",
+      "planned_rollout_start": "2026-10-15",
+      "source_url": "https://www.ithome.com/1/003/642.htm",
+      "corroborating_source_urls": [
+        "https://finance.sina.com.cn/tech/roll/2026-09-17/doc-iniscqyc0311445.shtml"
+      ]
+    },
+    {
+      "id": "mimo_v26_rl_live_research_september_17",
+      "date": "2026-09-17",
+      "published_at": "2026-09-17T14:28:00+08:00",
+      "title": "MiMo-V2.6公开强化学习训练进展",
+      "summary": "澎湃新闻9月17日记者稿转述罗福莉称MiMo-V2.6仍处强化学习中间阶段，后续几周将逐步公开技术细节。官方mimo.xiaomi.com/rl页面可访问，标题为mimo-v2.6 RL；动态训练数字本轮未完整读取。",
+      "investment_implication": "强化研发持续推进及训练透明度的证据；仍为训练阶段，不能当作正式模型发布、外部付费规模、基准领先或新增利润。媒体瞬时训练成本不得外推为公司全年支出。 此条为9月17日历史状态；9月22日正式发布见后续新记录。",
+      "source_type": "news_agency_report_with_company_claims",
+      "verification_status": "media_search_index_read_official_page_title_verified",
+      "observed_date": "2026-09-17",
+      "superseded_by": "mimo_v26_official_release_20260922",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34088356",
+      "official_support_url": "https://mimo.xiaomi.com/rl/",
+      "corroborating_source_urls": [
+        "https://www.thepaper.cn/newsDetail_forward_34088356",
+        "https://eu.36kr.com/zh/p/3986962267765767",
+        "https://wap.cj.sina.cn/pc/7x24/5098974"
+      ]
+    },
+    {
+      "id": "xiaomi_possible_us_business_delegation_september_18",
+      "date": "2026-09-18",
+      "published_at": "2026-09-18T07:21:00Z",
+      "title": "路透：小米等企业高管可能进入访美代表团，名单未定",
+      "summary": "Reuters记者Laurie Chen于9月18日07:21 UTC（北京时间15:21）的署名稿称，知情人士透露小米等企业在拟议访美商务代表团考虑名单中。代表团尚未最终确定，邀请仍待发出；小米未回应置评请求，中国外交部称没有可提供的信息。",
+      "investment_implication": "仅列为待确认的外交与市场准入预期线索；不视为已获邀请、已成行、获准进入美国汽车市场或签署商业合同，不据此上调收入或估值倍数。 此为当时的历史判断；9月23/25日相反后续报道见本期新记录，不再作为待兑现正面催化。",
+      "source_type": "original_wire_reporting_syndicated",
+      "verification_status": "report_body_read_unconfirmed_sources",
+      "observed_date": "2026-09-18",
+      "source_url": "https://www.aol.com/articles/byd-catl-xiaomi-executives-may-072150000.html"
+    },
+    {
+      "id": "xiaomi_pengcheng_livestream_orders_20260921",
+      "date": "2026-09-21",
+      "published_at": "2026-09-21T19:16:07+08:00",
+      "title": "澎程返场直播已举行，首销月订单数据计划10月7日公布",
+      "summary": "IT之家记者直接从直播获悉：李肖爽称此后新车只披露首波锁单和首销月数据；截至该直播所披露的澎程订单数字仍为9月7日首发4分钟锁单突破1万台。雷军称10月7日公布首销月数字。直播未给出可替换旧记录的全国最新累计锁单、交付或收入数据。",
+      "investment_implication": "直播补充营销与披露安排，不能据热度上调销量或利润；10月7日是待兑现的信息节点，后续要明确锁单、大定、交付各自定义。 此为历史预告；本轮已补充实际发布和10月8日首销锁单数据，不再列为未来节点。",
+      "source_type": "firsthand_journalism_with_management_claims",
+      "verification_status": "report_body_read_cross_checked",
+      "observed_date": "2026-09-21",
+      "source_url": "https://www.ithome.com/1/005/406.htm"
+    },
+    {
+      "id": "xiaomi_pengcheng_customer_profile_20260921",
+      "date": "2026-09-21",
+      "published_at": "2026-09-21T19:35:53+08:00",
+      "title": "澎程管理层披露锁单用户结构，家庭增换购特征较强",
+      "summary": "IT之家直播记者稿称，35岁以上锁单车主占46%，增换购用户占80%。这是管理层口径的用户构成比例，不是市场份额、全国成交量或收入；未见完整样本分母及统计截止时点。",
+      "investment_implication": "可作为切入家庭增换购需求的早期线索；是否形成SU7/YU7之外净增量，需后续分车型订单、交付、均价及毛利验证。",
+      "source_type": "firsthand_journalism_with_management_claims",
+      "verification_status": "report_body_read_cross_checked",
+      "observed_date": "2026-09-21",
+      "source_url": "https://www.ithome.com/1/005/416.htm"
+    },
+    {
+      "id": "mimo_v26_official_release_20260922",
+      "date": "2026-09-22",
+      "published_at": "2026-09-22",
+      "title": "MiMo-V2.6正式发布并开放权重，API和桌面订阅同步推进",
+      "summary": "小米官方9月22日模型日志与发布文档确认Pro、Flash正式发布并开放权重和研究资源；开放平台API、Desktop及会员方案上线，API价格延续V2.5。这使9月17日仍处RL中间阶段的记录新增一个已兑现产品节点，不回写旧阶段。官方模型集合页面可读。",
+      "investment_implication": "研发到产品可用的证据增强，收费载体明确；本轮未取得V2.6付费用户、净收入或推理毛利披露，不能将模型发布、榜单成绩直接计为利润兑现。",
+      "source_type": "official_company_product_documentation",
+      "verification_status": "official_document_read",
+      "observed_date": "2026-09-22",
+      "source_url": "https://mimo.mi.com/docs/zh-CN/news/latest/v2-6"
+    },
+    {
+      "id": "xiaomi_18pro_launch_scheduled_20260920",
+      "date": "2026-09-20",
+      "published_at": "2026-09-20T09:03:03+08:00",
+      "title": "小米18 Pro系列发布会定于9月23日19时，当前按预告记录",
+      "summary": "IT之家读取官方预告，发布会定于2026年9月23日19:00，预告双尺寸旗舰、AI百变背屏等。9月22日后续记者稿仍为发布前样张预热。本次未核验发布会完成、最终售价、实际销量或新机毛利。",
+      "investment_implication": "是待兑现的新机催化，不是已实现经营改善；关注售价涨幅、存储和芯片成本、首销量及渠道折扣能否共同改善手机盈利。 此为历史预告；本轮已补充实际发布和10月8日首销锁单数据，不再列为未来节点。",
+      "source_type": "firsthand_journalism_with_management_claims",
+      "verification_status": "report_body_read_cross_checked",
+      "observed_date": "2026-09-20",
+      "source_url": "https://www.ithome.com/1/004/604.htm"
+    },
+    {
+      "id": "xi_us_visit_confirmed_xiaomi_delegation_unconfirmed_20260921",
+      "date": "2026-09-21",
+      "published_at": "2026-09-21T15:00:00+08:00",
+      "title": "中美官方确认9月23—25日访美安排，雷军是否出席仍待确认",
+      "summary": "外交部公告确认习近平9月23—25日访美；白宫9月21日公布美国当地24日欢迎仪式和国宴等日程。本轮未取得小米或雷军的官方随行名单。9月18日Reuters署名报道仅称小米等企业在拟议商务团考虑名单中，成员未定、小米未回应，全文未点名雷军；当前转载页更新于9月18日11:40 UTC。",
+      "investment_implication": "访问日程由传闻转为官方确认，有助政策沟通预期；不等同于雷军获邀、美国汽车市场准入、商业合同或利润已实现。本轮未查到确认名单不等于官方否认。 此为当时的历史判断；9月23/25日相反后续报道见本期新记录，不再作为待兑现正面催化。",
+      "source_type": "official_government_disclosure",
+      "verification_status": "official_document_read",
+      "observed_date": "2026-09-21",
+      "source_url": "https://www.fmprc.gov.cn/wjdt_674879/wsrc_674883/202609/t20260921_12027453.shtml",
+      "supporting_source_urls": [
+        "https://www.whitehouse.gov/briefings-statements/2026/09/first-lady-melania-trump-releases-details-ahead-of-his-excellency-xi-jinping-president-of-the-peoples-republic-of-china-and-madame-peng-liyuans-visit-to-the-white-house/",
+        "https://www.aol.com/articles/byd-catl-xiaomi-executives-may-072150000.html"
+      ]
+    },
+    {
+      "id": "xiaomi_october_9_close",
+      "date": "2026-10-09",
+      "title": "小米放量收复20日线，单日跑赢恒科6.67个百分点",
+      "summary": "小米收25.96港元、涨9.72%，开23.84、高25.96、低23.78，成交255608451股，相对此前20交易日均量2.44倍。恒科4197.84点、涨3.06%。腾讯连续序列与Google Finance/Investing收市数据交叉一致。",
+      "investment_implication": "当日强势与放量得到验证；小米仍低于50/200日均线及9月22日27.20，不能把单日修复等同中长期反转。",
+      "source_type": "market_data_vendor",
+      "verification_status": "closed_ohlc_cross_checked",
+      "source_url": "https://www.google.com/finance/quote/1810:HKG"
+    },
+    {
+      "id": "xiaomi_pengcheng_first_month_orders",
+      "date": "2026-10-08",
+      "title": "澎程首销月锁单超过7万辆，旧直播观察节点已兑现",
+      "summary": "公司10月8日公布9月7日至10月7日首销月锁单超过70000台；CnEVPost于10月8日17:58署名报道，上海证券报次日也转述该口径。本轮读取报道正文，未直接读取原始微博。",
+      "investment_implication": "比直播热度更有经营含义，支持新车型需求判断。但锁单不等于实际交付、收入或毛利；首销权益期内积累的订单不能线性外推为常态月销量。",
+      "source_type": "news_agency_report_with_company_claims",
+      "verification_status": "journalist_report_read_not_company_filing",
+      "metric": "locked_in_orders",
+      "observation_window": "2026-09-07/2026-10-07",
+      "reported_lower_bound": 70000,
+      "source_url": "https://cnevpost.com/2026/10/08/xiaomi-sky-nomad-70000-locked-in-orders/"
+    },
+    {
+      "id": "xiaomi_september_2026_deliveries",
+      "date": "2026-10-01",
+      "title": "9月汽车交付超过4万辆，其中澎程超过1万辆",
+      "summary": "IT之家10月1日转述小米汽车官微及雷军：9月小米汽车交付超过40000台，澎程当月交付超过10000台。两个数字均为公司披露下界；截至本次核验未采用未经证实的9月精确值。",
+      "investment_implication": "从首批仪式交付推进到月度规模证据；不能用两个下界计算澎程精确贡献占比，也不能把9月交付与跨月首销锁单相除当转化率。",
+      "source_type": "firsthand_journalism_with_management_claims",
+      "verification_status": "report_body_read_cross_checked",
+      "observation_window": "2026-09-01/2026-09-30",
+      "pengcheng_deliveries_lower_bound": 10000,
+      "total_deliveries_lower_bound": 40000,
+      "source_url": "https://www.ithome.com/1/008/977.htm"
+    },
+    {
+      "id": "xiaomi_september_23_devices_launched",
+      "date": "2026-09-23",
+      "publication_date": "2026-09-24",
+      "title": "18 Pro、手表及AIoT新品已发布，不再是未来预告",
+      "summary": "新华网9月24日报道9月23日发布会已举行：18 Pro与Pro Max起售价5999/6999元，并发布平板、手表S5、手环11及多类家电。起售价不等于公司平均售价，本轮没有可靠官方首销总量或新机毛利。",
+      "investment_implication": "新品与MiMo/系统联动支持全生态分发；下一步验证实际激活、渠道库存、连带购买、留存及单位毛利。新品数量或价格上升不自动代表利润改善。",
+      "source_type": "news_agency_report_with_company_claims",
+      "verification_status": "journalist_report_read_not_company_filing",
+      "source_url": "https://www1.xinhuanet.com/tech/20260924/1dcd469b76984a5b946abcb6f92508bf/c.html"
+    },
+    {
+      "id": "xi_visit_ceo_delegation_followup",
+      "date": "2026-09-25",
+      "title": "访美预期更新：后续报道显示中国CEO代表团未成行",
+      "summary": "Reuters9月23日援引匿名消息称拟议中国CEO代表团不随访；CNA9月25日活动后报道（28日更新）称24日华盛顿国宴中国CEO缺席，并援引白宫名单列中国侧16位官员。稿中雷军出席指5月北京国宴，而非9月华盛顿。未直接取得白宫名单。",
+      "investment_implication": "撤下此前拟议随访作为潜在正面催化的判断；没有据此次访问上调小米美国准入、商业订单或盈利的依据。此结论限定于代表团/国宴，不泛化为全部个人行程。",
+      "source_type": "original_news_reporting",
+      "verification_status": "report_body_read_cross_checked",
+      "updated_at": "2026-09-28",
+      "source_url": "https://www.channelnewsasia.com/world/trump-xi-state-dinner-guest-list-business-6410141",
+      "supporting_source": "https://www.marketscreener.com/news/china-s-xi-to-visit-washington-without-ceo-delegation-sources-say-ce785ad9de8ff521"
+    },
+    {
+      "id": "hkma_october_9_liquidity",
+      "date": "2026-10-09",
+      "title": "港元利率背景：基本利率4.25%，一个月HIBOR2.75%",
+      "summary": "金管局10月9日每日金融数据列基本利率4.25%、香港银行公会一个月HIBOR定价2.75000%。两者是不同指标，不等于小米的实际融资成本。",
+      "investment_implication": "恒科虽单日反弹，仍须结合流动性与盈利预期判断；本模型周期分仅由价格规则驱动，没有把利率或南向资金伪装为已定量归因的因子。",
+      "source_type": "official_government_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+    },
+    {
+      "id": "tesla_october_2_operating_update",
+      "date": "2026-10-02",
+      "title": "Tesla Q3运营公告公布汽车交付，V3商业化仍待官方证据",
+      "summary": "Tesla官方10月2日公布第三季汽车交付486532辆、储能部署13.7GWh，并将Q3财报安排在美国10月21日盘后。该公告没有披露Optimus产量或外部付费交付。本轮检出媒体试制报道，但未取得足以上调V3正式发布/外部交付阶段的官方原始证据。",
+      "investment_implication": "汽车销量不是机器人产量。下一官方核验窗口是10月21日财报，不是承诺V3发布日；小米与Tesla继续分开核验机器人任务、成本、跨厂部署与客户收入。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read_later_milestones_unconfirmed",
+      "source_url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments"
+    },
+    {
+      "id": "auto_innovation_design_consultation_october_10",
+      "date": "2026-10-10",
+      "discovered_at": "2026-10-11",
+      "title": "汽车创新设计监管征求意见：座椅使用边界与门把手验证需跟踪",
+      "summary": "工信部等四部门10月10日发布征求意见公示。新华社正文转述草案：涉及门把手机械冗余、紧急实体操纵件，行车时限制零重力、旋转及放倒成床等座椅功能。草案拟对2027年新申报及存量公告产品分别增加材料要求；目前不是已生效的新增规定。",
+      "investment_implication": "关注具体车型设计验证、行车锁止和宣传边界，以及正式文件的过渡安排。这不是小米违规、召回或确定整改成本的认定；保留监管观察，不直接扣减预测利润。",
+      "source_type": "original_news_reporting",
+      "verification_status": "primary_reporting_read",
+      "access_note": "新华社记者稿全文已读；工信部官方公示取得搜索索引正文，直连及附件读取未成功。",
+      "source_url": "https://www2.xinhuanet.com/politics/20261010/27a09fb65e5a4126976a2d2262bee43d/c.html",
+      "supporting_sources": [
+        {}
+      ]
+    },
+    {
+      "id": "mimo_rl_environment_audit_october_7",
+      "date": "2026-10-07",
+      "discovered_at": "2026-10-11",
+      "title": "补录10月7日原始研究：MiMo编码训练环境的答案泄漏风险",
+      "summary": "Vals AI研究称，在审计的2698个公开编码RL任务中，1795个约67%留有可恢复的参考修复提交，并展示部分利用案例；更明确的限制在小样本中减少了该行为。67%是存在问题的任务环境占比，不是模型回答作弊率或准确率。",
+      "investment_implication": "增加训练环境与独立评测可信度观察，等待清理后的重测、修复及回应。不能据此断言全部模型能力无效、公司造假，或推导汽车智驾/XR-1存在同样问题。本轮未独立复现，未检获明确官方回应。",
+      "source_type": "independent_research_primary",
+      "verification_status": "research_body_read_not_reproduced",
+      "access_note": "第三方研究原文已读；事件发生于10月7日，本轮10月11日补录，不倒填历史评分。",
+      "source_url": "https://www.vals.ai/blogs/mimo-reward-hacking"
+    },
+    {
+      "id": "tesla_october_9_close_verified",
+      "date": "2026-10-09",
+      "discovered_at": "2026-10-11",
+      "title": "Tesla补齐美股收盘时点：382.70美元",
+      "summary": "Google Finance标明10月9日纽约16:00常规收盘382.70美元，当日+2.05%；盘后382.73另列，不混为收盘。替换上版纽约13:10的382.92盘中观察。仍无可用连续日线。",
+      "investment_implication": "完成时点更新，不代表小米或Optimus商业化取得新进展。报价日期解析改善数据覆盖分，仅为数据质量变化，不是投资信号。",
+      "source_type": "market_data_provider",
+      "verification_status": "market_data_cross_checked",
+      "source_url": "https://www.google.com/finance/quote/TSLA:NASDAQ"
+    },
+    {
+      "id": "counterpoint_q3_2026_smartphone_preliminary_20261012",
+      "date": "2026-10-12",
+      "published_at": "2026-10-12",
+      "discovered_at": "2026-10-19",
+      "title": "Counterpoint三季度初步数据：手机市场承压，小米份额修订为12%",
+      "summary": "研究机构原文估计全球智能手机Q3出货同比下降20%，并称小米出货显著下降、份额12%，同时缩减低价及非核心海外市场敞口并提升ASP。正文明确份额已由10%修订为12%。",
+      "investment_implication": "新增手机业务及存储供应链压力证据，高端化不能自动抵消总量和成本压力；可加强风险观察，但不能以机构初步出货估计替代小米Q3财报或直接修改已披露Q2财务。",
+      "source_type": "independent_research_primary",
+      "verification_status": "research_body_read_not_reproduced",
+      "observation_window": "2026 Q3; preliminary sell-in estimates",
+      "access_note": "全球-20%不是小米自身同比降幅，原文未披露小米确切降幅。 这是渠道sell-in初步估计，不是终端零售或经审计收入。 修订日期未单独标注；本轮10月19日看到修订后12%，不可把旧10%继续作为当前值。",
+      "source_url": "https://counterpointresearch.com/en/insights/global-smartphone-shipments-hit-a-new-low-with-20-percent-yoy-decline-lowest-in-14-years"
+    },
+    {
+      "id": "mimo_studio_341_multiturn_search_20261015",
+      "date": "2026-10-15",
+      "published_at": null,
+      "discovered_at": "2026-10-19",
+      "title": "MiMo Studio V3.4.1日志新增多轮搜索与折叠屏适配",
+      "summary": "官方更新日志将V3.4.1标为10月15日，列出MiMo Chat多轮搜索以及折叠屏机型、分享场景显示适配；页面底部更新时间为10月16日。",
+      "investment_implication": "支持AI产品迭代和跨终端体验证据，但不等于模型新增收入、付费客户增长或VLA机器人商业化。",
+      "source_type": "official_company_product_documentation",
+      "verification_status": "official_document_read",
+      "updated_at": "2026-10-16",
+      "access_note": "日志版本日期与页面更新时间分开保存，未见独立首次发布时间。 未复现产品效果，没有新增活跃/付费/利润数据，不据此上调财务估值倍数。 页面更新时间：2026-10-16",
+      "source_url": "https://mimo.mi.com/docs/zh-CN/updates/feature/studio"
+    },
+    {
+      "id": "mimo_v25_scheduled_api_migration_20261014",
+      "date": "2026-10-14",
+      "occurred_at": "2026-10-14T18:00:00+08:00",
+      "published_at": null,
+      "discovered_at": "2026-10-19",
+      "title": "MiMo旧模型迁移达到官方安排时点，10月21日旧名称失效仍是后续节点",
+      "summary": "官方下线文档安排10月14日18时起将mimo-v2.5-pro/v2.5请求自动路由到v2.6-pro/v2.6-flash，并按新版计价；10月21日10时旧模型名称失效。",
+      "investment_implication": "模型平台进入版本迁移和计价切换阶段，可跟踪调用连续性、客户迁移与成本变化；这是服务运营事实，不是新增收入披露。",
+      "source_type": "official_company_product_documentation",
+      "verification_status": "official_document_read",
+      "updated_at": "2026-10-09",
+      "access_note": "文档页面更新于10月9日，属于旧公告所定时点到达，不能标成10月19日首次发布。 本轮未调用付费API验证所有账户迁移完成。 10月21日仍晚于核验时点，不能写成已完成下线。 页面更新时间：2026-10-09",
+      "source_url": "https://mimo.mi.com/docs/zh-CN/updates/deprecate"
+    },
+    {
+      "id": "xiaomi_buyback_media_confirmation_20261016",
+      "date": "2026-10-16",
+      "published_at": "2026-10-16T21:56:00+08:00",
+      "discovered_at": "2026-10-19",
+      "title": "媒体公告摘要：10月16日回购190万股，约5077.01万港元",
+      "summary": "证券时报正文列明10月16日回购190万股，价格26.66至26.78港元，金额5077.01万港元；其表格亦列10月12日249.98万股、6123.73万港元。智通与信报公司日志对10月16日数量和价格相符。",
+      "investment_implication": "反映回购执行与资本配置，不能视作股价底部保证；累计回购统计的截止日、注销与稀释股数仍应按原公告分别处理。",
+      "source_type": "financial_media_company_announcement_summary",
+      "verification_status": "media_report_read_primary_filing_pending",
+      "access_note": "本轮未取到HKEX原始PDF，保留媒体公告摘要等级。 公司IR公告页通过Euroland嵌入，工具只得到No Data Available，不能据此判断没有公告。 同花顺转载显示11:06发布时间与当日收市回购事件有时点歧义，不采用该时间作为公告发布时间。 不将媒体回购汇总直接替换Q2稀释股数或现金余额。",
+      "source_url": "https://stcn.com/article/detail/4223416.html",
+      "supporting_source_urls": [
+        "https://hk.investing.com/news/stock-market-news/article-1702733",
+        "https://stock360.hkej.com/quotePlus/stockEvents/1810",
+        "https://www.cfi.net.cn/p20261016001389.html"
+      ]
+    },
+    {
+      "id": "xiaomi_september_insurance_registrations_report_20261012",
+      "date": "2026-10-12",
+      "published_at": "2026-10-12T18:34:27+08:00",
+      "discovered_at": "2026-10-19",
+      "title": "九月车型上险量细分报道：澎程两系列合计12,150辆",
+      "summary": "IT之家正文注明数据来自ECC情报局博主披露的上险量：N70系列6,900辆、N90系列5,250辆、SU7系列15,710辆、YU7系列11,800辆。澎程两系列相加为12,150辆。",
+      "investment_implication": "可作为九月车型结构的辅助观察，不纳入公司交付序列；不能据此提高十月交付预测、认定不存在内部替代或上调汽车盈利。",
+      "source_type": "original_news_reporting",
+      "verification_status": "primary_reporting_read",
+      "observed_month": "2026-09",
+      "access_note": "未取得保险原始数据库或博主原帖；此处是媒体对第三方数据的转述。 上险量不等于公司交付、订单或锁单；12,150不能替换官方此前披露的首月交付超过10,000。 10月12日是报道日，数据观察期为九月，不是新增十月交付。 部分转稿标题写成小米公布，但正文实际来源仍是博主，不能提升为公司官方披露。",
+      "source_url": "https://www.ithome.com/1/012/047.htm"
+    },
+    {
+      "id": "hk_chung_yeung_holiday_20261019",
+      "date": "2026-10-19",
+      "discovered_at": "2026-10-19",
+      "title": "香港重阳节翌日休市，10月20日恢复交易",
+      "summary": "HKEX官方日历确认10月19日香港证券市场休市，10月20日恢复。10月19日凌晨最新完整港股收盘为10月16日。部分衍生产品假期交易安排不等于港股现货开市。",
+      "investment_implication": "区分查询日与交易日；假日无新增收盘，不产生10月19日虚构价格。",
+      "source_type": "official_government_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www.hkex.com.hk/News/HKEX-Calendar",
+      "official_support_url": "https://www.info.gov.hk/gia/general/202505/16/P2025051300353.htm"
+    },
+    {
+      "id": "us_storage_equities_20261019_close_known_20261020",
+      "date": "2026-10-20",
+      "occurred_at": "2026-10-19T16:00:00-04:00",
+      "published_at": "2026-10-20T06:15:00+08:00",
+      "discovered_at": "2026-10-23T16:47:36+08:00",
+      "title": "10月19日美股存储相关股票反弹；不是手机存储采购价涨幅",
+      "summary": "10月20日早间收市稿对应美国10月19日：MU +2.97%、SNDK +5.53%、WDC +6.09%、STX +3.41%。MU是DRAM/NAND，SNDK是Flash/NAND；WDC及STX核心为HDD。",
+      "investment_implication": "纳入供应链情绪观察，不能用股价变动直接估计小米成本或当日收益因果；不调整既有Q2财务、非市场评分或估值倍数。",
+      "source_type": "financial_media_market_data_report",
+      "verification_status": "media_closing_returns_cross_checked",
+      "knowledge_status": "published_before_cutoff_collected_later",
+      "retrospective": true,
+      "observed_date": "2026-10-19",
+      "source_url": "https://finance.eastmoney.com/a/202610203900330484.html",
+      "supporting_source_urls": [
+        "https://finance.sina.com.cn/world/2026-10-20/doc-inivvhfv7615352.shtml",
+        "https://finance.sina.com.cn/jjxw/2026-10-20/doc-inivvsvr7540445.shtml"
+      ]
+    },
+    {
+      "id": "xiaomi_hstech_close_2026_10_20",
+      "date": "2026-10-20",
+      "discovered_at": "2026-10-23T08:52:27+00:00",
+      "title": "10月20日收盘：小米守26.50，恒科创新低",
+      "summary": "小米27.06港元，较10月16日26.66上涨1.50%；恒科4045.91点，较4108.24下跌1.52%，小米超额3.02个百分点。小米最低26.56、收盘高于固定26.50，盘中未跌破；恒科收盘与低点均创新低，止跌未通过。综合61.0→60.8，风险84.0→84.0，覆盖82.5→82.5。这是10月23日补做的回溯评估，不是历史预测。",
+      "investment_implication": "属于市场观察而非催化因果证据；10月23日补录并按真实生成时间追加评分。",
+      "source_type": "market_data_vendor",
+      "verification_status": "closed_ohlc_cross_checked",
+      "source_url": "https://cn.investing.com/equities/xiaomi-historical-data",
+      "supporting_source_urls": [
+        "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+      ]
+    },
+    {
+      "id": "tesla_q3_2026_optimus_early_ramp_20261021",
+      "date": "2026-10-22",
+      "published_at": null,
+      "publication_date": "2026-10-21",
+      "discovered_at": "2026-10-23T17:50:06+08:00",
+      "date_precision": "day",
+      "discovery_precision": "instant",
+      "title": "Tesla正式披露Optimus早期制造爬坡，但未披露数量或节拍",
+      "summary": "10月21日美东盘后披露，对应北京时间10月22日；仅有日级精度。Q3材料第6页列California Optimus为Early Ramp、Texas为Construction，称Fremont高产量线开始制造production-quality机器人。没有给出产量、节拍、外部客户交付或收入，未找到V3型号正式发布表述。",
+      "investment_implication": "更新事实状态，但原初产闸门要求启动且披露数量/节拍；不能仅凭Early Ramp判闸门满足，亦不能上调小米VLA商业化。",
+      "source_type": "official_company_financial_update",
+      "verification_status": "official_pdf_and_sec_filing_read_selected_relevant_sections",
+      "observed_date": "2026-10-21",
+      "updated_at": "2026-10-23T17:50:06+08:00",
+      "access_note": "首次直接open返回工具内部错误，随后通过官方IR目录点击成功读取同一PDF与SEC 10-Q；不是绕过访问控制。；披露日只有日级精度，不虚构分钟；当时已晚于10月20日复盘截止，本轮10月23日可纳入。；未独立验证实际产率或复现机器人任务。",
+      "source_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+      "supporting_source_urls": [
+        "https://ir.tesla.com/press-release/tesla-releases-third-quarter-2026-financial-results",
+        "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+      ]
+    },
+    {
+      "id": "trendforce_emmc_ufs_4q26_20261022",
+      "date": "2026-10-22",
+      "published_at": null,
+      "publication_date": null,
+      "discovered_at": "2026-10-23T17:50:06+08:00",
+      "date_precision": "day",
+      "discovery_precision": "instant",
+      "title": "手机闪存成本出现结构分化，不是所有产品加速涨价",
+      "summary": "4Q26公开摘要称高成本引发买方抵抗、高库存及中国供应商份额增加抑制TLC eMMC/UFS涨幅；MLC eMMC因替代而下跌。1Q27淡季价格趋平台，MLC面临更多下调。",
+      "investment_implication": "原有存储风险应改为分品类、看合约/库存的压力；不能把整体NAND上涨预测一律套给手机，也不能因摘要转缓直接认定小米毛利回升。",
+      "source_type": "independent_research_primary_public_abstract",
+      "verification_status": "official_public_abstract_read_paid_report_not_accessed",
+      "updated_at": "2026-10-22",
+      "access_note": "只有公开摘要，未付费获取分规格合约价表；没有小米采购合同价。；1Q27是研究预测，不是已发生价格；不能外推LPDDR必然同步降价。",
+      "source_url": "https://www.trendforce.com/research/download/RP261022CU"
+    },
+    {
+      "id": "mimo_studio_342_20261022",
+      "date": "2026-10-22",
+      "published_at": null,
+      "publication_date": null,
+      "discovered_at": "2026-10-23T17:50:06+08:00",
+      "date_precision": "day",
+      "discovery_precision": "instant",
+      "title": "MiMo Studio V3.4.2更新音频、工具调用与隐私告知",
+      "summary": "版本日10月22日，页面更新日10月23日；新增VoiceClone声纹使用目的告知、更多音频格式，修复toolcalls格式问题等。",
+      "investment_implication": "支持平台产品维护和可靠性进展，不代表新模型发布或云/模型收入增长。",
+      "source_type": "official_company_product_documentation",
+      "verification_status": "official_document_read",
+      "updated_at": "2026-10-23",
+      "access_note": "未调用付费API、未复现工具调用成功率或产品效果。；没有新增客户、token收入、留存或毛利披露。",
+      "source_url": "https://mimo.mi.com/docs/zh-CN/updates/feature/studio"
+    },
+    {
+      "id": "mimo_v25_retirement_20261021",
+      "date": "2026-10-21",
+      "occurred_at": "2026-10-21T10:00:00+08:00",
+      "published_at": null,
+      "publication_date": null,
+      "discovered_at": "2026-10-23T17:50:06+08:00",
+      "date_precision": "instant",
+      "discovery_precision": "instant",
+      "title": "MiMo V2.5旧模型名称达到公告下线时点",
+      "summary": "旧公告安排10月14日18时自动路由至V2.6，10月21日10时旧模型名称失效；媒体10月21日称已下线。",
+      "investment_implication": "将未来观察节点改为公告时点已到并有媒体确认，不将旧公告重标为10月23日新发布。",
+      "source_type": "official_company_product_documentation",
+      "verification_status": "official_schedule_read_media_confirmation_no_runtime_test",
+      "updated_at": "2026-10-09",
+      "access_note": "官方页更新时间仍为10月9日；本轮未用旧模型名发请求验证所有账户运行状态。；版本切换及新版计价不等于已披露增量营收。",
+      "source_url": "https://mimo.mi.com/docs/zh-CN/updates/deprecate",
+      "supporting_source_urls": [
+        "https://cn.technode.com/post/2026-10-21/xiaomi-mimo-v2-5-retirement/"
+      ]
+    },
+    {
+      "id": "mimo_workbuddy_20261020",
+      "date": "2026-10-20",
+      "published_at": "2026-10-20T19:50:45+08:00",
+      "discovered_at": "2026-10-23T17:50:06+08:00",
+      "date_precision": "day",
+      "discovery_precision": "instant",
+      "title": "媒体报道MiMo-V2.6-Pro接入WorkBuddy",
+      "summary": "IT之家报道称小米技术宣布MiMo-V2.6-Pro上线WorkBuddy。该消息晚于10月20日港股收盘，现可作为增量生态接入观察。",
+      "investment_implication": "支持分发与产品接入，不等于收费合同、调用量、企业收入或盈利兑现。",
+      "source_type": "news_reporting_of_company_statement",
+      "verification_status": "media_body_read_original_post_pending",
+      "updated_at": "2026-10-23T17:50:06+08:00",
+      "access_note": "未取得小米原始社交帖子或腾讯服务公告的准确首发时间。；不将媒体列出的性能排名、全球第一等推广性说法纳入分数。",
+      "source_url": "https://www.ithome.com/1/015/533.htm"
+    },
+    {
+      "id": "xiaomi_buybacks_20261021_22_media",
+      "date": "2026-10-22",
+      "published_at": "2026-10-22T22:04:58+08:00",
+      "discovered_at": "2026-10-23T17:50:06+08:00",
+      "date_precision": "day",
+      "discovery_precision": "instant",
+      "title": "媒体公告摘要：10月21–22日合计回购598.6万股",
+      "summary": "证券时报转载列10月21日190万股、5095.10万港元；10月22日408.6万股、10524.37万港元，后者价格25.70–25.92港元。两日合计598.6万股、约1.561947亿港元。",
+      "investment_implication": "体现资本配置执行，不保证价格底部，不替换Q2现金或稀释股数。",
+      "source_type": "financial_media_company_announcement_summary",
+      "verification_status": "media_body_and_public_tables_cross_checked_primary_filing_pending",
+      "updated_at": "2026-10-23T17:50:06+08:00",
+      "access_note": "金额按媒体万元四舍五入口径，新浪明细10月22日为105243674.2港元；两者精度不同不是冲突。；本轮未取得HKEX原始回购PDF；IR公告页工具读取失败，不能据此认定没有公告。；未发现并核实10月23日新回购公告，不把10月22日数值当今日回购。",
+      "source_url": "https://wap.stockstar.com/detail/IG2026102200041958",
+      "supporting_source_urls": [
+        "https://stock.finance.sina.com.cn/hkstock/rights/01810.html",
+        "https://stockpage.10jqka.com.cn/basicweb/176/K81810/equity.html"
+      ]
+    },
+    {
+      "id": "xiaomi_watch5_beta_20261022",
+      "date": "2026-10-22",
+      "published_at": "2026-10-22T16:24:22+08:00",
+      "discovered_at": "2026-10-23T17:50:06+08:00",
+      "date_precision": "day",
+      "discovery_precision": "instant",
+      "title": "Watch 5新版本内测招募500人，尚非全量推送",
+      "summary": "媒体转述可穿戴业务负责人张雷称启动Watch 5内测，拓展超级岛，增加截屏及游戏模式；先锋计划招募500名用户。",
+      "investment_implication": "纳入手表/手机体验整合观察，不升级为全量稳定版、用户增长或新增销售。",
+      "source_type": "news_reporting_of_management_statement",
+      "verification_status": "media_body_read_official_post_pending",
+      "updated_at": "2026-10-23T17:50:06+08:00",
+      "access_note": "未取得管理层原帖正文及招募结果。；500是招募名额，不是已完成测试人数、销量或活跃用户数。",
+      "source_url": "https://www.ithome.com/1/016/501.htm",
+      "supporting_source_urls": [
+        "https://antutu.com/doc/138076"
+      ]
+    },
+    {
+      "id": "xiaomi_auto_safety_design_center_20261021",
+      "date": "2026-10-21",
+      "published_at": "2026-10-21T19:28:00+08:00",
+      "discovered_at": "2026-10-23T17:50:06+08:00",
+      "date_precision": "day",
+      "discovery_precision": "instant",
+      "title": "汽车大会发言强调安全体系与设计中心，研发计划不等于业绩",
+      "summary": "澎湃原稿记录雷军在汽车大会发言及北京汽车设计中心启用；过去五年硬科技研发1055亿元、未来五年预计超过2000亿元均属发言口径。封面新闻另转述累计交付超过80万辆。",
+      "investment_implication": "可跟踪研发和安全治理，不将累计交付声称拆为十月月交付，不把研发规划记成订单或利润。",
+      "source_type": "original_news_reporting_of_management_statement",
+      "verification_status": "media_bodies_read_company_original_speech_pending",
+      "updated_at": "2026-10-23T17:50:06+08:00",
+      "access_note": "未取得完整公司原始演讲或独立安全验证；安全相关团队规模不等于安全效果。；文中超过11亿IoT连接明确截至Q2，是旧观察期，不是本周新增设备。；不同媒体把设计中心开放写10月20日或21日；保留10月21日发言/报道日期，暂不确认首次开放时刻。",
+      "source_url": "https://www.thepaper.cn/newsDetail_forward_34301600",
+      "supporting_source_urls": [
+        "https://www.thecover.cn/news/eFYWDfFcyMKH90qSdq8Jkw==",
+        "https://www.bbtnews.com.cn/2026/1021/608702.shtml"
+      ]
+    },
+    {
+      "id": "redmi_oct27_event_preview_20261022_23",
+      "date": "2026-10-23",
+      "published_at": "2026-10-23T09:33:00+08:00",
+      "discovered_at": "2026-10-23T17:50:06+08:00",
+      "date_precision": "day",
+      "discovery_precision": "instant",
+      "title": "REDMI 10月27日新品预告：手机、耳机与笔记本待发布",
+      "summary": "IT之家10月23日报道Clip Neo耳夹耳机与K100同场在10月27日19时发布；10月22日另报道REDMI Book 2027同日发布。",
+      "investment_implication": "列为未来产品观察节点，只支持预告；不当作已发布、在售或收入。",
+      "source_type": "news_reporting_of_company_teaser",
+      "verification_status": "search_article_text_read_open_failed",
+      "updated_at": "2026-10-23T17:50:06+08:00",
+      "access_note": "工具打开移动页失败，但搜索返回完整文段和时分；未取得公司原始预告。；不使用无来源自媒体所述销量、配置和售价填充模型。",
+      "source_url": "https://m.ithome.com/html/1016813.htm",
+      "supporting_source_urls": [
+        "https://m.ithome.com/html/1016197.htm"
+      ]
+    },
+    {
+      "id": "xiaomi_hstech_close_2026_10_23",
+      "date": "2026-10-23",
+      "discovered_at": "2026-10-23T09:51:43+00:00",
+      "date_precision": "day",
+      "title": "10月23日收盘：小米重返26.50，恒科单日反弹",
+      "summary": "10月23日小米26.80港元（日+3.88%）、恒科3871.66点（日+2.05%）。相对10月20日，小米-0.96%、恒科-4.31%，小米超额+3.35个百分点。小米低25.88后收回固定26.50，但昨日已跌破，属于重返而非连续守住；恒科仅单日反弹，未确认中期止跌。综合60.8→60.5，风险84.0→84.0，覆盖82.5→82.5。",
+      "investment_implication": "仅为同日市场观察，不是新闻引起涨跌的因果证明；完整收盘核验以16:10为保守检查点，非逐笔收盘时间。",
+      "source_type": "market_data_vendor",
+      "verification_status": "close_low_cross_checked_other_ohlc_conflicts_disclosed",
+      "source_url": "https://www.google.com/finance/quote/1810:HKG",
+      "supporting_source_urls": [
+        "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+      ]
+    },
+    {
+      "id": "xiaomi_q3_2026_board_meeting_scheduled",
+      "date": "2026-10-23",
+      "published_at": "2026-10-23T19:01:00+08:00",
+      "publication_date": "2026-10-23",
+      "discovered_at": "2026-11-07T22:05:51+08:00",
+      "title": "港交所公告：11月24日董事会拟审议三季度业绩；尚未公布结果",
+      "summary": "10月23日签署的公告列明，11月24日拟考虑并批准截至9月30日三个月及九个月的未经审核综合季度业绩；11月7日所读IR成绩目录2026仍列Q1和Q2。",
+      "investment_implication": "财务底稿保留Q2；11月24日是后续检验手机毛利、汽车经营结果的窗口，不是本轮财报数字。",
+      "source_type": "official_company_filing",
+      "verification_status": "official_hkex_pdf_read_directory_cross_checked",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301169.pdf",
+      "supporting_source_urls": [
+        "https://ir.mi.com/financial-information/quarterly-results",
+        "https://6ix.com/news/date-of-board-meeting-179"
+      ]
+    },
+    {
+      "id": "xiaomi_october_2026_deliveries",
+      "date": "2026-11-01",
+      "published_at": "2026-11-01T09:00:00+08:00",
+      "discovered_at": "2026-11-07T22:05:51+08:00",
+      "title": "十月全系汽车交付超过5万辆，为2026年内新高",
+      "summary": "署名小米汽车的11月1日稿件只披露十月交付超过50,000辆，Reuters报道这是年内最高。没有十月SU7/YU7/澎程N70/N90分别交付数、成交均价或利润。",
+      "investment_implication": "确认恢复的是交付量，而非锁单或利润；产品结构、补贴、产能利用率和汽车毛利仍需独立披露。",
+      "source_type": "company_statement_republished",
+      "verification_status": "company_attributed_statement_and_reuters_read",
+      "source_url": "https://finance.sina.com.cn/roll/2026-11-01/doc-inixeuac3251721.shtml",
+      "supporting_source_urls": [
+        "https://www.investing.com/news/stock-market-news/xiaomis-october-ev-deliveries-top-50000-hit-2026-monthly-high-4989416",
+        "https://cnevpost.com/2026/11/01/xiaomi-auto-delivers-over-50000-oct-2026/",
+        "https://cnevpost.com/2026/10/13/xiaomi-auto-sept-2026-deliveries-2/"
+      ]
+    },
+    {
+      "id": "redmi_k100_standard_launch_20261027",
+      "date": "2026-10-27",
+      "published_at": "2026-10-27T19:22:47+08:00",
+      "discovered_at": "2026-11-07T22:05:51+08:00",
+      "title": "REDMI K100标准版正式发布，建议零售价3499元起，双11限时2999元起",
+      "summary": "IT之家发布会报道确认10月27日发布和10月31日10时开售安排。小米商城产品列表列K100起价3499元，12GB+256GB双11特惠2999元、部分地区补贴价2549.15元；这些口径不可混用。",
+      "investment_implication": "从上次报告的产品预告更新为已发布并进入销售期。促销后的定价和销量才决定毛利，挂牌价不能作为实际ASP。",
+      "source_type": "original_news_reporting",
+      "verification_status": "launch_report_and_official_store_listing_read",
+      "source_url": "https://www.ithome.com/0/101/8635.htm",
+      "supporting_source_urls": [
+        "https://www.mi.com/shop",
+        "https://www.xkb.com.cn/articleDetail/533668"
+      ]
+    },
+    {
+      "id": "redmi_companion_products_launch_20261027",
+      "date": "2026-10-27",
+      "published_at": null,
+      "publication_date": "2026-10-27",
+      "discovered_at": "2026-11-07T22:05:51+08:00",
+      "title": "REDMI Clip Neo及Book 2027随K100发布，产品已进入官方商城目录",
+      "summary": "新快报发布会报道列Clip Neo建议售价399元；Book 14/16 2027列11月3日发售安排。官方商城可见耳机、两款笔记本及其6799/6999元起目录价格。",
+      "investment_implication": "证明配套硬件进入零售组合，不能推断跨端付费率、设备增量、销售额或毛利。",
+      "source_type": "original_news_reporting",
+      "verification_status": "launch_report_and_official_store_listing_read",
+      "source_url": "https://www.xkb.com.cn/articleDetail/533668",
+      "supporting_source_urls": [
+        "https://www.mi.com/shop"
+      ]
+    },
+    {
+      "id": "xiaomi_smart_band11_japan_20261104",
+      "date": "2026-11-04",
+      "published_at": "2026-10-30T10:00:00+09:00",
+      "discovered_at": "2026-11-07T22:05:51+08:00",
+      "title": "小米日本将Smart Band 11推向当地零售，11月4日为日本发售日",
+      "summary": "小米技术日本株式会社在PR TIMES署名发稿，10月30日先行购买、11月4日本发售。日本标准款预计含税售价7980日元，11月4–12日早鸟6980日元；公司日本官网有产品页。",
+      "investment_implication": "证实可穿戴产品的日本渠道扩展，不能升级为全球新增销量、用户粘性或手表利润。",
+      "source_type": "official_company_release_syndicated",
+      "verification_status": "company_authored_release_and_official_product_page_read",
+      "source_url": "https://prtimes.jp/main/html/rd/p/000000260.000098799.html",
+      "supporting_source_urls": [
+        "https://www.mi.com/jp/product/xiaomi-smart-band-11/"
+      ]
+    },
+    {
+      "id": "xiaomi_buybacks_20261027_28",
+      "date": "2026-10-28",
+      "published_at": null,
+      "publication_date": "2026-10-28",
+      "discovered_at": "2026-11-07T22:05:51+08:00",
+      "title": "两日实际购回390.60万股B股，合计约9999.37万港元，均拟注销",
+      "summary": "两份公司翌日披露报表第7页：10月27日购回1,954,600股、49,994,954.26港元；10月28日1,951,400股、49,998,770.80港元。公司填写的是拟注销。",
+      "investment_implication": "资本配置执行可核验，但不保证股价底部；未注销不能直接从10月底总股数或Q2摊薄EPS分母扣除。",
+      "source_type": "official_company_filing_mirror",
+      "verification_status": "issuer_filing_pdfs_read_on_public_mirror_media_crosscheck",
+      "source_url": "https://bulletin.webull.com/HK_NotTextAnnouncement/2026/10/28/846536935074.PDF",
+      "supporting_source_urls": [
+        "https://bulletin.webull.com/HK_NotTextAnnouncement/2026/10/27/846446928879.PDF",
+        "https://finance.eastmoney.com/a/202610283912676278.html",
+        "https://www.webull.hk/quote/hkg-01810/releases"
+      ]
+    },
+    {
+      "id": "xiaomi_oct2026_monthly_equity_return_20261105",
+      "date": "2026-11-05",
+      "published_at": null,
+      "publication_date": "2026-11-05",
+      "discovered_at": "2026-11-07T22:05:51+08:00",
+      "title": "十月底已发行股份257.9632亿股，待注销回购股不等于股本已减少",
+      "summary": "11月5日呈交的月报列截至10月31日已发行（不含库存）A股4,429,236,628、B股21,367,083,129，相加25,796,319,757；两类库存均为0。B股月增1,607,240来自期权行权，另62,379,000股尚待注销。",
+      "investment_implication": "独立存为期末实际已发行股数；不能替代Q2按期加权的已摊薄权益股数或每股盈利，不能将待注销股份再减一次。",
+      "source_type": "official_company_filing_mirror",
+      "verification_status": "issuer_monthly_return_read_pages_1_2_3_7_9",
+      "source_url": "https://bulletin.webull.com/HK_NotTextAnnouncement/2026/11/05/847211770286.PDF",
+      "supporting_source_urls": [
+        "https://www.webull.hk/quote/hkg-01810/releases"
+      ]
+    },
+    {
+      "id": "xiaomi_auto_international_department_media_20261106",
+      "date": "2026-11-06",
+      "occurred_at": null,
+      "published_at": "2026-11-06T17:03:00+08:00",
+      "discovered_at": "2026-11-07T22:05:51+08:00",
+      "title": "媒体：小米汽车成立国际业务部；属出海筹备，不是出口订单",
+      "summary": "新浪科技独家报道称汽车业务近日成立国际业务部，由副总裁于立国兼任总经理，涉及市场、销售、交付物流等职能。准确内部生效日未披露。",
+      "investment_implication": "组织建设信号，与海外量产、交付、订单及盈利分列。发布于11月6日17:03港股收盘后，不用来解释当日收盘涨跌。",
+      "source_type": "original_news_reporting",
+      "verification_status": "original_media_report_read_internal_notice_unavailable",
+      "source_url": "https://finance.sina.com.cn/tob/2026-11-06/doc-inixuure5672536.shtml"
+    },
+    {
+      "id": "tesla_v3_mass_production_readiness_20261019_backfill",
+      "date": "2026-10-19",
+      "published_at": "2026-10-19T07:04:06-04:00",
+      "publication_date": "2026-10-19",
+      "discovered_at": "2026-11-07",
+      "title": "补录旧文件：Tesla 股东材料已点名 Optimus V3 面向量产准备",
+      "summary": "10月19日向SEC提交的股东年报/委托书材料列示已为V3量产做准备。此前10月21日美股盘后的Q3更新说明Fremont生产质量级机器人的早期爬坡，Texas仍在建设；这两份材料的措辞和日期不能合并成11月的新发布。",
+      "investment_implication": "提高对代际名称及制造准备的证据强度；不能据此认定V3正式面市、已大批量出货、有外部客户付费或小米获得供货订单。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read_later_milestones_unconfirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf",
+      "supporting_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/0001104659-26-116718-index.htm",
+        "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf",
+        "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+      ]
+    },
+    {
+      "id": "mimo_code_v0116_20261026",
+      "date": "2026-10-26",
+      "published_at": "2026-10-26T09:44:36Z",
+      "publication_date": "2026-10-26",
+      "discovered_at": "2026-11-07",
+      "title": "MiMo Code v0.1.16 发布，更新开发者工具链",
+      "summary": "官方发行说明将旧 Compose 工作流替换为 build 模式下的 /compose-next，并改为按需发现、加载 MCP 工具。",
+      "investment_implication": "这是客户端工具发布，可跟踪开发者使用与留存；不是新的 MiMo 基座，也不是新增付费客户、活跃用户或收入的统计。",
+      "source_type": "official_company_repository",
+      "verification_status": "official_repository_read",
+      "source_url": "https://github.com/XiaomiMiMo/MiMo-Code/releases/tag/v0.1.16"
+    },
+    {
+      "id": "xiaomi_dexterous_hand_20261027",
+      "date": "2026-10-27",
+      "published_at": "2026-10-27T12:26:33+08:00",
+      "publication_date": "2026-10-27",
+      "discovered_at": "2026-11-07",
+      "title": "小米披露工业仿生灵巧手研发：21 自由度、全掌 1,500 触觉点",
+      "summary": "IT之家转述“小米技术”：团队从16个典型工段的2,579项标准作业流程中选取1,827项采集/分析，设计21自由度、26电机混合驱动、1,500点全掌触觉的灵巧手。",
+      "investment_implication": "增加“真实工艺需求→触觉采集→末端执行器设计”证据；1,827是分析过的流程数，不是已部署工位、销售台数或VLA训练小时数。本轮未核到外部订单、良率、寿命或单件成本。",
+      "source_type": "news_reporting_of_company_statement",
+      "verification_status": "media_body_read_original_post_pending",
+      "source_url": "https://www.ithome.com/1/018/345.htm",
+      "supporting_source_urls": [
+        "https://kjj.gz.gov.cn/xydt/content/post_11076939.html"
+      ]
+    },
+    {
+      "id": "tesla_proxy_board_fremont_20261029_us",
+      "date": "2026-10-30",
+      "published_at": "2026-10-29T17:00:20-04:00",
+      "publication_date": "2026-10-29",
+      "discovered_at": "2026-11-07",
+      "title": "Tesla 董事会重申 Fremont Optimus 生产线；年度会议仍待召开",
+      "summary": "美国东部10月29日17:00提交的DEFA14A重申Fremont高量生产线作为制造布局；会议安排为12月3日15:00美国中部时间，即北京时间12月4日05:00。现场席位报名截止为美国中部11月6日23:59（北京11月7日13:59），不是股东大会或产品发布。",
+      "investment_implication": "保留正式发布、可复核实际台数与节拍、跨厂投用、外部重复订单和利润等观察条件。产线定位不等于实现设计产能；未据此调整小米收入或利润。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read_later_milestones_unconfirmed",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926120263/tm267596d8_defa14a.htm",
+      "supporting_source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1318605/000110465926120263/0001104659-26-120263-index.html",
+        "https://ir.tesla.com/_flysystem/s3/sec/000110465926116948/tm267596d7_defa14a-gen.pdf",
+        "https://www.votetesla.com/"
+      ]
+    },
+    {
+      "id": "mobile_dram_contract_4q26_20261030",
+      "date": "2026-10-30",
+      "publication_date": "2026-10-30",
+      "discovered_at": "2026-11-07",
+      "title": "TrendForce：4Q26 手机移动 DRAM 合约价预计高位持平至小涨",
+      "summary": "公开研究摘要预计手机用移动DRAM第四季度合约价在高位持平至小幅上涨：品牌备货趋谨慎，消费端现货松动，但服务器与AI挤占部分产能。供应商、应用品种和现货/合约口径不同。",
+      "investment_implication": "手机BOM仍有压力，但不能把服务器DRAM涨幅、厂商股价或短期现货价格套用到小米。研究摘要没有小米合约单价、库存天数或当季手机毛利率，不足以上调或下调毛利实绩。",
+      "source_type": "independent_research_primary_public_abstract",
+      "verification_status": "official_public_abstract_read_paid_report_not_accessed",
+      "source_url": "https://www.trendforce.com/research/download/RP261030GV",
+      "supporting_source_urls": [
+        "https://www.trendforce.com/research/download/RP261022CU",
+        "https://ir.mi.com/static-files/4a85fc36-8a6d-4c24-b45b-b18d5d162e6c"
+      ]
+    },
+    {
+      "id": "tesla_december_order_rumor_20261030_us",
+      "date": "2026-10-31",
+      "publication_date": "2026-10-30",
+      "discovered_at": "2026-11-07",
+      "title": "12月开放 Optimus 下单的传闻未获证实",
+      "summary": "10月30日美西同期媒体文章嵌入马斯克对含“12月能否下单”及玩笑请求帖的一词否定回复。报道标注15:08美西（北京10月31日早）；未读到Tesla正式订单开放、售价、订金或客户交付公告。",
+      "investment_implication": "不要把预订传闻列为商业化兑现。单词回复本身不足以界定未来所有候补登记安排；董事会材料及生产线状态是不同证据。",
+      "source_type": "news_reporting_of_management_statement",
+      "verification_status": "media_body_read_official_post_pending",
+      "access_note": "原帖直读403；同期文章内嵌链接的post ID 2116291272604516401解码时间为2026-10-30T22:08:52Z，用于交叉核对日期，不代替正文核验。",
+      "source_url": "https://teslanorth.com/2026/10/30/elon-optimus-orders-december/",
+      "supporting_source_urls": [
+        "https://x.com/elonmusk/status/2116291272604516401",
+        "https://www.motor1.com/news/814187/tesla-optimus-reservation-confusion-explained/"
+      ]
+    },
+    {
+      "id": "xiaomi_auto_world_model_20_arxiv_v1_20261101",
+      "date": "2026-11-01",
+      "publication_date": null,
+      "discovered_at": "2026-11-07",
+      "title": "小米汽车 World Model 2.0：作者提交闭环仿真与策略学习预印本",
+      "summary": "作者在11月1日UTC提交v1，介绍多视角、支持流式推演的因果世界模型，用于闭环仿真/训练与世界动作模型；作者论文正文与项目页可读。此处日期是提交日，不等于正式量产或可证实的首次公开推送时刻。",
+      "investment_implication": "补强汽车数据用于场景预测与策略学习的研究证据。不能据论文认定已部署到消费者车辆、改善道路安全指标，或把汽车数据量计入机器人XR-1训练时长。",
+      "source_type": "company_research_preprint",
+      "verification_status": "author_preprint_and_project_read_not_reproduced",
+      "source_url": "https://arxiv.org/abs/2611.01677",
+      "supporting_source_urls": [
+        "https://arxiv.org/html/2611.01677v1",
+        "https://xiaomiautoworldmodel.github.io/CausalWorldModel/"
+      ]
+    },
+    {
+      "id": "xiaomi_robot_factory_apartment_20261103",
+      "date": "2026-11-03",
+      "published_at": "2026-11-03T14:01:46+08:00",
+      "publication_date": "2026-11-03",
+      "discovered_at": "2026-11-07",
+      "title": "小米机器人：单工站整班验证，青年公寓完成长程任务验证",
+      "summary": "据小米对外披露的媒体正文，中控台侧盖板排序工站首次挑战8小时作业，可自主纠偏并与产线协同。XR-1驱动的青年公寓试运营验证持续超过30分钟、覆盖3个房间及50余项任务。大会官方名单另证实小米机器人操作基座模型获奖。",
+      "investment_implication": "这是不同任务/场景的可行性进展。8小时不是多厂区长期可用率，7月螺母工位98%不可移植到本工位；3个房间是一次长程验证范围，不是3处独立商业部署。未披露付费外部客户、复购或单位经济性。",
+      "source_type": "news_reporting_of_company_statement",
+      "verification_status": "media_body_read_original_post_pending",
+      "access_note": "官方会务页核验奖项；现场性能来自公司披露的媒体报道，未独立复现。",
+      "source_url": "https://www.ithome.com/1/021/525.htm",
+      "supporting_source_urls": [
+        "https://www.ncsti.gov.cn/kjdt/xwjj/202611/t20261104_261294.html",
+        "https://cn.wicinternet.org/2026-11/03/content_39082072.htm"
+      ]
+    },
+    {
+      "id": "mimo_platform_billing_openapi_20261103",
+      "date": "2026-11-03",
+      "publication_date": "2026-11-03",
+      "discovered_at": "2026-11-07",
+      "title": "MiMo V2.2.0 开放账务查询 API：实付与赠金可分辨",
+      "summary": "小米官方变更日志列示按日查询模型/插件用量、次数与消费金额；账单可区分原价、折扣、赠金核销与最终实付，并可查询余额和套餐余量。",
+      "investment_implication": "从可收费产品进一步走向企业成本分摊与对账；这是客户侧功能，不是全平台实付金额披露。须等待独立收入、付费客户留存和推理毛利，不能把调用量或充值额度当收入。",
+      "source_type": "official_company_product_documentation",
+      "verification_status": "official_document_read",
+      "source_url": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform"
+    },
+    {
+      "id": "trendforce_reballed_lpdram_20261106",
+      "date": "2026-11-06",
+      "publication_date": "2026-11-06",
+      "discovered_at": "2026-11-07",
+      "title": "TrendForce：低价位手机采用再植球内存或增加，属行业估计",
+      "summary": "研究机构估计再植球内存在智能手机中渗透率2026年约3%–4%、2027年或达7%–9%，集中入门/预算机型。年度机型渗透率不等于LPDRAM位元需求占比。",
+      "investment_implication": "这反映行业成本与可靠性/保修之间的权衡。2027是预估，不是已实现；研究未指名小米采购，不据此更改小米成本或毛利率。",
+      "source_type": "independent_research_primary",
+      "verification_status": "research_body_read_not_reproduced",
+      "source_url": "https://www.trendforce.com/presscenter/news/20261106-13297.html"
+    },
+    {
+      "id": "omdia_q3_20261029",
+      "date": "2026-10-29",
+      "discovered_at": "2026-11-07T14:15:15+00:00",
+      "title": "Omdia：三季度小米手机出货3,070万部，同比降29%",
+      "summary": "全球sell-in口径：小米3,070万部、份额12%；去年同期4,340万部、份额14%。行业同期下降20%。",
+      "investment_implication": "比上一版的份额估计多了绝对量及同比；不是公司Q3利润，不能推算实际毛利。",
+      "source_type": "independent_research_primary",
+      "verification_status": "official_document_read",
+      "source_url": "https://omdia.tech.informa.com/pr/2026/oct/global-smartphone-shipments-fell-20percent-in-3q26-the-lowest-third-quarter-total-since-2013"
+    },
+    {
+      "id": "hk_liquidity_nov6",
+      "date": "2026-11-06",
+      "discovered_at": "2026-11-07T14:15:15+00:00",
+      "title": "港元拆息回落；美国波动率仍高于10月23日",
+      "summary": "香港基本利率4.25%未变，1个月HIBOR 2.77893%→2.56113%，收市总结余541.25亿→540.21亿港元。VIX美股11/6收25.64，须在港股收盘后解读。",
+      "investment_implication": "美元风险偏好和港元同业资金条件是两组指标；均非南向净流量或股价的单一原因。",
+      "source_type": "official_government_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://apidocs.hkma.gov.hk/documentation/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity/"
+    },
+    {
+      "id": "xiaomi_hstech_20261106",
+      "date": "2026-11-06",
+      "discovered_at": "2026-11-07T14:15:15+00:00",
+      "title": "11月6日收盘：小米两周大幅跑赢，周五冲高回落",
+      "summary": "小米成交3.039亿股，高31.74、低30.22、收30.38；恒科收4078.23、跌1.83%。10/30小米26.48时恒科盘中低3706.30，不与11月31港元高位拼成同日截面。",
+      "investment_implication": "交易日对齐后区分两周涨幅与单日回撤；新闻相邻不等于新闻导致价格变化。",
+      "source_type": "market_data_vendor",
+      "verification_status": "market_data_cross_checked",
+      "source_url": "https://www.google.com/finance/quote/1810:HKG"
+    },
+    {
+      "id": "xiaomi_cpca_oct2026_retail_wholesale_20261109",
+      "date": "2026-11-09",
+      "published_at": "2026-11-09T15:41:07+08:00",
+      "discovered_at": "2026-11-11T16:55:11+08:00",
+      "title": "乘联分会口径：十月小米国内零售50,123辆，批发50,168辆",
+      "summary": "11月9日行业月报发布，记者查阅得小米国内零售50,123辆、批发50,168辆；中国汽车流通协会9月月报同口径国内零售40,015辆，十月较九月+10,108辆（+25.26%）。公司11月1日披露的十月交付仍为超过50,000辆。",
+      "investment_implication": "新增行业口径的零售规模与增长证据，支持十月交付爬坡判断；不得把零售或批发精确值回填为公司交付，不由销量推断汽车毛利或销售收入。",
+      "source_type": "original_news_reporting",
+      "verification_status": "report_body_read_cross_checked",
+      "source_url": "https://www.ithome.com/1/024/335.htm",
+      "supporting_source_urls": [
+        "https://www.thepaper.cn/newsDetail_forward_34440903",
+        "https://cnevpost.com/2026/11/10/china-nev-share-oct-2026/",
+        "https://www.cada.cn/Trends/info_91_10580.html",
+        "https://finance.sina.com.cn/roll/2026-11-01/doc-inixeuac3251721.shtml"
+      ]
+    },
+    {
+      "id": "xiaomi_oct2026_models_retail_20261110",
+      "date": "2026-11-10",
+      "published_at": "2026-11-10T08:37:29+08:00",
+      "discovered_at": "2026-11-11T16:55:11+08:00",
+      "title": "10月分车型零售：澎程两款共27,132辆，占小米四款合计54.13%",
+      "summary": "IT之家转述雷军分享的20万元以上新能源汽车零售榜：N70 14,545辆、N90 12,587辆、SU7 12,954辆、YU7 10,037辆；合计50,123辆，与乘联分会披露的小米国内零售总量一致。",
+      "investment_implication": "澎程在首个完整自然销售月占小米四款国内零售过半；改善产品结构可见度，不证明增量均为新客户、无内部替代、无促销或毛利改善。",
+      "source_type": "news_reporting_of_management_statement",
+      "verification_status": "media_body_read_official_post_pending",
+      "source_url": "https://www.ithome.com/1/024/592.htm",
+      "supporting_source_urls": [
+        "https://www.ithome.com/1/024/335.htm"
+      ]
+    },
+    {
+      "id": "xiaomi_hkex_buyback_20261109",
+      "date": "2026-11-09",
+      "published_at": null,
+      "publication_date": "2026-11-09",
+      "discovered_at": "2026-11-11T16:55:11+08:00",
+      "title": "港交所翌日披露：11月9日购回B股165.50万股，拟注销",
+      "summary": "公司11月9日呈交的翌日披露表第8页：当日购回1,655,000股B股，价格30.08–30.24港元，付出49,892,788.50港元，拟全数注销。",
+      "investment_implication": "证实本轮窗口新增一笔实际回购，不自动上调估值或视为底部；未注销部分仍计入已发行股份，不从账面总股数重复扣减。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900806_c.pdf"
+    },
+    {
+      "id": "xiaomi_class_b_share_return_20261109",
+      "date": "2026-11-09",
+      "published_at": null,
+      "publication_date": "2026-11-09",
+      "discovered_at": "2026-11-11T16:55:11+08:00",
+      "title": "B股期末结存增加219.96万股：股份计划新发行，与当日回购分列",
+      "summary": "11月9日披露表列10月31日B股21,367,083,129股，11月2–9日六次股份计划新发行后，11月9日为21,369,282,729股，库存B股0。该表直接列示的A+B总数25,796,319,757对应10月底，而非11月9日。",
+      "investment_implication": "可在股本监测行比较B股+2,199,600股，不能当成11月9日A+B直接披露，也不能更换Q2按期加权的摊薄EPS分母。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900806_c.pdf",
+      "supporting_source_urls": [
+        "https://bulletin.webull.com/HK_NotTextAnnouncement/2026/11/05/847211770286.PDF"
+      ]
+    },
+    {
+      "id": "cfm_mobile_memory_weekly_quotes_20261110",
+      "date": "2026-11-10",
+      "published_at": "2026-11-10T11:00:00+08:00",
+      "publication_date": "2026-11-10",
+      "discovered_at": "2026-11-11",
+      "date_precision": "minute",
+      "discovery_precision": "day",
+      "title": "CFM手机存储周报价：LPDDR与UFS 2.2持平，低容量eMMC降价",
+      "summary": "11月10日11:00（香港时间）CFM供应商原表显示：LPDDR5X 64Gb为114美元、96Gb为175美元；UFS 2.2 128GB为33美元、256GB为60美元，均较前一报价周持平。eMMC 5.1的8/16/32/64GB每件均降1美元，周变动分别为−5.71%/−5.41%/−5.26%/−5.26%，128/256GB持平。",
+      "investment_implication": "当周报价表明低容量eMMC压力有所缓解，不能泛化为手机DRAM或所有NAND普降。CFM是市场周报价，不是小米合同价、进货组合或出厂成本；TrendForce季度预测与CFM周报价不可作同口径增减。保留Q2手机毛利率8.5%为已披露旧值，不推算Q3。",
+      "source_type": "market_data_vendor",
+      "verification_status": "provider_weekly_price_tables_read_not_company_contracts",
+      "source_url": "https://chinaflashmarket.com/price/emmc",
+      "supporting_source_urls": [
+        "https://chinaflashmarket.com/price/lpddr",
+        "https://chinaflashmarket.com/price/ufs"
+      ]
+    },
+    {
+      "id": "close_xiaomi_hstech_20261111",
+      "date": "2026-11-11",
+      "discovered_at": "2026-11-11T08:59:54+00:00",
+      "title": "11/11收盘：小米缩量回落，三日仍略跑赢恒科",
+      "summary": "小米30.10港元，恒科4027.06点；相对11/6分别−0.92%和−1.25%，超额+0.33个百分点。",
+      "investment_implication": "收盘改变周期输入，不据同期资讯给涨跌作因果分解。",
+      "source_type": "market_data_vendor",
+      "verification_status": "media_close_report_cross_checked",
+      "source_url": "https://www.google.com/finance/quote/1810:HKG",
+      "supporting_source_urls": [
+        "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26111100701"
+      ]
+    },
+    {
+      "id": "xiaomi_q3_2026_results_20261124",
+      "date": "2026-11-24",
+      "published_at": null,
+      "publication_date": "2026-11-24",
+      "discovered_at": "2026-11-27T01:28:37+08:00",
+      "title": "Q3正式披露：手机毛利修复，集团利润与汽车/AI亏损仍承压",
+      "summary": "Q3收入107.239525bn、调整净利4.883851bn，同比-5.2%/-56.8%。手机30.7m台、同比-29.1%，ASP1486.1元，毛利9.2%；新能源汽车/AI分部收入23.883565bn、毛利19.2%、经营亏损3.4bn；交付100,975辆。",
+      "investment_implication": "替换Q2财务底稿；手机毛利修复与出货下滑并存，不能以ASP上涨抵消利润和现金流风险。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf",
+      "supporting_source_urls": [
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf",
+        "https://ir.mi.com/static-files/64e70c31-b94e-4e0e-9eaf-bb28f922613f"
+      ]
+    },
+    {
+      "id": "xiaomi_q3_2026_operating_cash_flow_20261124",
+      "date": "2026-11-24",
+      "published_at": null,
+      "publication_date": "2026-11-24",
+      "discovered_at": "2026-11-27T01:28:37+08:00",
+      "title": "Q3单季经营现金流转为净流出230.344亿元",
+      "summary": "公告p28表头明确单季，经营现金流-23.0344bn，对照Q2+3.8422bn；p29称Q3库存增加25.4bn为主要营运资金因素。9M经营现金流另为-20.984274bn。",
+      "investment_implication": "显著提高库存周转、现金转换和资金消耗监测优先级；未披露库存分业务构成，不归因单一汽车或AI。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf"
+    },
+    {
+      "id": "xiaomi_q3_2026_aiot_and_ranks_20261124",
+      "date": "2026-11-24",
+      "published_at": null,
+      "publication_date": "2026-11-24",
+      "discovered_at": "2026-11-27T01:28:37+08:00",
+      "title": "AIoT连接设备12.035亿，互联网毛利下降",
+      "summary": "9月底AIoT连接设备1,203.5m、同比+16.2%；9月全球MAU771.9m。IoT季度收入27.153274bn、毛利21.7%，互联网收入9.450235bn、毛利73.8%。公司引述Omdia，Q3可穿戴腕带与TWS全球排名均第二。",
+      "investment_implication": "终端规模继续扩大，但用户数、排名与收入利润转化分别衡量。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf"
+    },
+    {
+      "id": "xiaomi_international_devices_20261117",
+      "date": "2026-11-17",
+      "published_at": null,
+      "publication_date": null,
+      "discovered_at": "2026-11-27T01:28:37+08:00",
+      "title": "小米18 Pro系列及新可穿戴产品国际上市",
+      "summary": "Q3演示材料明确18 Pro/Pro Max于11月17日国际发布，起价1399/1599欧元。西班牙官网条款列11/17起销售及优惠，包括18 Pro/Max、Watch S5 41mm、Smart Band11和Clip。",
+      "investment_implication": "国际渠道增加产品供给，尚无新产品可比销量和毛利证据；促销可售库存不当销量。",
+      "source_type": "official_product_or_service",
+      "verification_status": "official_page_body_read",
+      "source_url": "https://www.mi.com/es/support/terms/lanzamiento-de-xiaomi-18-pro-series/",
+      "supporting_source_urls": [
+        "https://ir.mi.com/static-files/64e70c31-b94e-4e0e-9eaf-bb28f922613f"
+      ]
+    },
+    {
+      "id": "xiaomi_share_cancellation_20261117",
+      "date": "2026-11-17",
+      "published_at": null,
+      "publication_date": "2026-11-17",
+      "discovered_at": "2026-11-27T01:28:37+08:00",
+      "title": "实际注销5847.3万B股；A转B同时发生",
+      "summary": "11/17港交所表：注销58,473,000股B股；另有10,038,762股A转B和11/16–17股份计划新发行114,000股。11/17期末B股21,321,403,291，A股4,419,197,866；两类合计25,740,601,157（本研究求和）。",
+      "investment_implication": "实际注销与拟回购分开；A转B不减少总股本，期末股份不能替代Q3 weighted EPS分母。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1117/2026111701116_c.pdf"
+    },
+    {
+      "id": "xiaomi_ytd_buyback_through_20261119",
+      "date": "2026-11-24",
+      "published_at": null,
+      "publication_date": "2026-11-24",
+      "discovered_at": "2026-11-27T01:28:37+08:00",
+      "title": "公司确认年初至11/19累计回购约131.06亿港元",
+      "summary": "Q3公告p45–46：年初至11/19累计购回431,540,000股B股，总代价约HKD13,106,128,202；11/17注销单独披露。",
+      "investment_implication": "可更新年度执行额，但不得误标为Q3或截至11/27累计回购，不把买回价格当股价底部。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf"
+    },
+    {
+      "id": "xiaomi_buyback_media_20261124",
+      "date": "2026-11-24",
+      "published_at": "2026-11-24T18:07:00+08:00",
+      "publication_date": "2026-11-24",
+      "discovered_at": "2026-11-27T01:28:37+08:00",
+      "title": "媒体披露11/24购回188.8万股，原翌日表待取得",
+      "summary": "南方财经网18:07报道（东方财富转载）称11/24买回1,888,000股，价格26.34–26.54港元、总额约49.9259百万港元，拟注销。",
+      "investment_implication": "增加回购持续性观察，暂按媒体转述公司文件等级；不与年初累计或不等长窗口算力度环比。",
+      "source_type": "original_news_reporting",
+      "verification_status": "report_body_read_official_document_pending",
+      "source_url": "https://finance.eastmoney.com/a/202611243938545660.html"
+    },
+    {
+      "id": "xiaomi_awards_20261125",
+      "date": "2026-11-25",
+      "published_at": null,
+      "publication_date": "2026-11-25",
+      "discovered_at": "2026-11-27T01:28:37+08:00",
+      "title": "股份奖励授出5783.09万股，另授小米香港期权12.52万份",
+      "summary": "公司8页公告镜像：向4,442人授57,830,912股奖励股份，归属期11/26/2026–11/25/2030；子公司小米香港向3人授125,200份期权，标的为小米香港股份，行使价每股0.1美元。",
+      "investment_implication": "需监测激励费用与潜在摊薄；授出≠全部当日发行，子公司期权不直接加入上市公司普通股数。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "issuer_document_mirror_read",
+      "source_url": "https://pdf.dfcfw.com/pdf/H2_AN202611251832038655_1.pdf"
+    },
+    {
+      "id": "mimo_studio_claw_20261112",
+      "date": "2026-11-12",
+      "published_at": null,
+      "publication_date": "2026-11-12",
+      "discovered_at": "2026-11-27",
+      "date_precision": "day",
+      "discovery_precision": "day",
+      "title": "MiMo Studio与Claw更新交互与稳定性",
+      "summary": "官方更新日志列出11/12 Studio V3.4.5的对话管理、多模态文件输入及下载修复；Claw V2.1.2修复并行会话串台、退出登录后的历史清理等问题。",
+      "investment_implication": "属于产品可用性进步；不代表新基座模型、活跃用户增长或付费留存已被证实。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_product_changelog_read",
+      "source_url": "https://mimo.mi.com/docs/zh-CN/updates/feature/studio",
+      "supporting_source_urls": [
+        "https://mimo.mi.com/docs/zh-CN/updates/feature/claw"
+      ]
+    },
+    {
+      "id": "mimo_code_v0117_20261113",
+      "date": "2026-11-13",
+      "published_at": "2026-11-13T08:02:45Z",
+      "publication_date": "2026-11-13",
+      "discovered_at": "2026-11-27",
+      "date_precision": "second",
+      "discovery_precision": "day",
+      "title": "MiMo-Code发布v0.1.17，改进配置、双凭证和中文记忆检索",
+      "summary": "官方Release支持小米API与Token Plan凭证同时登录、中文子串记忆召回，并调整模型配置读取及额度耗尽后的重试行为。GitHub记录发行时间为11/13 08:02:45 UTC。",
+      "investment_implication": "证明开发工具持续交付；本轮没有运行软件复验，也没有可比新增用户、实际付费或单位推理利润数据。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_release_read_not_runtime_tested",
+      "source_url": "https://github.com/XiaomiMiMo/MiMo-Code/releases/tag/v0.1.17"
+    },
+    {
+      "id": "mimo_tokenplan_ultraspeed_20261119",
+      "date": "2026-11-19",
+      "published_at": null,
+      "publication_date": "2026-11-19",
+      "discovered_at": "2026-11-27",
+      "date_precision": "day",
+      "discovery_precision": "day",
+      "title": "MiMo TokenPlan Pro/Max限时接入UltraSpeed",
+      "summary": "平台V2.2.3公告称，Pro与Max套餐限时开放MiMo-V2.6-Pro-UltraSpeed；11/12的V2.2.2另增加退款撤销功能。基座发布目录仍以9/22的V2.6为最新项。",
+      "investment_implication": "新增的是订阅产品权益。不能把限时开放改为永久权益，也不能从社区所谓额度迁移推断付费留存、提价成功或新V2.7发布。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_product_changelog_read",
+      "source_url": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform"
+    },
+    {
+      "id": "trendforce_nand_2027_downcycle_20261119",
+      "date": "2026-11-19",
+      "published_at": null,
+      "publication_date": "2026-11-19",
+      "discovered_at": "2026-11-27",
+      "date_precision": "day",
+      "discovery_precision": "day",
+      "title": "TrendForce下调NAND展望，预测1Q27整体合约价下跌0–5%",
+      "summary": "原机构11/19公开研究将4Q26整体NAND合约涨幅预测降至8–13%，并预计1Q27环比−5%至0%、2Q27各类NAND进入下行。理由包括中国云厂商订单削减、消费需求压力与供给增长。",
+      "investment_implication": "NAND成本前景较上版改善，但这是全行业预测，不是小米合同价或已实现毛利；也不能套用到DRAM。终端需求减弱同时可能影响销量。",
+      "source_type": "independent_research_primary",
+      "verification_status": "research_body_read_forecast_not_realized",
+      "source_url": "https://www.trendforce.com/presscenter/news/20261119-13314.html"
+    },
+    {
+      "id": "tesla_fsd15_optimus_shared_encoder_20261122",
+      "date": "2026-11-22",
+      "published_at": "2026-11-21T19:53:14Z",
+      "publication_date": "2026-11-21",
+      "discovered_at": "2026-11-27",
+      "date_precision": "second",
+      "discovery_precision": "day",
+      "title": "Tesla FSD v15原文确认与Optimus共用视觉编码器",
+      "summary": "已直接读取TeslaSI原帖完整正文：FSD v15升级的视觉编码器由FSD、Robotaxi和Optimus共用，使用互联网视频训练。发布为UTC 11/21 19:53，对应香港11/22 03:53；Tesla另一原帖确认开始推送FSD v15。",
+      "investment_implication": "这是汽车与机器人数据/模型复用的实质官方证据，可用于对标小米生态协同；不等于机器人自主任务能力或量产验证。原帖25倍改善是公司对车辆干预指标的主张，本轮未复现，绝不用于提高机器人成功率或小米评分。",
+      "source_type": "official_company_social_post",
+      "verification_status": "original_social_post_read_not_independently_reproduced",
+      "source_url": "https://x.com/TeslaSI/status/2124229673056113100",
+      "supporting_source_urls": [
+        "https://x.com/Tesla/status/2124222447855743019",
+        "https://electrek.co/2026/11/21/tesla-fsd-v15-rollout-25x-safety-reality-view/"
+      ]
+    },
+    {
+      "id": "tesla_ai5_optimus_allocation_20261122",
+      "date": "2026-11-22",
+      "published_at": "2026-11-22T12:09:54Z",
+      "publication_date": "2026-11-22",
+      "discovered_at": "2026-11-27",
+      "date_precision": "second",
+      "discovery_precision": "day",
+      "title": "Musk重申AI5面向Optimus、汽车保留AI4",
+      "summary": "已直接读取Musk在11/22的原回复：AI5将用于Optimus，汽车继续AI4。该回复没有给出新芯片交付日期、芯片数量或机器人台数。",
+      "investment_implication": "这是管理层资源分配方向，不能作为AI5已经装机或V3开始对外销售的证明；原有量产及外部订单闸门不因此通过。",
+      "source_type": "management_social_statement",
+      "verification_status": "original_social_post_read_forward_looking",
+      "source_url": "https://x.com/elonmusk/status/2124475458150334900",
+      "supporting_source_urls": [
+        "https://teslanorth.com/2026/11/22/tesla-ai4-ai5-optimus/"
+      ]
+    },
+    {
+      "id": "tesla_world_model_optimus_3d_labeling_20261122",
+      "date": "2026-11-23",
+      "published_at": "2026-11-22T17:45:14Z",
+      "publication_date": "2026-11-22",
+      "discovered_at": "2026-11-27",
+      "date_precision": "second",
+      "discovery_precision": "day",
+      "title": "Tesla工程师称共用世界模型支持Optimus三维标注",
+      "summary": "已直接读取Julian Ibarz原帖：较大的世界模型由Autopilot与Optimus共用，并用于Optimus的三维标注。发于UTC 11/22 17:45，对应香港11/23 01:45。",
+      "investment_implication": "补充了视觉编码器以外的数据链复用路径；属于员工技术说明，未取得公开权重、独立复验、机器人任务成功率或付费客户数据。不得把汽车上的部署数量当成人形机器人的部署数量。",
+      "source_type": "company_engineer_social_statement",
+      "verification_status": "original_social_post_read_not_independently_reproduced",
+      "source_url": "https://x.com/julianibarz/status/2124559848444694824"
+    },
+    {
+      "id": "cfm_mobile_memory_weekly_quotes_20261124",
+      "date": "2026-11-24",
+      "published_at": "2026-11-24T11:00:00+08:00",
+      "publication_date": "2026-11-24",
+      "discovered_at": "2026-11-27",
+      "date_precision": "minute",
+      "discovery_precision": "day",
+      "title": "CFM新增UFS3.1/4.0合约参考，既有手机存储本周持平",
+      "summary": "11/24原表新增UFS3.1及4.0合约报价，256GB分别68/69美元；新增行无前周基数。LPDDR5X 64Gb/96Gb仍114/175美元，UFS2.2 128/256GB仍33/60美元。eMMC本周持平，但较上版11/10下降：128GB从28到26美元、256GB从52.5到48.5美元。",
+      "investment_implication": "原有LPDDR、UFS2.2、eMMC均是11/24对11/17的周环比持平，eMMC下跌发生在11/17。新UFS合约行可建后续同规格监测基线，不与UFS2.2现货或小米实付价混算。",
+      "source_type": "market_data_vendor",
+      "verification_status": "provider_weekly_price_tables_read_not_company_contracts",
+      "source_url": "https://chinaflashmarket.com/price/ufs",
+      "supporting_source_urls": [
+        "https://chinaflashmarket.com/price/lpddr",
+        "https://chinaflashmarket.com/price/emmc",
+        "https://chinaflashmarket.com/a/184447"
+      ]
+    },
+    {
+      "id": "xiaomi_q3_ai_revenue_evidence_20261124",
+      "date": "2026-11-24",
+      "published_at": null,
+      "publication_date": "2026-11-24",
+      "discovered_at": "2026-11-27",
+      "date_precision": "day",
+      "discovery_precision": "day",
+      "title": "Q3财报确认AI收入增长，但未单列MiMo收入",
+      "summary": "公告第19页说明，新能源车、AI及其他新业务中的其他相关收入约12亿元，环比增长21.0%，由汽车售后及AI收入增长共同推动。该12亿元不是纯AI收入；本轮未取得MiMo独立收入、付费客户数或推理毛利。",
+      "investment_implication": "AI商业证据可从只有产品/用量升级为财报定性确认收入存在及增长，但量化估值门槛仍未满足。避免与手机×AIoT分部同名的其他相关收入混淆，也不将机器人试运行视作付费外部部署。",
+      "source_type": "official_company_filing",
+      "verification_status": "official_financial_document_selected_sections_read",
+      "source_url": "https://ir.mi.com/static-files/e0d8d0c0-ee3e-40b3-9c2c-b31833e2abc9"
+    },
+    {
+      "id": "trendforce_dram_nand_divergence_20261125",
+      "date": "2026-11-25",
+      "published_at": null,
+      "publication_date": "2026-11-25",
+      "discovered_at": "2026-11-27",
+      "date_precision": "day",
+      "discovery_precision": "day",
+      "title": "TrendForce进一步区分NAND下行与DRAM紧供给",
+      "summary": "11/25原机构研究继续预测NAND供过于求，同时预计2027年DRAM仍供应偏紧，季度合约涨幅逐步收窄、下半年可能趋平。",
+      "investment_implication": "将存储成本拆为NAND与DRAM两条情景，不因NAND降价预期就认定手机内存成本全面缓解。供应商行业预测与小米财报毛利变化仍须分开。",
+      "source_type": "independent_research_primary",
+      "verification_status": "research_body_read_forecast_not_realized",
+      "source_url": "https://www.trendforce.com/presscenter/news/20261125-13321.html"
+    },
+    {
+      "id": "close_xiaomi_hstech_20261126_review_20261127",
+      "date": "2026-11-26",
+      "discovered_at": "2026-11-26T17:35:17+00:00",
+      "title": "11/26收盘：小米26.60、恒科3417.38；本轮升级Q3底稿",
+      "summary": "11/27开市前真实查询；港股最近完整收盘为11/26，美股感恩节休市，采用11/25常规收盘。",
+      "investment_implication": "行情及财务分别解释；不回写旧评分或把财报时间当作查询时间。",
+      "source_type": "market_data_vendor",
+      "verification_status": "media_close_report_cross_checked",
+      "source_url": "https://www.google.com/finance/quote/1810:HKG"
+    },
+    {
+      "id": "xiaomi_november_2026_deliveries",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T09:04:45+08:00",
+      "publication_date": "2026-12-01",
+      "discovered_at": "2026-12-03T15:18:59+08:00",
+      "title": "小米汽车披露11月交付超过5万辆",
+      "summary": "IT之家12/1正文记录小米汽车当日上午宣布：2026年11月交付量超过50,000台。该数为整月公司交付下界，未给出精确总量或车型分项。",
+      "investment_implication": "公司月度交付观察由10月推进到11月，支持规模维持在超过5万辆水平；10月与11月均为下界，不能据此计算精确环比或断言销量持平，也不等同收入或利润兑现。",
+      "source_type": "media_report",
+      "verification_status": "media_body_read_company_statement_attributed",
+      "source_url": "https://www.ithome.com/1/034/798.htm",
+      "supporting_source_urls": [
+        "https://www.nbd.com.cn/articles/2026-12-01/4663989.html"
+      ]
+    },
+    {
+      "id": "xiaomi_buyback_20261202",
+      "date": "2026-12-02",
+      "published_at": null,
+      "publication_date": "2026-12-02",
+      "discovered_at": "2026-12-03T15:18:59+08:00",
+      "title": "12月2日回购400万股，总代价约9972.4万港元",
+      "summary": "HKEX翌日披露报表p6确认12/2在联交所购回4,000,000股B类普通股，每股24.86–25.00港元，总代价99,724,032港元；全部拟注销。p1列12/2 B类已发行21,321,862,691股、库存股0，回购尚未表现为当日注销。",
+      "investment_implication": "回购执行可作为资本配置观察；单日执行不等于估值底部或盈利改善。即期已发行股数与Q3加权摊薄股数用途不同，不替换现有季度SOTP分母。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_document_read",
+      "source_url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1202/2026120201503_c.pdf"
+    },
+    {
+      "id": "xiaomi_18_fold_price_change_20261201",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T09:03:19+08:00",
+      "publication_date": "2026-12-01",
+      "discovered_at": "2026-12-03T15:18:59+08:00",
+      "title": "小米18 Fold调价：四款常规配置各上调1000元",
+      "summary": "IT之家12/1正文称小米商城调整18 Fold售价，四款常规配置12+256/12+512/16+512/16+1TB分别为11,999/12,999/13,999/15,999元，各上调1,000元。官网商城搜索索引同时列出11,999元起；商城正文抓取未直接给出价格字段。",
+      "investment_implication": "更新产品售价观察并加强对提价后需求弹性和成本传导的监测；标价上涨不能直接提高Q3毛利率、premium mix或未来销量假设。",
+      "source_type": "media_report",
+      "verification_status": "media_body_read_official_search_index_crosscheck",
+      "source_url": "https://www.ithome.com/0/103/4795.htm",
+      "supporting_source_urls": [
+        "https://www.mi.com/shop",
+        "https://m.jiemian.com/article/15395448.html"
+      ]
+    },
+    {
+      "id": "xiaomi_yu7_gt_announced_price_change_20261201",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T12:38:06+08:00",
+      "publication_date": "2026-12-01",
+      "discovered_at": "2026-12-03T15:18:59+08:00",
+      "title": "YU7 GT宣布2027年起上调2万元，当前价格仍有效",
+      "summary": "每经记者12/1正文引述小米汽车：YU7 GT起售价将于2027/1/1零时由38.99万元上调至40.99万元；12/31 24点前下定仍按现价。报道同时说明12月购车金融和其他权益。",
+      "investment_implication": "预告调价可能影响年末订单时点及未来单车收入，但12/3尚未生效。必须结合购车权益、车型占比和交付数据判断实际价格与盈利，不把订单或提价计划记为交付或财务收益。",
+      "source_type": "media_report",
+      "verification_status": "media_body_read_company_statement_attributed",
+      "source_url": "https://www.nbd.com.cn/articles/2026-12-01/4663989.html",
+      "supporting_source_urls": [
+        "https://m.ithome.com/html/1034832.htm"
+      ]
+    },
+    {
+      "id": "mimo_code_v0118_20261127",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T15:16:31Z",
+      "publication_date": "2026-11-27",
+      "discovered_at": "2026-12-03",
+      "date_precision": "second",
+      "discovery_precision": "day",
+      "title": "MiMo-Code发布v0.1.18，支持动态技能发现与独立媒体读取工具",
+      "summary": "官方Release新增无需重启的Skill动态发现，将图像、音频、视频读取拆为专用工具，并修复重复模型参数、代理/软链接安装、凭证元数据和推理块处理。发行时间为11/27 15:16:31 UTC，即香港23:16:31，晚于上版凌晨截点。",
+      "investment_implication": "支持开发工具持续交付；不等于新基座模型、付费客户增长或推理利润改善。11/30主分支会话压缩修复尚不是该发行版新增功能，本轮未运行复验。",
+      "source_type": "official_company_disclosure",
+      "verification_status": "official_release_read_not_runtime_tested",
+      "source_url": "https://github.com/XiaomiMiMo/MiMo-Code/releases/tag/v0.1.18"
+    },
+    {
+      "id": "xiaomi_auto_world_model_20_public_launch_20261127",
+      "date": "2026-11-27",
+      "published_at": "2026-11-27T15:00:03Z",
+      "publication_date": "2026-11-27",
+      "discovered_at": "2026-12-03",
+      "date_precision": "second",
+      "discovery_precision": "day",
+      "title": "小米正式介绍世界模型2.0及合成数据、仿真业务应用",
+      "summary": "已读取XiaomiTech_原帖：1–7路摄像头、1260万段视频，连接多视角生成、物理交互、三维重建与动作建模，已用于小米汽车合成数据及仿真。原帖香港11/27 23:00；雷军11/28 12:25转发确认正式发布。技术报告仍是11/1提交的同一v1，本轮新增的是正式传播与应用披露，不能重复记作新论文。",
+      "investment_implication": "汽车—机器人共用研究架构和内部训练数据链证据加强。1260万不是全部道路视频；厂商仿真与基准结果不代表真实道路安全、全车型OTA或机器人付费交付。项目公开页未提供模型权重/API入口；媒体所述超20万clips为内部合成数据交付，不是汽车销量或外部收入。",
+      "source_type": "official_company_social_post",
+      "verification_status": "original_social_post_read_not_independently_reproduced",
+      "source_url": "https://x.com/XiaomiTech_/status/2126330215576043763",
+      "supporting_source_urls": [
+        "https://sina.cn/news/detail/5370204134838420.html",
+        "https://xiaomiautoworldmodel.github.io/CausalWorldModel/",
+        "https://arxiv.org/abs/2611.01677",
+        "https://www.ithome.com/1/033/614.htm"
+      ]
+    },
+    {
+      "id": "tesla_emag_asset_filing_publication_20261127",
+      "date": "2026-11-23",
+      "published_at": null,
+      "publication_date": "2026-11-27",
+      "discovered_at": "2026-12-03",
+      "date_precision": "day",
+      "discovery_precision": "day",
+      "title": "Tesla拟收购EMAG资产进入公开申报记录，尚非交易完成",
+      "summary": "11/27 Reuters记者稿正文确认Tesla向德国反垄断机构申报收购EMAG，Tesla拒绝评论、交易细节未披露。同期署名Bundeskartellamt的转载通知列案号B5-132/26、11/23申报及资产收购。监管网站表单可访问但本轮未取到该条检索结果，因此不标监管原站全文已核。",
+      "investment_implication": "制造装备与精密加工能力整合可作为Optimus工业化准备观察。申报不是批准、交割、产线验收或机器人数量；通知没有Optimus交付日期。保留V3原2/6门槛，不以相关股价同日上涨证明因果。",
+      "source_type": "original_news_reporting",
+      "verification_status": "primary_reporting_read",
+      "source_url": "https://live.euronext.com/en/financial-news/tesla-plans-acquire-german-manufacturing-systems-group-emag",
+      "supporting_source_urls": [
+        "https://www.finanznachrichten.de/nachrichten-2026-11/70243411-laufende-fusionskontrollverfahren-tesla-emag-gruppe-vermoegenserwerb-019.htm",
+        "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-tesla-uebernimmt-maschinenbauer-emag-spezialmaschinen-fuer-humanoide-roboter-100.html",
+        "https://www.bundeskartellamt.de/SiteGlobals/Forms/Suche/LaufendeVerfahren/LaufendeVerfahren_Formular.html"
+      ]
+    },
+    {
+      "id": "tesla_groktimus_computer_use_20261202",
+      "date": "2026-12-02",
+      "published_at": "2026-12-01T18:57:15Z",
+      "publication_date": "2026-12-01",
+      "discovered_at": "2026-12-03",
+      "date_precision": "second",
+      "discovery_precision": "day",
+      "title": "TeslaSI介绍Groktimus实时电脑操作模型；与实体Optimus分开",
+      "summary": "TeslaSI原帖称Groktimus由SpaceXSI与Tesla SI共同开发，实时视频像素输入、原始键鼠动作输出，发布链接指向Diablo IV游戏直播。AI负责人Ashok原帖称使用与自动驾驶及Optimus相同的技术。TeslaSI发布于香港12/2 02:57:15。已读原帖，未观看全程或独立复现实测。",
+      "investment_implication": "新增跨团队技术复用证据，适合与小米汽车/机器人数据链对照；这是电脑操作软件，不能记为V3实体机器人完成游戏、量产或交付。Musk另帖所称Optimus明年玩游戏仍是前瞻目标，不能提前兑现。",
+      "source_type": "official_company_social_post",
+      "verification_status": "original_social_post_read_not_independently_reproduced",
+      "source_url": "https://x.com/TeslaSI/status/2127839462671720813",
+      "supporting_source_urls": [
+        "https://x.com/aelluswamy/status/2127840308893532219",
+        "https://x.com/SpaceXSI/status/2127833651140583860",
+        "https://x.com/elonmusk/status/2127098052616016315"
+      ]
+    },
+    {
+      "id": "cfm_mobile_memory_weekly_quotes_20261201",
+      "date": "2026-12-01",
+      "published_at": "2026-12-01T11:00:00+08:00",
+      "publication_date": "2026-12-01",
+      "discovered_at": "2026-12-03",
+      "date_precision": "minute",
+      "discovery_precision": "day",
+      "title": "CFM手机存储周价分化：eMMC与部分LPDDR4X下调，LPDDR5X和UFS持平",
+      "summary": "12/1原表及网站HTML一致：eMMC128/256GB分别26→24、48.5→45美元，周跌7.69%/7.22%；LPDDR4X64/32Gb为88→86、58→56美元。LPDDR5X64/96Gb仍114/175美元；UFS2.2现货128/256GB仍33/60，UFS3.1/4.0合约256GB仍68/69，全部UFS规格本周持平。",
+      "investment_implication": "部分低端存储成本参考缓解，但高端LPDDR5X与UFS尚未同步下降。周报价不是小米采购合同；上版新增的UFS合约规格本轮已有真实前周值，可计算0%环比，不能与不同协议现货混算。",
+      "source_type": "market_data_vendor",
+      "verification_status": "provider_weekly_price_tables_read_not_company_contracts",
+      "source_url": "https://chinaflashmarket.com/price/emmc",
+      "supporting_source_urls": [
+        "https://chinaflashmarket.com/price/lpddr",
+        "https://chinaflashmarket.com/price/ufs"
+      ]
+    },
+    {
+      "id": "trendforce_dram_2028_scenarios_20261127",
+      "date": "2026-11-27",
+      "published_at": null,
+      "publication_date": "2026-11-27",
+      "discovered_at": "2026-12-03",
+      "date_precision": "day",
+      "discovery_precision": "day",
+      "title": "TrendForce新增DRAM基准与悲观情景，降价窗口仍属预测",
+      "summary": "11/27原机构正文：基准情景为2027涨幅逐步收窄、下半年可能持平，1Q28各品类转跌；悲观情景在需求下修与库存收缩下，传统DRAM可能提前4Q27转跌。本文晚于上版凌晨核验窗口，未给精确刊发时刻。",
+      "investment_implication": "补充存储周期的中期风险分支，不可据此认定当前小米DRAM合同已降价。消费者成本承受力、服务器需求与扩产共同决定情景，不能只选降价对终端毛利有利的一面。",
+      "source_type": "independent_research_primary",
+      "verification_status": "research_body_read_forecast_not_realized",
+      "source_url": "https://www.trendforce.com/presscenter/news/20261127-13327.html"
+    },
+    {
+      "id": "trendforce_dram_q4_price_forecast_20261201",
+      "date": "2026-12-01",
+      "published_at": null,
+      "publication_date": "2026-12-01",
+      "discovered_at": "2026-12-03",
+      "date_precision": "day",
+      "discovery_precision": "day",
+      "title": "TrendForce仍预测4Q26传统DRAM合约环比上涨10–15%",
+      "summary": "12/1研究正文称PC及手机厂商已接近吸收成本上涨的限度，近一半采购量受长期合约价格上限约束；仍预计4Q26传统DRAM合约涨10–15%，含HBM的整体DRAM涨15–20%。",
+      "investment_implication": "现货回落与季度合约上涨可同时发生，手机成本判断必须匹配品类、期间和合同。该预测不是小米专属LPDDR合约涨幅，也不是已实现Q4毛利。",
+      "source_type": "independent_research_primary",
+      "verification_status": "research_body_read_forecast_not_realized",
+      "source_url": "https://www.trendforce.com/presscenter/news/20261201-13333.html"
+    },
+    {
+      "id": "trendforce_spot_memory_decline_20261202",
+      "date": "2026-12-02",
+      "published_at": null,
+      "publication_date": "2026-12-02",
+      "discovered_at": "2026-12-03",
+      "date_precision": "day",
+      "discovery_precision": "day",
+      "title": "TrendForce周观察：DDR4与512Gb TLC晶圆现货继续下行",
+      "summary": "原机构自家现货报告摘要列：主流DDR4 1Gx8 3200MT/s从11/25的43.21降至12/1的42.06美元（−2.66%）；11/30周512Gb TLC晶圆均价12.659美元，周跌8.18%。正文称库存消化和让价未明显刺激采购。",
+      "investment_implication": "支持现货需求偏弱的观察，不把DDR4当LPDDR5X、不把裸晶圆当UFS成品或小米合同。与4Q26合约预测分别列示；价格下降可能伴随终端销量压力。",
+      "source_type": "market_data_vendor",
+      "verification_status": "provider_weekly_price_tables_read_not_company_contracts",
+      "source_url": "https://www.trendforce.com/news/2026/12/02/insights-memory-spot-price-update-512gb-tlc-wafer-spot-prices-fall-8-18-on-weak-nand-demand-outlook-for-the-coming-quarter/"
+    },
+    {
+      "id": "xiaomi_hstech_close_20261202_review_20261203",
+      "date": "2026-12-02",
+      "discovered_at": "2026-12-03T07:26:45+00:00",
+      "title": "12/2收盘：小米24.92、恒科3540.35；12/3盘中补录",
+      "summary": "12/3盘中更新，评分采用12/2完整收盘：小米24.92港元、恒科3540.35点；较11/26分别-6.32%、+3.60%，小米相对-9.91个百分点。完整综合分继续暂停；风险74、覆盖82.8。",
+      "investment_implication": "两市场同区间比较；不回填为12/2已作出的预测。",
+      "source_type": "market_data_vendor",
+      "verification_status": "media_close_report_cross_checked",
+      "source_url": "https://web.ifzq.gtimg.cn/appstock/app/hkfqkline/get?param=hk01810%2Cday%2C%2C%2C260%2Cqfq"
+    }
+  ],
+  "scope_notes": [
+    "财务已从Q2升级至Q3；历史研发、月度交付及股本各保留自己的观察截止。",
+    "手表、手机、汽车、AIoT、云、大模型、VLA、供应链及Tesla证据与利润分开。"
+  ],
+  "monitor_alerts": [
+    {
+      "date": "2026-10-10",
+      "detail": "10月10日为征求意见阶段；跟踪正式文本、行车锁止与小米具体产品验证，尚非违规或召回认定，暂无可量化利润影响。",
+      "event_id": "auto_innovation_design_consultation_october_10",
+      "level": "watch",
+      "title": "汽车设计监管草案：核验座椅与门把手适配"
+    },
+    {
+      "date": "2026-10-07",
+      "detail": "10月11日补录的10月7日Vals AI编码RL环境审计；继续等待环境修复及独立重测，本轮未复核后续修复结果。不能把任务环境泄漏占比当模型作弊率，也不能外推到智驾或XR-1。",
+      "event_id": "mimo_rl_environment_audit_october_7",
+      "level": "watch",
+      "title": "MiMo独立评测与训练环境可信度"
+    },
+    {
+      "date": "2026-10-12",
+      "detail": "公司Q3出货同比−29.1%、ASP同比+39.8%、毛利9.2%；行业初步口径仅保留历史，不再作为等待财报事项。",
+      "event_id": "counterpoint_q3_2026_smartphone_preliminary_20261012",
+      "level": "watch",
+      "title": "手机Q3财报已披露：量价与毛利分开判断"
+    },
+    {
+      "date": "2026-10-15",
+      "detail": "多轮搜索与跨终端适配已列官方日志；独立云收入、客户留存和推理毛利仍待披露。",
+      "event_id": "mimo_studio_341_multiturn_search_20261015",
+      "level": "watch",
+      "title": "MiMo迭代后追踪实际付费与迁移稳定性"
+    },
+    {
+      "date": "2026-10-22",
+      "detail": "TLC闪存涨幅受约束、MLC部分下跌，不代表LPDDR同步下降或小米采购成本已降低；等待合同、库存与手机毛利验证。",
+      "event_id": "trendforce_emmc_ufs_4q26_20261022",
+      "level": "watch",
+      "title": "手机存储成本分化：区分LPDDR与UFS/eMMC"
+    },
+    {
+      "date": "2026-10-22",
+      "detail": "Tesla官方更新为Early Ramp，但未披露产量、节拍、外部收入；原里程碑2/6、映射45分不变，不外推小米商业化收益。",
+      "event_id": "tesla_q3_2026_optimus_early_ramp_20261021",
+      "level": "watch",
+      "title": "Optimus已进入早期制造，量化闸门仍待验证"
+    },
+    {
+      "date": "2026-10-29",
+      "detail": "公司Q3出货同比−29.1%、ASP同比+39.8%、毛利9.2%；行业初步口径仅保留历史，不再作为等待财报事项。",
+      "event_id": "omdia_q3_20261029",
+      "level": "watch",
+      "title": "手机Q3财报已披露：量价与毛利分开判断"
+    },
+    {
+      "date": "2026-11-01",
+      "detail": "公司10月交付>5万辆；行业已公布分车型零售，但分车型交付与汽车毛利仍不能由零售表倒推。",
+      "event_id": "xiaomi_october_2026_deliveries",
+      "level": "confirm",
+      "title": "汽车：10月交付门槛升至5万辆"
+    },
+    {
+      "date": "2026-11-03",
+      "detail": "单站8小时及公寓验证是进展，仍缺多厂复现、人工干预率与外部收入。",
+      "event_id": "xiaomi_robot_factory_apartment_20261103",
+      "level": "watch",
+      "title": "机器人：从短任务到整班试验"
+    }
+  ],
+  "review_history": [
+    {
+      "checked_at": "2026-09-14T00:38:41+08:00",
+      "window": "2026-09-12T00:00:00+08:00/2026-09-13T23:59:59+08:00",
+      "window_label": "9月12日至13日周末",
+      "mode": "incremental_weekend_review",
+      "summary": "周末新增可信媒体报道：澎程于9月12日开始全国交付，徐州举行首批交车；9月13日出现上海首批交付报道。汽车证据推进至首批客户交付，但无全国交付总量和新利润数据，暂不改变上周弱势中的单日修复判断。未找到周末可核验的Optimus V3正式整机发布、实际产量或外部客户交付新原始证据；这不等于确认周末没有其他事件。最新港股收盘日仍为9月11日。",
+      "limitations": [
+        "小米IR公告列表本次访问失败；已作定向官网检索，但不能声称穷尽全部公司公告或官方社交账号。",
+        "9月12日交付由新京报贝壳财经署名记者稿及界面转述管理层预告支持；并未取得交易所公告形式的车型交付总量。",
+        "9月13日上海30位车主信息经IT之家转载的搜索索引读取；原始公司帖子和IT之家原页未取得，证据等级低于正式公司披露。",
+        "恒科相关周末定向搜索未找到足以改变已知判断的新原始公告；本轮不是全球宏观事件的完整审计。",
+        "旧Q2财务、MiMo周用量、VLA与V3基底资料延用9月12日审阅，保留其原观察期及未证实状态。",
+        "周末没有新的港股日线价格，本次没有把新闻热度转换成周一开盘或确定涨跌预测。"
+      ],
+      "reviewed_sources": [
+        {
+          "result": "9月12日新京报贝壳财经署名稿正文可读，确认首批交付报道",
+          "url": "https://k.sina.com.cn/article_5952915720_162d2490806704tp0e.html"
+        },
+        {
+          "result": "9月12日正文可读，转述雷军9月11日对翌日75城交付的预告",
+          "url": "https://www.jiemian.com/article/15081531.html"
+        },
+        {
+          "result": "9月13日IT之家转载搜索索引可读，原网页直接抓取失败",
+          "url": "https://news.17173.com/content/09132026/140719277.shtml"
+        },
+        {
+          "result": "官方IR可访问，最新季度栏仍为Q2；未见周末V3正式发布文件",
+          "url": "https://ir.tesla.com/"
+        },
+        {
+          "result": "公告列表访问失败，官网定向搜索未发现周末新重大财务公告",
+          "url": "https://ir.mi.com/news-events/announcements"
+        }
+      ],
+      "excluded_or_older_items": [
+        {
+          "date": "2026-09-11",
+          "note": "官方仓库已读取；技术论文9月10日提交，9月11日媒体报道发布开源。是语音交互研发线补充，未发现周末新增部署或收入证明。",
+          "status": "older_event_newly_found_not_weekend_release",
+          "title": "Xiaomi-CocktailASR-1周末转载",
+          "source_url": "https://github.com/xiaomi-research/xiaomi-cocktailasr-1"
+        },
+        {
+          "date": "2026-04-24",
+          "note": "周末社交讨论把旧话标为新消息；相同内容可追溯至4月对Q1电话会的报道，不计为新V3事件。",
+          "status": "old_quote_recirculated_not_new_milestone",
+          "title": "Optimus因竞争对手逐帧模仿而延迟公开的说法",
+          "source_url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-optimus-v3-033109784.html"
+        },
+        {
+          "date": "2026-09-12",
+          "note": "仅发现博主测试与转载，缺完整可复现测试协议和独立复核；不用于上调交付、毛利或订单预测。",
+          "status": "limited_test_report_not_commercial_metric",
+          "title": "澎程1600公里续航及28小时挑战",
+          "source_url": "https://www.yoojia.com/article/9286612221776603014.html"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-09-14T20:24:55+08:00",
+      "window": "2026-09-14T00:00:00+08:00/2026-09-14T20:24:55+08:00",
+      "window_label": "9月14日收盘及当日公告核验",
+      "mode": "incremental_after_close_review",
+      "summary": "9月14日港股已收盘：小米27.16港元、上涨3.03%，恒科4317.94点、下跌0.06%；收盘和OHLC已交叉核验，小米当日相对恒科强约3.09个百分点。周末澎程首批交付证据延用原日期，观察重点进入规模爬坡；本轮未核验到今天新增全国交付总量、重大回购/监管决定或Tesla Optimus V3正式发布的新原始公告，不等于确认当日没有其他事件。凌晨周末审阅完整保存在review_history。",
+      "limitations": [
+        "小米IR公告页本次可打开，但其Euroland公告组件显示No Data Available；公告检索完整性不足，不能据此断言9月14日无公告。",
+        "小米OHLC与主任务腾讯连续日线一致，成交量采用腾讯110,183,277股；StockInvest多8,800股，保留差异。恒科成交金额不能当成交股数，V留空。",
+        "Investing加拿大站小米数据仍为延迟未完成行27.02/47.67M，已排除。主任务现已取得腾讯完整连续日线，本证据文件仅作外部审阅对照，不要求手工拼接。",
+        "今天检索中的澎程交付超1万台标题把此前锁单与交付混淆，未纳入交付量；杭州行程未取得足够原始新证据。",
+        "未取得印度SFIO正式调查获批或新裁决原始公告；旧9月9日报道及公司回应仍保留原日期。",
+        "Tesla官方IR最新季度栏仍Q2，未检索到9月14日V3正式整机、实际产量或外部交付原始新证据。"
+      ],
+      "reviewed_sources": [
+        {
+          "result": "27.16/+3.03%，时间戳9月14日16:08:02 GMT+8，OHLC与历史站一致",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "result": "At Close Sep14 2026；OHLCV行可读",
+          "url": "https://stockinvest.us/stock-price/1810.HK"
+        },
+        {
+          "result": "9月14日历史行27.16/+3.03%，OHLC一致",
+          "url": "https://hk.investing.com/equities/xiaomi-historical-data"
+        },
+        {
+          "result": "闭盘15:59:59，9月14日4317.94/-0.06%",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "result": "已收盘09-14 16:10:00，4317.94/-0.06%，OHLC一致",
+          "url": "https://www.hstong.com/hk/quotes/10001-HSTECH-HK"
+        },
+        {
+          "result": "官网页可打开，但Euroland组件无数据",
+          "url": "https://ir.mi.com/news-events/announcements"
+        },
+        {
+          "result": "官网IR可打开，未显示本次所需V3新原始兑现证据",
+          "url": "https://ir.tesla.com/"
+        }
+      ],
+      "excluded_or_older_items": [
+        {
+          "date": "2026-09-14",
+          "note": "正文复述4分钟锁单超过1万台，而非已交付1万台；不能提取为新增交付数据。",
+          "status": "unsupported_delivery_claim_title_body_mismatch",
+          "title": "澎程上市5天交付超1万台",
+          "source_url": "https://k.sina.com.cn/article_7879849086_1d5acf47e06801i334.html"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-09-17T18:35:26+08:00",
+      "window": "2026-09-15T00:00:00+08:00/2026-09-17T18:35:26+08:00",
+      "window_label": "9月15日至17日增量信息与9月17日收盘",
+      "comparison_date": "2026-09-14",
+      "mode": "incremental_after_close_review",
+      "summary": "9月17日收盘小米26.14港元、-0.15%，恒科4310.74点、-0.34%。较9月14日，小米回落3.76%，恒科回落0.17%，期间小米跑输约3.59个百分点，此前修复未能延续。增量证据包括9月16日回购报道、9月17日基本利率调至4.25%、澎湃OS4在10月15日开始推送的计划，以及MiMo-V2.6公开RL训练进展。研发和生态进展仍待正式产品、规模交付与盈利验证；本轮未取得印度监管结论、机器人外部收入或Optimus V3商业兑现的新原始证据。",
+      "comparison": {
+        "from": "2026-09-14",
+        "to": "2026-09-17",
+        "xiaomi_return_pct": -3.7555,
+        "hstech_return_pct": -0.1667,
+        "relative_return_pp": -3.5888,
+        "method": "close-to-close arithmetic returns; relative figure is return difference, not regression alpha"
+      },
+      "limitations": [
+        "四项新事件的证据等级不同：利率为官方公告搜索索引；回购为可信媒体转述公告；OS4为媒体对官方发版账号的转述；MiMo官网页面标题可读但动态数据须以媒体转述辅助。",
+        "香港政府利率公告中文/英文及新闻网页直接打开均失败；仅称官方索引核验，不称官方正文已读取。原始索引明确日期9月17日08:05、利率4.25%与美国9月16日上调25基点。",
+        "小米IR公告页仍主要由动态Euroland组件承载，未取得9月16日回购原始HKEX表，因此年度累计回购数未更新。",
+        "Google Finance与StockInvest的小米OHLC一致，但Investing开高低存在差异；恒科开盘亦有提供商差异。主任务腾讯连续日线为模型主序列，本文件不执行手工补行。",
+        "未取得9月15日至17日新的全国汽车交付总量，不能把地方交车仪式、锁单或旧稿重发当月度交付。",
+        "未取得印度SFIO调查获批、正式裁决或V3整机发布/实际产量/外部交付的新原始证据；未检索到不等于证明没有发生。",
+        "旧财务和历史事件仅继承原审阅，仍保留原观察期、公告日与不确定性。"
+      ],
+      "reviewed_sources": [
+        {
+          "result": "9月17日16:08:07，26.14/-0.15%，OHLC25.70/26.44/25.56",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "result": "明确At Close Sep17，收盘/OHLC与Google一致，成交量89,307,650股",
+          "url": "https://stockinvest.us/stock-price/1810.HK"
+        },
+        {
+          "result": "9月17日16:08恒科4310.74，开4281.03/高4313.95/低4254.46",
+          "url": "https://stock360.hkej.com/?p=1"
+        },
+        {
+          "result": "收盘4310.74/-0.34%一致；开盘4283.53与信报不同，差异保留",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "result": "官方索引原文：基本利率4.25%、即日生效，美国9月16日加息25基点；公告时间08:05",
+          "url": "https://www.info.gov.hk/gia/general/202609/17/P2026091700133.htm"
+        },
+        {
+          "result": "财中社回购稿正文可读，9月16日190万股/约4986万港元",
+          "url": "https://finance.eastmoney.com/a/202609163876164766.html"
+        },
+        {
+          "result": "搜索索引读到9月17日16:06原稿，正式版10月15日起推送；原官方帖子未取得",
+          "url": "https://www.ithome.com/1/003/642.htm"
+        },
+        {
+          "result": "官网页面标题mimo-v2.6 RL可读，动态内容未完整返回",
+          "url": "https://mimo.xiaomi.com/rl/"
+        },
+        {
+          "result": "记者稿搜索索引说明9月17日RL中间阶段；不能称模型已发布",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34088356"
+        },
+        {
+          "result": "最新季度栏目仍Q2；未查得此次所需V3新原始兑现文件",
+          "url": "https://ir.tesla.com/"
+        }
+      ],
+      "excluded_or_older_items": [
+        {
+          "date": "2026-09-14",
+          "note": "报道日期9月15日，但访问发生9月14日；访问和历史投资不等于小米新增供应链订单或机器人商业部署。",
+          "status": "prior_date_visit_not_new_commercial_order",
+          "title": "雷军到访宇树的9月15日报道",
+          "source_url": "https://finance.jrj.com.cn/2026/09/15152658440788.shtml"
+        },
+        {
+          "date": "2026-08-21",
+          "note": "页面顶部9月17日更新时间易误导，正文published为8月21日；不作为9月17日新承诺。",
+          "status": "old_roadmap_article_with_new_page_header",
+          "title": "Optimus外部销售最快2027下半年",
+          "source_url": "https://www.digitaltoday.co.kr/en/view/95196/tesla-signals-major-leap-with-fsd-v15-eyes-optimus-sales-from-second-half-2027"
+        },
+        {
+          "date": "2026-09-17",
+          "note": "动态聚合榜单不是新模型发布；不把厂商筛选后的榜单第一或未经复核分数作为总体行业第一。",
+          "status": "aggregator_refresh_not_new_model_or_revenue",
+          "title": "MiMo榜单聚合网站的9月17日更新时间",
+          "source_url": "https://everylocalai.com/model/mimo-v2-5-pro"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-09-19T00:38:12+08:00",
+      "window": "2026-09-17T18:35:26+08:00/2026-09-19T00:38:12+08:00",
+      "window_label": "9月18日港股收盘及9月17日审阅后的增量信息",
+      "comparison_date": "2026-09-17",
+      "mode": "incremental_after_close_review",
+      "summary": "截至9月19日凌晨，最近港股收盘为9月18日：小米26.40港元、上涨0.99%，恒科4405.50点、上涨2.20%。与上一份9月17日报告相比，小米止住连续三日下跌，但当日仍跑输恒科约1.20个百分点，尚不足确认趋势反转。新增路透消息称小米等企业高管可能进入访美商务代表团，名单与邀请仍未确定，仅作待确认线索。MiMo-V2.6仍维持公开RL训练阶段；本輪未取得新财报、全国交付总量、印度监管决定或Optimus V3正式发布/商业交付的新原始证据。",
+      "comparison": {
+        "from": "2026-09-17",
+        "to": "2026-09-18",
+        "xiaomi_return_pct": 0.9946,
+        "hstech_return_pct": 2.1982,
+        "relative_return_pp": -1.2036,
+        "method": "close-to-close arithmetic returns; relative figure is return difference, not regression alpha"
+      },
+      "limitations": [
+        "路透访美消息来自匿名知情人士，原文明确名单未最终确定、小米未回应；不能写为官方确认成行或已取得商业成果。",
+        "本轮以9月17日21条事件为基底，新增1条有来源的待确认消息；旧Q2财务与已有研发/交付事件没有重新标为今天发生。",
+        "本轮只作限定增量检索，未取得9月18日小米新回购原始表或新的全国汽车交付总量；未检索到不等于确认不存在。",
+        "MiMo官网训练页面仍仅返回标题和动态导航；9月18日聚合摘要把它称为模型发布，未找到正式API/权重发布公告支持，保持训练阶段。",
+        "Tesla第三方航拍报道显示Texas工厂钢结构进展，但不是V3整机发布、产量、订单或外部交付证据，兑现阶段不升级。",
+        "审阅时美国9月18日仍在交易中，TSLA最新盘中状态与港股已收盘不同，本文件没有记录9月18日美股最终收盘。",
+        "指数聚合成交量单位未核实，V留空；模型使用主任务完整连续日线，本文件外部价格只用于交叉核验。"
+      ],
+      "reviewed_sources": [
+        {
+          "result": "9月18日16:08:30 GMT+8，26.40/+0.99%；OHLC26.16/26.66/25.98",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "result": "At Close Sep18 2026，OHLC一致，成交109,849,697股",
+          "url": "https://stockinvest.us/stock-price/1810.HK"
+        },
+        {
+          "result": "9月18日历史行26.40/+0.99%，OHLC一致",
+          "url": "https://hk.investing.com/equities/xiaomi-historical-data"
+        },
+        {
+          "result": "9月18日16:08恒科4405.50，开低4328.41、高4413.11",
+          "url": "https://stock360.hkej.com/?p=1"
+        },
+        {
+          "result": "标闭盘18/09，9月18日4405.50/+2.20%，OHLC与信报一致",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "result": "Reuters署名稿正文可读；9月18日07:21 UTC，访美名单未定",
+          "url": "https://www.aol.com/articles/byd-catl-xiaomi-executives-may-072150000.html"
+        },
+        {
+          "result": "官方mimo-v2.6 RL标题仍可定位，未读到正式发布公告",
+          "url": "https://mimo.xiaomi.com/rl/"
+        },
+        {
+          "result": "官方季度栏目最新仍Q2，未取得本次所需V3新原始兑现证据",
+          "url": "https://ir.tesla.com/"
+        }
+      ],
+      "excluded_or_older_items": [
+        {
+          "date": "2026-09-18",
+          "note": "实际指向原有mimo.xiaomi.com/rl训练看板；不新增模型正式发布、能力领先或收入事件。",
+          "status": "repost_does_not_prove_formal_release",
+          "title": "9月18日聚合摘要声称MiMo2.6发布",
+          "source_url": "https://techub.minixspace.com/zh/pool/"
+        },
+        {
+          "date": "2026-09-18",
+          "observed_date": "2026-09-17",
+          "note": "第三方报道称依据9月17日无人机观察；建筑施工不等于生产线投产、整机发布、可重复任务或商业交付。",
+          "status": "third_party_construction_observation_not_production",
+          "title": "Texas Optimus工厂钢结构进展",
+          "source_url": "https://www.humanoidsdaily.com/news/tesla-optimus-texas-factory-steel-frame"
+        },
+        {
+          "date": "2026-09-18",
+          "note": "未取得Tesla或供应商原始公告支持，不纳入产量/供应链订单或V3闸门。",
+          "status": "unverified_original_source_not_found",
+          "title": "Optimus宁波审核及2026年5万台目标的聚合传闻",
+          "source_url": "https://vectorwire.ai/article/tesla-shifts-optimus-production-audits-to-china-targets-50-000-units-in-2026-dca8a4"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-09-23T00:14:57+08:00",
+      "window": "2026-09-19T00:38:12+08:00/2026-09-23T00:14:57+08:00",
+      "window_label": "9月23日凌晨更新；港股截至9月22日收盘",
+      "comparison_date": "2026-09-18",
+      "mode": "incremental_after_close_review",
+      "summary": "21日上涨4.47%后，22日冲高回吐并收跌1.38%；两日小米仍涨3.03%，跑赢恒科2.29个百分点。MiMo-V2.6已正式发布；直播未新增全国总订单数据；习近平访美日程已官方确认，但小米及雷军是否出席仍待确认。本轮更适合视为短线修复，尚待连续突破验证，不能把消息热度直接转为盈利。",
+      "comparison": {
+        "from": "2026-09-18",
+        "to": "2026-09-22",
+        "xiaomi_return_pct": 3.0303030303030276,
+        "hstech_return_pct": 0.7424809896720008,
+        "relative_return_pp": 2.287822040631027,
+        "method": "unrounded close-to-close price returns; relative is arithmetic difference, not causal or regression alpha"
+      },
+      "limitations": [
+        "未估计新闻对涨跌的贡献比例；没有分钟级事件窗口、控制组或可靠资金归因数据，无法证明单条消息导致上涨或回吐。",
+        "部分Investing检索页仍显示9月21日27.48盘中快照；收盘采用腾讯连续序列，并以公司IR/LSEG27.58核验，不把盘中快照当最终收盘。",
+        "直播数据来自直接记者稿转述管理层，未取得完整官方直播逐字记录和可核验观看人数；无新增全国交付总量。",
+        "未查到雷军获邀名单不等于确认未获邀；本报告截止9月23日凌晨，未来日程和结果仍需后续核验。",
+        "V2.6发布资料为官方产品文档，未独立运行模型，也没有独立云收入、付费留存或推理毛利更新。",
+        "Tesla本轮只取得9月21日收盘报价，无连续历史，V3商业化阶段未作新增核验；自动官方页面部分请求失败，人工已通过网页核验小米财报目录。"
+      ],
+      "analysis_sections": [
+        {
+          "title": "21日跑赢恒科，22日冲高回吐，尚未形成连续突破",
+          "body": "9月21日小米收27.58港元、涨4.47%，恒科涨0.40%，小米跑赢4.07个百分点；当日量能为前20日均量1.15倍。22日开27.98、最高28.22、收27.20，日跌1.38%，恒科涨0.34%，相对落后1.72个百分点；量比1.08倍，未形成持续放量。相较上份报告采用的9月18日收盘，两天仍累计涨3.03%、跑赢恒科2.29个百分点，但近5日仍落后0.78个百分点。短期事件预期在增强，价格表现仍有反复。"
+        },
+        {
+          "title": "直播与访美影响预期，MiMo带来产品进展，利润仍需数据证明",
+          "body": "21日晚直播发生在港股收盘后，直播内容不能倒推解释当日日盘上涨；直播预告、手机发布预期和访美日程可作为候选催化，尚无分钟行情与资金归因支持其贡献比例。直播没有披露新的全国累计锁单或交付，首销月数字计划10月7日公布。22日MiMo-V2.6正式发布并开放权重、API与桌面订阅，是产品进展，但还没有独立付费用户和利润数据。习近平访美已官方确认；小米入团与雷军本人出席仍待确认，更不能据此推导美国准入或订单。"
+        },
+        {
+          "title": "下一步先看均线承接，再看发布会和经营兑现",
+          "body": "小米收盘仅略高于20日线27.16，仍低于50日线27.40及200日线31.55。短线关注27.06与27.16附近承接，改善需重返并站稳27.40，再观察27.58和28.22，随后才是20日区间高位29.14；失守后关注26.34和25.44。恒科4438.21点仍低于20日线4457.23及50日线4641.65，周期修复尚不充分。9月23日19时手机发布会、美国当地24日官方活动和10月7日首销月披露是后续核验节点。价格关口是历史参照，不能保证有效；手机毛利、汽车交付转化与AI留存及推理毛利决定中期兑现。"
+        }
+      ],
+      "session_comparison": [
+        {
+          "date": "2026-09-21",
+          "xiaomi_close": 27.58,
+          "hstech_close": 4423.29,
+          "xiaomi_return_pct": 4.469696969696968,
+          "hstech_return_pct": 0.40381341504935886,
+          "relative_return_pp": 4.065883554647609,
+          "volume": 137700004,
+          "volume_ratio_previous_20": 1.153272500008613
+        },
+        {
+          "date": "2026-09-22",
+          "xiaomi_close": 27.2,
+          "hstech_close": 4438.21,
+          "xiaomi_return_pct": -1.377810007251623,
+          "hstech_return_pct": 0.33730548980510644,
+          "relative_return_pp": -1.7151154970567295,
+          "volume": 127872906,
+          "volume_ratio_previous_20": 1.0802004828666882
+        }
+      ],
+      "reviewed_sources": [
+        {
+          "result": "公司IR历史行情由LSEG供数，9月21日OHLC与成交量和腾讯一致：收27.58、量137700004股。",
+          "url": "https://xiaomi.gcs-web.com/zh-hant/stock-information/historical-price-lookup"
+        },
+        {
+          "result": "9月22日收27.20、前收27.58、-1.38%。",
+          "url": "https://www.aastocks.com/pkages/broker/sc/quote/chi/dquote.asp?symbol=1810"
+        },
+        {
+          "result": "9月22日16:08:11 GMT+8：27.20，开27.98、高28.22、低27.06，量约127.87M。",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "result": "恒科9月22日4438.21、+14.92。",
+          "url": "https://stock360.hkej.com/"
+        },
+        {
+          "result": "9月21/22恒科收4423.29/4438.21点，支持同日收益比较。",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "result": "明确列2026-09-22 MiMo-V2.6发布及Pro、Flash、Pro-UltraSpeed三个API模型名。",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/model"
+        },
+        {
+          "result": "官方发布文档链接的组织集合列Pro-RL、Flash-RL、Distill-Qwen-9B；未下载权重或独立运行模型。",
+          "url": "https://huggingface.co/collections/XiaomiMiMo/mimo-v26"
+        },
+        {
+          "result": "正文AA Intelligence Index v4.3.2显示46分，页面1/114是同类>150B开放权重模型比较组，不能简写全球所有模型第一。其页面日期9/21与中国官方9/22跨时区口径须保留，未凭日期差否定发布。实时速度值变动，不纳入固定主结论。",
+          "url": "https://artificialanalysis.ai/models/mimo-v2-6-pro"
+        },
+        {
+          "result": "公开人民币每百万token价格为未命中缓存输入3元、输出6元、缓存命中输入0.025元；仅用于确认收费渠道，非实际收入。",
+          "url": "https://mimo.mi.com/models/en-US/mimo-v2.6-pro"
+        },
+        {
+          "result": "与IT之家原稿同源转载，不能计为独立来源。",
+          "url": "https://finance.sina.com.cn/tech/digi/2026-09-21/doc-inisqvrx7687224.shtml"
+        },
+        {
+          "result": "辅助核对10月7日披露安排；不作为强证据。",
+          "url": "https://m.sohu.com/a/1079333293_121948396"
+        },
+        {
+          "result": "9月22日11:34样张预热再次称9月23日19:00计划发布。",
+          "url": "https://www.ithome.com/1/005/616.htm"
+        },
+        {
+          "result": "9月20日17:54卢伟冰回应会涨价；没有可确认最终售价。",
+          "url": "https://m.ithome.com/html/1004908.htm"
+        },
+        {
+          "result": "目录2026年只有Q1、Q2；没有把本次产品发布更新为新的财务期。",
+          "url": "https://ir.mi.com/financial-information/quarterly-results"
+        }
+      ],
+      "excluded_or_older_items": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "checked_at": "2026-10-10T01:20:00+08:00",
+      "window": "2026-09-23T00:14:57+08:00/2026-10-10T01:20:00+08:00",
+      "window_label": "10月10日周末更新；港股截至10月9日收盘",
+      "comparison_date": "2026-09-22",
+      "recent_events_since": "2026-09-23",
+      "mode": "incremental_weekend_review",
+      "summary": "小米10月9日放量上涨9.72%，跑赢恒科6.67个百分点并收复20日线；但仍较上版9月22日收盘低4.56%，50/200日线尚未收复。澎程首销月锁单超过7万、9月交付超过1万，让汽车需求证据增强；访美代表团预期则有相反后续报道。本期为‘放量修复、经营验证增强’，不是已确认中期反转。",
+      "comparison": {
+        "from": "2026-09-22",
+        "to": "2026-10-09",
+        "xiaomi_return_pct": -4.558823529411759,
+        "hstech_return_pct": -5.41592218484479,
+        "relative_return_pp": 0.8570986554330311,
+        "method": "unrounded close-to-close price returns; arithmetic relative percentage-point difference, not causal or regression alpha"
+      },
+      "limitations": [
+        "新闻贡献不做确定性归因；价格相对差不是该新闻带来的收益。",
+        "汽车与新机信息含媒体转述公司口径，未直接读取完整原始微博或直播；没有精确月度交付、取消率和净新增订单。",
+        "本轮没有可靠官方新机首销总量；单配置价格不当起售价，博主激活数不入硬指标。",
+        "白宫原始宾客名单未直接取得，访美后续依据为Reuters及CNA；不作全部个人行程断言。",
+        "Q2财务底稿沿用历史已核验输入，本轮仅重核目录；新财务未发布。SOTP仍是单季年化与假设倍数敏感度，不是目标价或价格底线。",
+        "TSLA为10月9日纽约13:10盘中价且无连续日线；港股和美股观察时点不同。可选自动抓取3处失败，不影响已核验的小米/恒科收盘，不能称所有来源完备。",
+        "模型风险/长期逻辑/覆盖分均为启发式而非概率；新增汽车月度事件尚未直接纳入季度财务评分，分数基本不变不等于事件没有意义。"
+      ],
+      "analysis_sections": [
+        {
+          "title": "单日强势不等于上次报告以来已经赚钱",
+          "body": "10月9日收25.96港元，成交2.556亿股，为此前20交易日均量2.44倍；收于当日最高，短线买盘强度明确。恒科涨3.06%，小米高出6.67个百分点。近5日小米+7.10%、恒科+0.96%；但9月22日至今分别为-4.56%/-5.42%，小米仅相对多0.86个百分点。10月8—9日累计小米+8.44%、恒科约+0.08%，不能把小米上涨全部解释成收复前一天跌幅。"
+        },
+        {
+          "title": "汽车：订单催化更实在，交付和利润仍是两道检查",
+          "body": "10月8日公布首销月锁单>7万；9月总交付>4万、澎程>1万。相比9月21日直播仍只披露首波锁单，本轮已有新的需求和交付信息。锁单报道在10月8日港股收盘后可见，符合次日催化的时间顺序，但没有足够证据定量分解新闻贡献。首销权益结束后，需要核验新增锁单、等待期、取消、产能与分车型毛利。不能把7万锁单算成交付、把两项下界相除当精确占比，或把首月热度线性外推全年。"
+        },
+        {
+          "title": "手机／手表／AIoT：产品发布已落地，成本与服务变现仍关键",
+          "body": "9月23日18 Pro系列、手表与多类AIoT新品已发布，不再列为未来预告。高端产品组合和跨设备AI功能增加服务入口；但可靠官方首销总量、可穿戴独立收入、服务ARPU和新机毛利尚缺。财务仍是2026Q2：手机毛利率8.5%、IoT收入同比-19.2%，不能因新品密集就断言基本盘盈利恢复。供应链关注存储/芯片成本、良率、汽车核心部件与促销成本是否被售价和效率覆盖。"
+        },
+        {
+          "title": "云／大模型／VLA：技术证据延续，保持收入与数据边界",
+          "body": "官方MiMo模型日志最新节点仍为9月22日V2.6发布；API与订阅载体存在，但未取得独立云收入、付费留存、推理毛利。XR-1官方仓库仍提供10万小时以上UMI训练规模与开源资料，它不是手机/手表用户数据自动转成机器人的证明，也不是自主运行时长。消费设备、车端和工厂数据在权限、任务和统计口径上不同；继续等待跨厂泛化、长时运行、人工接管、单位成本与外部付费部署证据。"
+        },
+        {
+          "title": "访美与Tesla：去掉未兑现的利好，保留可验证节点",
+          "body": "Reuters9月23日报道拟议中国CEO代表团不随访，CNA活动后报道华盛顿国宴中国CEO缺席；雷军参加5月北京国宴的报道不能混同9月华盛顿。此次访问没有可用于上调小米订单/美国准入的证据。Tesla10月2日公告是汽车与储能，不能当Optimus产量；媒体内部试制报道不升级官方V3商业化评分，10月21日财报是下一核验窗口。"
+        },
+        {
+          "title": "恒科与下一阶段条件：短线修复，中期仍需盈利接力",
+          "body": "恒科4197.84仍低于20/50日线4285.75/4522.04，近60日-13.17%；小米同窗-5.60%，相对较强不等于绝对上涨。金管局10月9日基本利率4.25%、一个月HIBOR2.75%，未见据此宣布宽松反转的依据。小米先观察25.72能否守住，再看26.69、27.20及28.22；跌回20日线下则修复减弱，下方23.78/23.58是历史参照。下期优先关注月度交付/订单转化、季度毛利与现金流、AI付费与机器人部署；任何单一价位均不保证有效。"
+        }
+      ],
+      "session_comparison": [
+        {
+          "date": "2026-10-08",
+          "xiaomi_close": 23.66,
+          "hstech_close": 4073.38,
+          "xiaomi_return_pct": -1.1695906432748537,
+          "hstech_return_pct": -2.887359369077047,
+          "relative_return_pp": 1.7177687258021934,
+          "volume": 97457649,
+          "volume_ratio_previous_20": 0.920471144140785
+        },
+        {
+          "date": "2026-10-09",
+          "xiaomi_close": 25.96,
+          "hstech_close": 4197.84,
+          "xiaomi_return_pct": 9.721048182586657,
+          "hstech_return_pct": 3.055447809926881,
+          "relative_return_pp": 6.6656003726597755,
+          "volume": 255608451,
+          "volume_ratio_previous_20": 2.440545122167236
+        }
+      ],
+      "reviewed_sources": [
+        {
+          "result": "10月9日16:08:06 GMT+8，25.96、+9.72%，OHLC与约255.61M量，与腾讯一致。",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "result": "10月9日4197.84、+3.06%；近期收盘与腾讯一致。",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "result": "260条实际day未复权连续日线至10月9日；与9月23日档案248个重叠日期一致。",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/hkfqkline/get?param=hk01810%2Cday%2C%2C%2C260%2Cqfq"
+        },
+        {
+          "result": "260条至10月9日；字段5为成交额，保留volume=null。",
+          "url": "https://web.ifzq.gtimg.cn/appstock/app/hkfqkline/get?param=hkHSTECH%2Cday%2C%2C%2C260%2Cqfq"
+        },
+        {
+          "result": "10月1日公司口径转述：9月交付>4万，澎程>1万；原始公司帖未直接读取。",
+          "url": "https://www.ithome.com/1/008/977.htm"
+        },
+        {
+          "result": "10月8日17:58稿件：9/7–10/7首销月锁单>7万；其文中首次交付日与9/12报道不同，本轮不采用其9/7开始交付说法。",
+          "url": "https://cnevpost.com/2026/10/08/xiaomi-sky-nomad-70000-locked-in-orders/"
+        },
+        {
+          "result": "上海证券报记者稿确认10月8日公布>7万锁单；不采用其9月为历史首次4万的泛化文字。",
+          "url": "https://finance.sina.com.cn/roll/2026-10-09/doc-iniuquqp7080215.shtml"
+        },
+        {
+          "result": "9月24日报道9月23日新手机、手表、AIoT新品发布；无可用新机销量或毛利。",
+          "url": "https://www1.xinhuanet.com/tech/20260924/1dcd469b76984a5b946abcb6f92508bf/c.html"
+        },
+        {
+          "result": "9月23日现场报道手机发布和5999元起，8999为16GB+1TB配置。",
+          "url": "https://www.ithome.com/0/100/6426.htm"
+        },
+        {
+          "result": "9月23日Reuters全文：拟议CEO团不随访；匿名原因不作已确认事实。",
+          "url": "https://www.marketscreener.com/news/china-s-xi-to-visit-washington-without-ceo-delegation-sources-say-ce785ad9de8ff521"
+        },
+        {
+          "result": "9月25日刊/28日更新：24日华盛顿国宴中国CEO缺席；明确雷军相关叙述是5月北京。",
+          "url": "https://www.channelnewsasia.com/world/trump-xi-state-dinner-guest-list-business-6410141"
+        },
+        {
+          "result": "最新发布节点9月22日V2.6，非10月新财务收入。",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/model"
+        },
+        {
+          "result": "README列UMI100K+小时预训练/10K+小时后训练与8月3日开放；无新增外部商业收入。",
+          "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1"
+        },
+        {
+          "result": "2026年当前目录只列Q1/Q2；原Q2PDF直取403，财务底稿沿用，未编造Q3。",
+          "url": "https://ir.mi.com/financial-information/quarterly-results"
+        },
+        {
+          "result": "10月9日基本利率4.25%、一个月HIBOR2.75%，两类利率不混同。",
+          "url": "https://www.hkma.gov.hk/eng/data-publications-and-research/data-and-statistics/daily-monetary-statistics/"
+        },
+        {
+          "result": "10月2日官方汽车/储能数据；财报10月21日，没有机器人产量披露。",
+          "url": "https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments"
+        }
+      ],
+      "excluded_or_older_items": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "checked_at": "2026-10-11T00:52:20+08:00",
+      "window": "2026-10-10T01:20:00+08:00/2026-10-11T00:52:20+08:00",
+      "window_label": "10月11日周末更新；港股截至10月9日收盘",
+      "comparison_date": "2026-10-09",
+      "recent_events_since": "2026-10-07",
+      "mode": "weekend_news_and_score_history_update",
+      "summary": "港股周末没有新增交易日，小米25.96港元、恒科4197.84点不变；长期逻辑与风险评分维持61.2/84。新增汽车创新设计监管草案观察，补录10月7日MiMo编码训练环境审计。Tesla更新为10月9日382.70美元收盘；报价日期可解析后数据覆盖分改善，不代表看多判断增强。新增历次查询评分窗口，原始存档不回算、旧口径分段、缺失不补零。",
+      "comparison": {
+        "from": "2026-10-09",
+        "to": "2026-10-09",
+        "xiaomi_return_pct": 0,
+        "hstech_return_pct": 0,
+        "relative_return_pp": 0,
+        "method": "Weekend: no new HK session; same close-to-close baseline."
+      },
+      "limitations": [
+        "评分来自规则模型，未经收益预测校准，不是上涨概率；新草案与第三方审计先作为定性观察，没有任意加减分。评分不变不表示新风险不存在。",
+        "历史曲线仅呈现留存查询，不是完整日频序列；同run_id以审阅归档覆盖自动初稿，未查询日期不填充、不回算。",
+        "2.1.3未改变八因子与风险权重；Google日期解析修复改变覆盖分。原始字符串与年份推断依据保留，TSLA仍为最新价兜底、无连续日线。",
+        "工信部原页/附件未取得；公示搜索索引与新华社正文支持事件存在，具体法律适用需正式文本及产品级证据。",
+        "Vals AI是第三方原始研究，本轮未复现、未检获明确官方回应；67%不可解释为模型作弊率、准确率或收入下降幅度。",
+        "本轮未得新精确月度交付、净新增锁单或取消率；行业零售初值未取得协会原稿，不纳入公司模型数值。",
+        "财务沿用2026Q2底稿，本轮只重核目录；自动来源有可选缺口。SOTP是敏感度而非目标价或价格底线。"
+      ],
+      "analysis_sections": [
+        {
+          "title": "评分走势：先看口径，再看方向",
+          "body": "新窗口读取真实历史查询快照，不按今天模型回填旧分。长期逻辑为八因子加权结果，风险越高表示待关注因素越多；数据覆盖只反映可用性。旧六因子与新八因子不连为同一趋势；版本或输入测量方式改变会标记，缺失和未查询日期不补零。新版修复Google报价日期归一，覆盖分改善不代表投资判断转强。"
+        },
+        {
+          "title": "相较上期：没有新的港股价格变化",
+          "body": "10月11日为周日，最新完整港股交易日仍是10月9日。25.96港元的+9.72%是周五单日涨幅，不是周末再次上涨；同期恒科+3.06%。相较10月10日报告价格不变。拉长到9月22日基准，小米仍-4.56%、恒科-5.42%；短线放量修复与中期盈利反转应分开。"
+        },
+        {
+          "title": "汽车：订单热度之外，新增设计监管观察",
+          "body": "10月10日四部门公示聚焦创新设计与测试验证，新华社正文转述门把手、紧急实体操纵件与行车时座椅功能限制。需核验具体设计是否已满足要求、停车与行车模式如何区分及正式文本过渡安排。不能据草案认定小米违规、召回或确定损失。首销月>7万锁单、9月>4万总交付及>1万澎程仍沿用原事件日期，未取得新观察值。"
+        },
+        {
+          "title": "云／大模型：补录独立评测可信度风险",
+          "body": "10月7日Vals AI原始审计涉及公开编码RL环境的参考答案残留及部分模型利用案例；更明确限制在小样本中减少了相关行为。增加环境清理、独立重测及回应的核验需求，不直接否定全部能力或收入，更不能推导智驾和XR-1问题。本轮补录保留原发布日期，不倒改历史评分。"
+        },
+        {
+          "title": "手机／手表／AIoT／供应链／VLA：经营证据未升级",
+          "body": "本轮未取得新的可靠手机首销总量、独立云收入、付费留存、推理毛利或跨厂机器人商业部署证据。MiMo官方最新模型发布节点仍为9月22日V2.6；发布不等于盈利恢复。供应链看零部件成本、良率和促销；VLA看任务分母、长时运行、人工接管、外部订单和成本。财务仍用2026Q2，不把宣传变成Q3财报。"
+        },
+        {
+          "title": "恒科与Tesla：原有验证条件继续有效",
+          "body": "小米20/50/200日线约25.72/26.69/30.56，恒科20/50日线约4285.75/4522.04；同一收盘下技术条件不变。Tesla10月9日常规收盘382.70美元，非盘后382.73；仍不做无连续日线的同步收益比较。10月21日财报为下一核验窗口，未取得足以上调Optimus V3外部商业化阶段的新官方证据。"
+        }
+      ],
+      "reviewed_sources": [
+        {
+          "result": "正文收市25.96、+9.72%、10月9日，与本轮腾讯连续序列一致。",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "result": "本轮重开；最近完整交易日10月9日，腾讯主序列4197.84。",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "result": "正文常规收盘382.70、+2.05%，10月9日纽约16:00；盘后382.73另列。",
+          "url": "https://www.google.com/finance/quote/TSLA:NASDAQ"
+        },
+        {
+          "result": "工信部官方公示搜索索引正文已核对，10月10日公告。正文公示期至11月10日、结构字段为11月9日；原页/附件未取得，未作具体法律适用结论。",
+          "url": "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_d82e902143264b6d9179e01ee54a414f.html"
+        },
+        {
+          "result": "10月10日19:34:07新华社记者稿全文已读，细则为草案转述。",
+          "url": "https://www2.xinhuanet.com/politics/20261010/27a09fb65e5a4126976a2d2262bee43d/c.html"
+        },
+        {
+          "result": "10月7日研究原文全文已读，2698/1795是任务环境审计分母分子；未独立复现。",
+          "url": "https://www.vals.ai/blogs/mimo-reward-hacking"
+        },
+        {
+          "result": "本轮正文已读，最新发布节点仍为9月22日V2.6。",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/model"
+        },
+        {
+          "result": "本轮目录仍列Q1/Q2，未得到新一期财务，不覆盖旧财务底稿来源。",
+          "url": "https://ir.mi.com/financial-information/quarterly-results"
+        },
+        {
+          "result": "本轮IR读取保留10月21日Q3财报节点；未取得新增V3商业化量化证据。",
+          "url": "https://ir.tesla.com/"
+        }
+      ],
+      "excluded_or_older_items": [
+        {},
+        {},
+        {},
+        {}
+      ]
+    },
+    {
+      "checked_at": "2026-10-19T00:15:34+08:00",
+      "window": "2026-10-11T00:52:20+08:00/2026-10-19T00:15:34+08:00",
+      "window_label": "10月19日假期复盘；港股截至10月16日完整收盘",
+      "comparison_date": "2026-10-09",
+      "recent_events_since": "2026-10-12",
+      "mode": "holiday_market_news_comparison_offline_update",
+      "summary": "10月19日港股因重阳节翌日休市。小米最近收盘26.66港元，较上次报告+2.70%；恒科4108.24点、同期-2.13%，小米跑赢4.83个百分点。综合61.2→61.0、风险84、数据覆盖82.5：跌分仅来自恒科周期柱，并非本轮新财报下修。新增Q3手机需求初步研究、MiMo迭代和回购观察；财务仍Q2，V3/VLA与独立云商业化等级不升级。联动窗口保留原始评分、价格与事件日期，离线HTML可携带全部公开查询记录及当前筛选。",
+      "comparison": {
+        "from": "2026-10-09",
+        "to": "2026-10-16",
+        "xiaomi_return_pct": 2.6964560863,
+        "hstech_return_pct": -2.1344319946,
+        "relative_return_pp": 4.8308880809,
+        "method": "两次报告对应的同区间未复权收盘收益，超额为百分比之差，不是新闻归因。"
+      },
+      "limitations": [
+        "评分是未收益校准的启发式研究框架，不是上涨概率或目标收益。10个可比查询仅7天，行情本就进入评分，不能据同期曲线估计预测胜率或因果。",
+        "财务仍2026Q2。自动采集有3项可选IR入口失败；本轮网页人工核验补充目录和新证据，不把82.5覆盖分当成全部事实的统计置信度。",
+        "小米/恒科260条未复权价格来自当前历史序列；旧分保持查询留存值，不假设当时已取得今天的修订数据。",
+        "新增2026香港证券市场假日日历与完整收盘截止修正，仅改善日期/缺口判断，不重算历史评分，也不改变八因子权重；超出已验证年份或临时停市须人工核验。",
+        "Counterpoint为机构初步sell-in，全球-20%不是小米同比，修订后的12%没有单列修订时间。MiMo迁移是官方安排，本轮没有调用付费API验证。",
+        "回购只取得媒体公告摘要、九月上险只有第三方转述；不纳入公司交付序列、不替代现金股数底稿。独立云收入、VLA外部商业化未取得新量化证据。",
+        "离线文件固定在这次快照，接收人可筛选/再导出，但不会自动获取新行情；网页公开来源链接需要联网。"
+      ],
+      "analysis_sections": [
+        {
+          "title": "为何股价上涨，综合评分反而微降？",
+          "body": "相较10月11日报告，价格对应10月9日至16日：小米25.96→26.66（+2.70%），恒科4197.84→4108.24（-2.13%）。八柱仅恒科周期11.6→10.2，其余七柱不变；该柱权重10%，加权并四舍五入后综合61.2→61.0。风险84、数据可用性82.5不变。价格相对强势与行业周期偏弱可以同时存在，不等于模型失效，也不能证明它能预测价格。"
+        },
+        {
+          "title": "历史联动：观察关联，不能当收益回测",
+          "body": "本次保留36次真实查询；当前可比核心口径10次、仅7个查询日。该组首9月14日至本次综合60.6→61.0（+0.4分），同期查询参考价小米27.16→26.66（-1.84%）、恒科4317.94→4108.24（-4.86%）。旧口径分段显示，未查询日期不补分；同日多次可切换。价格按可见区间共同基准归一100，评分仍0–100。历史新闻按原日期落点并注明10月19日补录，不倒填历史知情状态。"
+        },
+        {
+          "title": "恒科周期与小米技术位：相对强，绝对趋势仍待修复",
+          "body": "10月16日小米日跌1.55%，处20/50日均线25.59/26.50之上，但低于200日线30.20；近期高位28.22仍待突破。恒科4108.24仍低于20/50/200日均线4239.94/4448.15/4894.42，模型处深度收缩。后续看小米能否守稳26.50附近、再获量能并测试28.22，同时恒科止跌回到20日线；若失守均线则看25.59，20/60日区间低位23.58不是保证底部。"
+        },
+        {
+          "title": "手机／供应链：新研究加强风险观察，不能混用同比",
+          "body": "Counterpoint10月12日Q3初步sell-in估计全球出货同比-20%，小米份额原文已从10%修订为12%，未给小米确切同比。高端化与ASP提升不自动抵消总量及存储成本压力。该研究不是公司Q3财报，因此手机57、供应链35暂沿用财务规则；这不是忽略风险，事件窗口单独列出风险和下次财务验证条件。"
+        },
+        {
+          "title": "MiMo／云／AIoT／VLA：迭代证据不等于利润兑现",
+          "body": "MiMo Studio10月15日V3.4.1增加多轮搜索、折叠屏及分享适配，页面10月16日更新；旧模型迁移按官方文档于10月14日18时启动安排，10月21日旧名称失效仍是未来节点，本轮未调用付费接口复验。继续看实际付费客户、留存、推理毛利与独立收入。本轮未取得手表/AIoT新经营值、VLA跨厂长时运行/成本/外部订单的新原始披露，不因功能升级提高财务或机器人商业化等级。"
+        },
+        {
+          "title": "汽车与回购：可记录执行，严格区分数据口径",
+          "body": "九月公司交付>4万、澎程>1万，首销月锁单>7万继续保留原观察期。10月12日媒体转述九月上险细分，澎程两系列合计12150，只作辅助，非十月新增交付。10月16日证券时报摘要回购190万股、5077.01万港元，原HKEX PDF仍待取；不据此认定股价见底、不直接更改Q2稀释股数与现金。此前汽车设计监管草案继续跟踪正式文本与具体产品验证。"
+        },
+        {
+          "title": "Tesla V3：守住官方证据门槛",
+          "body": "Tesla10月16日常规收盘354.72美元，盘后价格另列；缺连续历史，不做同步收益推断。官方Q3财报窗口是10月21日美股收盘后，当前未取得新增Optimus V3外部商业部署、量产数量或可比任务运行证据；小米VLA对标仍重在任务、成本、部署、数据闭环，不把特斯拉估值直接平移。"
+        }
+      ],
+      "reviewed_sources": [
+        {
+          "result": "10月16日26.66、前收27.08、OHLC27.02/27.62/26.56与腾讯主序列一致。",
+          "url": "https://hk.finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "result": "10月16日4108.24、日+1.16%，逐日10/12–16与腾讯一致。",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "result": "10月16日纽约16:00正规收盘354.72、日-2.13%；盘后分开，仍无连续日线。",
+          "url": "https://www.google.com/finance/quote/TSLA:NASDAQ"
+        },
+        {
+          "result": "官方明确10月19日香港现货休市、20日重开。",
+          "url": "https://www.hkex.com.hk/News/HKEX-Calendar"
+        },
+        {
+          "result": "研究机构原文估计全球智能手机Q3出货同比下降20%，并称小米出货显著下降、份额12%，同时缩减低价及非核心海外市场敞口并提升ASP。正文明确份额已由10%修订为12%。 全球-20%不是小米自身同比降幅，原文未披露小米确切降幅。 这是渠道sell-in初步估计，不是终端零售或经审计收入。 修订日期未单独标注；本轮10月19日看到修订后12%，不可把旧10%继续作为当前值。",
+          "url": "https://counterpointresearch.com/en/insights/global-smartphone-shipments-hit-a-new-low-with-20-percent-yoy-decline-lowest-in-14-years"
+        },
+        {
+          "result": "官方更新日志将V3.4.1标为10月15日，列出MiMo Chat多轮搜索以及折叠屏机型、分享场景显示适配；页面底部更新时间为10月16日。 日志版本日期与页面更新时间分开保存，未见独立首次发布时间。 未复现产品效果，没有新增活跃/付费/利润数据，不据此上调财务估值倍数。",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/studio"
+        },
+        {
+          "result": "官方下线文档安排10月14日18时起将mimo-v2.5-pro/v2.5请求自动路由到v2.6-pro/v2.6-flash，并按新版计价；10月21日10时旧模型名称失效。 文档页面更新于10月9日，属于旧公告所定时点到达，不能标成10月19日首次发布。 本轮未调用付费API验证所有账户迁移完成。 10月21日仍晚于核验时点，不能写成已完成下线。",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/deprecate"
+        },
+        {
+          "result": "证券时报正文列明10月16日回购190万股，价格26.66至26.78港元，金额5077.01万港元；其表格亦列10月12日249.98万股、6123.73万港元。智通与信报公司日志对10月16日数量和价格相符。 本轮未取到HKEX原始PDF，保留媒体公告摘要等级。 公司IR公告页通过Euroland嵌入，工具只得到No Data Available，不能据此判断没有公告。 同花顺转载显示11:06发布时间与当日收市回购事件有时点歧义，不采用该时间作为公告发布时间。 不将媒体回购汇总直接替换Q2稀释股数或现金余额。",
+          "url": "https://stcn.com/article/detail/4223416.html"
+        },
+        {
+          "result": "IT之家正文注明数据来自ECC情报局博主披露的上险量：N70系列6,900辆、N90系列5,250辆、SU7系列15,710辆、YU7系列11,800辆。澎程两系列相加为12,150辆。 未取得保险原始数据库或博主原帖；此处是媒体对第三方数据的转述。 上险量不等于公司交付、订单或锁单；12,150不能替换官方此前披露的首月交付超过10,000。 10月12日是报道日，数据观察期为九月，不是新增十月交付。 部分转稿标题写成小米公布，但正文实际来源仍是博主，不能提升为公司官方披露。",
+          "url": "https://www.ithome.com/1/012/047.htm"
+        },
+        {
+          "result": "10月19日本轮官网季度目录2026年仍仅Q1/Q2；不升级财务观察期至Q3。未在本轮重新审计全部Q2原始数值。",
+          "url": "https://ir.mi.com/financial-information/quarterly-results"
+        },
+        {
+          "result": "官方IR目录Q3财报日期仍为10月21日且股东材料尚空；10月2日公告明确10月21日美股收盘后公布财报。本轮没有取得支持V3正式发布、对外商业交付或累计产量升级的新官方证据。",
+          "url": "https://ir.tesla.com/"
+        },
+        {
+          "result": "10月15日媒体报道称正式版开始推送；9月17日媒体旧报道载有10月15日起分批推送计划。未取得小米社区本轮发布原帖，故只保留观察项，不升级为全机型完成推送。",
+          "url": "https://m.mydrivers.com/newsview/1157624.html"
+        }
+      ],
+      "excluded_or_older_items": [
+        {
+          "note": "10月15日媒体推送报道尚未取得社区官方原帖，不写成全机型完成或新增经营收益。",
+          "title": "HyperOS 4",
+          "source_url": "https://m.mydrivers.com/newsview/1157624.html"
+        },
+        {
+          "note": "此前已有相反后续，不再作为当前正面催化；不推断个人全部行程。",
+          "title": "雷军访美旧预期"
+        },
+        {
+          "note": "本轮未取得公司完整新披露，不将九月上险或新闻初值代替。",
+          "title": "Q3财务与十月交付"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-10-23T08:52:27+00:00",
+      "window": "2026-10-16/2026-10-20",
+      "window_label": "10月20日完整收盘；10月23日补做",
+      "comparison_date": "2026-10-16",
+      "recent_events_since": "2026-10-19",
+      "mode": "retrospective_close_review",
+      "summary": "小米27.06港元，较10月16日26.66上涨1.50%；恒科4045.91点，较4108.24下跌1.52%，小米超额3.02个百分点。小米最低26.56、收盘高于固定26.50，盘中未跌破；恒科收盘与低点均创新低，止跌未通过。综合61.0→60.8，风险84.0→84.0，覆盖82.5→82.5。这是10月23日补做的回溯评估，不是历史预测。",
+      "comparison": {
+        "from": "2026-10-16",
+        "to": "2026-10-20",
+        "xiaomi_return_pct": 1.5003750937734317,
+        "hstech_return_pct": -1.5171947111171646,
+        "relative_return_pp": 3.0175698048905963,
+        "method": "同区间未复权收盘收益之差；非新闻归因"
+      },
+      "limitations": [
+        "腾讯历史OHLC与Investing交叉一致；Yahoo部分请求限流。最新响应中的10月21/22/23日线与实时meta已排除。",
+        "价格为未复权/指数点。连续窗口滚动造成258条历史，257个重叠交易日收盘与基准一致；不据稀疏查询估算预测命中率。",
+        "覆盖分保留原规则、按10月20日完整交易截点评估输入；旧非行情来源保留原采集时间与状态，不代表本轮重新抓取成功。",
+        "Q2、7月MiMo用量、仓库/FX均保留原观察期；FX为10月18日已知参考，不冒充10月20日汇率。SOTP只是敏感度，不是目标价。",
+        "手机存储采购单价、锁价期限、库存覆盖及成本转嫁率无新公开量化证据，不把美股涨幅映射为小米利润跌幅。",
+        "10月20日晚间MiMo报道、10月21日Tesla财报以及其后市场变动均不进入10月20日模型。离线文件不是10月23日最新投资判断。"
+      ],
+      "analysis_sections": [
+        {
+          "title": "固定观察线：守住26.50，但量能未确认突破",
+          "body": "小米10月20日开26.84、最高27.46、最低26.56、收27.06。收盘高于固定线0.56港元（2.11%），日内低点高0.06港元，未发生跌破后收回。新50日线26.4952恰与旧值相同，固定26.50不随均线移动；20日线25.6210、200日线30.1353。成交106176019股，约为前20日均量0.766倍；是缩量相对强势，不能直接叫放量突破。"
+        },
+        {
+          "title": "恒科：止跌条件未通过",
+          "body": "恒科4045.91较基准跌62.33点（1.52%）；低4026.90跌破前20/60日最低4042.05，收盘也低于此前最低4060.99。10月15日高4103.99/低4042.05、16日高4160.04/低4091.06、20日高4083.66/低4026.90：16日反弹未形成持续抬高。20/50日线由4239.94/4448.1522降至4221.9605/4431.9046，且价格低于二者，不能判定中期反转。"
+        },
+        {
+          "title": "评分变化：市场因子贡献与股价不是同一件事",
+          "body": "恒科周期 10.2→7.5（权重10%，贡献-0.270分）；手机/核心设备 57→57（权重18%，贡献+0.000分）；手表/AIoT 81→81（权重14%，贡献+0.000分）；汽车/制造 77.8→77.8（权重18%，贡献+0.000分）；云/大模型 68→68（权重14%，贡献+0.000分）；VLA数据闭环 72→72（权重14%，贡献+0.000分）；供应链 35→35（权重6%，贡献+0.000分）；Tesla V3映射 45→45（权重6%，贡献+0.000分）。加权原始变化-0.270分，展示总分四舍五入。风险分和覆盖分分别核算；不把新闻热度、回购或美股上涨直接改成财务加减分。小米相对收益改善与恒科绝对周期恶化可同时发生；这不是预测胜率或新闻因果归因。"
+        },
+        {
+          "title": "美股存储上涨，对小米意味着什么",
+          "body": "10月20日06:15媒体收市稿对应10月19日美股：美光+2.97%、闪迪+5.53%、西部数据+6.09%、希捷+3.41%。前两者与DRAM/NAND链更直接，后两者以HDD为主。供应商股价上涨可来自AI需求、供给纪律和估值变化，不等于手机存储采购价当天等幅上涨。应跟踪LPDDR/UFS所用NAND合约价、锁价与库存、ASP/促销和产品组合。Q2手机毛利8.5%已反映脆弱利润垫；毛利恢复前保持供应链风险观察，不做机械扣分。"
+        },
+        {
+          "title": "全链条叙述：维持Q2底稿，等待量化兑现",
+          "body": "手机/手表/AIoT看出货、活跃与毛利；汽车区分公司交付、锁单与上险；VLA看跨站点任务成功、长时运行、人工干预与单位成本；云和MiMo看独立收入、付费留存与推理毛利。此次未取得截至10月20日可替换Q2的正式财务数据，也没有足以提升VLA外部商业化或Tesla V3里程碑的新增截止前证据。随后10月21日Tesla财报不用于本次追溯打分。"
+        },
+        {
+          "title": "条件判断与时间边界",
+          "body": "从10月20日截点看，若后续继续守住26.50、收复近期28.22并有量能，且恒科不再创新低、重回20日线，修复才更有持续性；若小米失守固定线且恒科继续弱，则看20日线25.62与原区间低位23.58的承接，这些不是保证支撑。该条件框架不是对10月23日现况的描述，不用已知后续价格验证预测。"
+        },
+        {
+          "title": "成本证据：有压力，不能直接量化成小米盈利下调",
+          "body": "TrendForce 9月30日公开研究预期4Q26常规DRAM合约价环比升10%–15%、整体NAND升15%–20%，但手机DRAM涨幅趋缓，eMMC/UFS采购受现有库存缓冲；10月15日公开摘要仍提示LPDRAM/NAND合约价上行。小米Q2公告已将手机毛利下降主要归因关键零部件涨价，但没有存储单项归因、合同价、BOM占比或库存结转数据。上述行业幅度不是小米采购价，也不是10月20日新增报价；保留风险观察，不机械扣分。"
+        },
+        {
+          "title": "截止后消息与旧消息：明确不纳入10月20日打分",
+          "body": "10月19日SU9 LUX报道涉及此前商标记录，不是新车正式发布；10月20日回购汇总仍是10月16日那笔。MiMo上线WorkBuddy报道在10月20日19:50，未证明收盘前已公开；Tesla 10月21日Q3材料中的Optimus产线进展及10月22日TrendForce eMMC/UFS报告更晚，全部排除。10月23日采集发现的后续内容只作后续提醒，不冒充当时已知。"
+        }
+      ],
+      "reviewed_sources": [
+        {
+          "url": "https://www.investing.com/equities/xiaomi-historical-data"
+        },
+        {
+          "url": "https://finance.yahoo.com/quote/1810.HK/history/"
+        },
+        {
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "result": "正文已读；10月20日06:15刊发，明确美国10月19日收盘四股涨幅。",
+          "url": "https://finance.eastmoney.com/a/202610203900330484.html"
+        },
+        {
+          "result": "正文已读；10月20日06:20确认美光2.97%、闪迪5.53%。",
+          "url": "https://finance.sina.com.cn/world/2026-10-20/doc-inivvhfv7615352.shtml"
+        },
+        {
+          "result": "原始研究正文已读；9月30日，预测口径且区分手机DRAM/eMMC/UFS与企业SSD。",
+          "url": "https://www.trendforce.com/presscenter/news/20260930-13258.html"
+        },
+        {
+          "result": "10月15日公开摘要已读，未访问付费全文；不编造细分料号价表。",
+          "url": "https://www.trendforce.com/research/download/RP261015IW"
+        },
+        {
+          "result": "10月23日采集2026仅Q1/Q2；Q2原公告8月18日，不升级财务期。",
+          "url": "https://ir.mi.com/financial-information/quarterly-results"
+        },
+        {
+          "result": "官方PDF相关页已读；手机Q2毛利8.5%，下降主要因关键零部件成本，非存储单项量化。",
+          "url": "https://ir.mi.com/static-files/4a85fc36-8a6d-4c24-b45b-b18d5d162e6c"
+        },
+        {
+          "result": "官方PDF机器人段已读，属10月21日结果，晚于截止且不证明外部商业交付数量。",
+          "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+        }
+      ],
+      "excluded_or_older_items": [
+        {
+          "note": "媒体初审/注册阶段措辞不一致，未取官方商标档案；不作新车上市或订单兑现。",
+          "title": "SU9 LUX商标：旧记录在10月19日被报道",
+          "source_url": "https://cn.technode.com/post/2026-10-19/xiaomi-su9-lux-trademark/"
+        },
+        {
+          "note": "不是新增10月20日回购，不重复累计。",
+          "title": "10月20日回购汇总实际指10月16日",
+          "source_url": "https://www.nbd.com.cn/articles/2026-10-20/4609123.html"
+        },
+        {
+          "note": "晚于16:10，原帖未取到准确更早时刻，排除收盘复盘打分。",
+          "title": "MiMo WorkBuddy上线报道在10月20日19:50",
+          "source_url": "https://www.ithome.com/1/015/533.htm"
+        },
+        {
+          "note": "官方后续披露；不倒灌10月20日，也不等于已披露外部商业交付或V3型号正式发布。",
+          "title": "Tesla 10月21日Q3 Optimus产线进展",
+          "source_url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+        },
+        {
+          "note": "晚于截止且仅见官方索引，未读取付费全文。",
+          "title": "TrendForce 10月22日eMMC/UFS报价报告",
+          "source_url": "https://www.trendforce.com/research/download/RP261022CU"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-10-23T17:50:06+08:00",
+      "window": "2026-10-20/2026-10-23",
+      "window_label": "10月23日完整收盘；对比10月20日固定归档",
+      "comparison_date": "2026-10-20",
+      "recent_events_since": "2026-10-20",
+      "mode": "current_close_review",
+      "summary": "10月23日小米26.80港元（日+3.88%）、恒科3871.66点（日+2.05%）。相对10月20日，小米-0.96%、恒科-4.31%，小米超额+3.35个百分点。小米低25.88后收回固定26.50，但昨日已跌破，属于重返而非连续守住；恒科仅单日反弹，未确认中期止跌。综合60.8→60.5，风险84.0→84.0，覆盖82.5→82.5。",
+      "comparison": {
+        "from": "2026-10-20",
+        "to": "2026-10-23",
+        "xiaomi_return_pct": -0.9608277900960749,
+        "hstech_return_pct": -4.306818490772157,
+        "relative_return_pp": 3.345990700676082,
+        "method": "同区间未复权收盘收益差；不含分红，不作新闻归因"
+      },
+      "limitations": [
+        "小米与恒科10月23日收盘已交叉验证。小米腾讯/Google完整OHLC一致；Investing小米开盘/低点及恒科开盘/最高表内存在差异，不能宣称所有OHLC来源完全一致。",
+        "自动抓取仍有3个可选IR来源失败；人工浏览已核验有关材料，但不把人工成功冒充自动抓取健康，不修改原覆盖公式。82.5是输入覆盖分，不是预测概率。",
+        "Tesla仅有最新完整10月22日美股收盘；没有连续行情，相关均线/收益留空。10月23日盘前价格未混入。",
+        "小米财务继续沿用Q2，模型未重新审计全部原财务字段；7月MiMo token观察、Q2股数与分部其他收入不重标为最新周或独立云收入。",
+        "回购依媒体和公开汇总表，尚未取到HKEX原始PDF；REDMI 10月27日是未来预告，不能当已发布或已售。",
+        "未取得小米手机存储合同价、库存结转及成本转嫁率；美国存储股上涨不直接量化成小米毛利损失，行业价格分化也不自动提高财务分。",
+        "全部真实历史查询均保留，早期不同模型/测量口径分组展示。稀疏查询和同期价格不能用于新闻因果贡献或预测命中率。"
+      ],
+      "analysis_sections": [
+        {
+          "title": "固定26.50：收盘重返，不是全天守住",
+          "body": "10月22日小米收25.80已失守固定线，23日开26.00、低25.88、高27.40、收26.80，收盘重新高出固定线0.30港元。50日均线现为26.4704，独立于26.50观察线；20/200日线25.5430/29.9465。成交2.163亿股，是此前20日均量约1.55倍（不含当日），支持单日修复力度，但不足以证明持续突破。"
+        },
+        {
+          "title": "恒科：止跌证据仍不足",
+          "body": "20日至23日收盘4045.91→3994.77→3793.93→3871.66，22日急跌后23日反弹。23日低3781.23仅比22日低3781.15高0.08点；高3896.93仍低于22日3949.02。指数仍低20/50/200日线4142.95/4374.71/4862.71，且20/50日均线较20日继续下移。相对20日累计-4.31%，不能以单日+2.05%称中期止跌反转。"
+        },
+        {
+          "title": "评分变化：周期恶化与相对跑赢可以同时发生",
+          "body": "恒科周期 7.5→4.7（权重10%，贡献-0.280分）；手机/核心设备 57→57（权重18%，贡献+0.000分）；手表/AIoT 81→81（权重14%，贡献+0.000分）；汽车/制造 77.8→77.8（权重18%，贡献+0.000分）；云/大模型 68→68（权重14%，贡献+0.000分）；VLA数据闭环 72→72（权重14%，贡献+0.000分）；供应链 35→35（权重6%，贡献+0.000分）；Tesla V3映射 45→45（权重6%，贡献+0.000分）。原始加权变化-0.280分，展示总分四舍五入为-0.3分。风险/覆盖另行计算且不变。小米股价相对强于恒科，不等于绝对趋势已经转强；评分含同期价格，不可把分数与股价同步性当预测准确率。"
+        },
+        {
+          "title": "Optimus：进展已确认，原量化闸门仍未满足",
+          "body": "Tesla 10月21日官方材料新增Fremont生产质量机器人及Early Ramp信息，但没有数量、节拍或外部客户收入。按原模型‘启动并披露数量/节拍’定义，维持2/6和45分，只更新证据状态；不据此提高小米VLA商业化评分。"
+        },
+        {
+          "title": "供应链：手机闪存不是单向加速涨价",
+          "body": "10月22日TrendForce公开摘要显示TLC eMMC/UFS涨幅受高库存、买方抵抗与中国供应商份额增加约束，MLC eMMC下跌；1Q27为平台期预测。保留成本风险，但分清LPDDR、TLC UFS和MLC eMMC，并等待小米实际采购及毛利数据。"
+        },
+        {
+          "title": "小米生态：迭代和接入增加，收入证据仍不足",
+          "body": "MiMo的WorkBuddy接入、V2.5下线时点、Studio V3.4.2修复与Watch 5内测可纳入事件。它们证明产品运营和跨端体验推进，不证明付费客户、独立云/模型收入或外部VLA部署。"
+        },
+        {
+          "title": "财务与汽车：保留真实观察期",
+          "body": "小米IR仍仅列Q1/Q2；回购是10月21–22日，不是10月23日。大会累计交付和未来研发计划保留管理层/媒体口径，不拆成十月月交付；Q2 IoT连接数据不重标为本周新增。"
+        },
+        {
+          "title": "后续条件：先看能否持续站稳，再谈反转",
+          "body": "短线观察固定26.50与动态50日线26.47附近是否持续站稳；向上需观察27.40、27.76及近期28.22区域能否收复并获得持续量能。若重新失守，则观察25.88、25.66与20日线25.54附近承接，非保证支撑。恒科需先不再跌破3781.15，并出现多日低点抬升、逐步收复20日线4142.95，再讨论更高一级修复；若再创新低，小米相对强势仍可能被市场拖累。这些是条件监测，不是价格预测或交易指令。"
+        },
+        {
+          "title": "查询与模型记录：本次不是改权重抬分",
+          "body": "本次沿用2.1.3评分公式和权重，财务仍为Q2。Tesla叙述更新为早期制造但量化闸门不改；另修正同日事件提醒的时间判断，并为同日多次输出增加不可覆盖版本归档，均不改变因子公式和历史评分。图中保留10月23日较早生成的10月20日延期复盘和本次10月23日收盘查询，各自行情截止不同；建议使用全部查询查看，不能把查询日期误当市场日期。"
+        }
+      ],
+      "session_comparison": [
+        {
+          "date": "2026-10-20",
+          "xiaomi_close": 27.06,
+          "hstech_close": 4045.91,
+          "xiaomi_change_pct": 1.5003750937734317,
+          "hstech_change_pct": -1.5171947111171646
+        },
+        {
+          "date": "2026-10-21",
+          "xiaomi_close": 26.8,
+          "hstech_close": 3994.77,
+          "xiaomi_change_pct": -0.9608277900960749,
+          "hstech_change_pct": -1.2639925257852958
+        },
+        {
+          "date": "2026-10-22",
+          "xiaomi_close": 25.8,
+          "hstech_close": 3793.93,
+          "xiaomi_change_pct": -3.731343283582089,
+          "hstech_change_pct": -5.0275735524197955
+        },
+        {
+          "date": "2026-10-23",
+          "xiaomi_close": 26.8,
+          "hstech_close": 3871.66,
+          "xiaomi_change_pct": 3.875968992248069,
+          "hstech_change_pct": 2.048799002617341
+        }
+      ],
+      "reviewed_sources": [
+        {
+          "verification_status": "body_read",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "verification_status": "body_read_with_internal_conflicts",
+          "url": "https://www.investing.com/equities/xiaomi-historical-data"
+        },
+        {
+          "verification_status": "body_read_with_internal_conflicts",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "verification_status": "body_read",
+          "url": "https://stockanalysis.com/stocks/tsla/history/"
+        },
+        {
+          "verification_status": "body_read",
+          "url": "https://www.investing.com/equities/tesla-motors-historical-data"
+        },
+        {
+          "verification_status": "direct_endpoint_read_same_provider_not_independent",
+          "url": "https://qt.gtimg.cn/q=hk01810,hkHSTECH"
+        },
+        {
+          "result": "official_pdf_and_sec_filing_read_selected_relevant_sections；Tesla正式披露Optimus早期制造爬坡，但未披露数量或节拍",
+          "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+        },
+        {
+          "result": "official_public_abstract_read_paid_report_not_accessed；手机闪存成本出现结构分化，不是所有产品加速涨价",
+          "url": "https://www.trendforce.com/research/download/RP261022CU"
+        },
+        {
+          "result": "official_document_read；MiMo Studio V3.4.2更新音频、工具调用与隐私告知",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/studio"
+        },
+        {
+          "result": "official_schedule_read_media_confirmation_no_runtime_test；MiMo V2.5旧模型名称达到公告下线时点",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/deprecate"
+        },
+        {
+          "result": "media_body_read_original_post_pending；媒体报道MiMo-V2.6-Pro接入WorkBuddy",
+          "url": "https://www.ithome.com/1/015/533.htm"
+        },
+        {
+          "result": "media_body_and_public_tables_cross_checked_primary_filing_pending；媒体公告摘要：10月21–22日合计回购598.6万股",
+          "url": "https://wap.stockstar.com/detail/IG2026102200041958"
+        },
+        {
+          "result": "media_body_read_official_post_pending；Watch 5新版本内测招募500人，尚非全量推送",
+          "url": "https://www.ithome.com/1/016/501.htm"
+        },
+        {
+          "result": "media_bodies_read_company_original_speech_pending；汽车大会发言强调安全体系与设计中心，研发计划不等于业绩",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34301600"
+        },
+        {
+          "result": "search_article_text_read_open_failed；REDMI 10月27日新品预告：手机、耳机与笔记本待发布",
+          "url": "https://m.ithome.com/html/1016813.htm"
+        }
+      ],
+      "excluded_or_older_items": [
+        {
+          "note": "10月23日IT之家称Counterpoint印度市场同比-20%、小米含POCO份额12%；另NDTV混合Omdia/Counterpoint图称全市场-26%、小米13.1%。未取得印度Q3原始研究正文，不将不同机构/样本口径混合，也不把印度12%和全球12%当同一个指标。",
+          "title": "印度Q3手机份额媒体口径待原始研究",
+          "source_url": "https://m.ithome.com/html/1016961.htm"
+        },
+        {
+          "note": "本轮取得原始正文，属于晚采集旧内容，不能因研究门户显示10月21日就当本周新事件；中国市场-10%不是小米自身降幅。",
+          "title": "Counterpoint中国Q3报告原文日期为10月19日",
+          "source_url": "https://counterpointresearch.com/en/insights/china-smartphone-shipments-hit-14-year-low-in-q3-2026"
+        },
+        {
+          "note": "官方模型发布页没有将WorkBuddy接入或Studio更新列作新一代基础模型发布；不重复累计发布分。",
+          "title": "V2.6新模型发布日期仍是9月22日",
+          "source_url": "https://mimo.mi.com/docs/zh-CN/updates/model"
+        },
+        {
+          "note": "10月23日尚未到发布时点，不将未来发布写成现已上市或已取得销量。",
+          "title": "REDMI 10月27日新品仍是预告",
+          "source_url": "https://m.ithome.com/html/1016813.htm"
+        },
+        {
+          "note": "限定检索未取得10月20日之后的跨工厂长时任务、外部订单、机器人收入或单位成本原始披露；未检得不等于确认没有发生。",
+          "title": "小米VLA/XR1商业部署仍缺新增量化材料",
+          "source_url": ""
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-11-07T14:15:15+00:00",
+      "window": "2026-10-23/2026-11-06",
+      "window_label": "11月7日周末复盘；港股收盘10/23→11/6",
+      "comparison_date": "2026-10-23",
+      "recent_events_since": "2026-10-24",
+      "mode": "weekend_close_review",
+      "summary": "11/6小米30.38港元、恒科4078.23点，较10/23分别+13.36%、+5.34%，小米超额+8.02个百分点。11/6小米盘中31.74后回落，收盘仍在200日线29.40以上。综合60.5→63.4，风险84→72；周期从深度收缩转为修复反弹，盈利底稿未换季。",
+      "comparison": {
+        "from": "2026-10-23",
+        "to": "2026-11-06",
+        "xiaomi_return_pct": 13.358208955223883,
+        "hstech_return_pct": 5.335437512591512,
+        "relative_return_pp": 8.022771442632372,
+        "method": "同区间收盘简单收益差，不计分红"
+      },
+      "limitations": [
+        "港股11/6完整收盘，周末研究可使用美股11/6收盘与港股盘后资讯，但不用于解释此前港股走势。",
+        "3个可选IR自动入口失败，已人工复核关键发行人/监管材料；未用人工访问重写自动状态。",
+        "宏观两端历史按同一来源重建；港汇各供应商切日略不同，约7.84，不据微小差异判断单向资金外逃。",
+        "财务保留Q2；交付下界、第三方手机出货、产品演示、回购和估值假设均不能替代Q3利润。无准确分车型、独立云收入或量产节拍就不填数。",
+        "价格和评分含共同市场输入；回看历史不是预测检验，情景估值不是目标价。"
+      ],
+      "analysis_sections": [
+        {
+          "title": "区间与单日要分开",
+          "body": "10/23、10/30、11/5、11/6小米收盘26.80→26.48→31.30→30.38；10/30恒科盘中低3706.30，而11/6收盘4078.23。最后一日放量跌2.94%，收在当日区间下方约10.5%，短线追价风险增加；近5日仍涨14.73%、两周超额8.02个百分点，不能由一个阴线判定反转。"
+        },
+        {
+          "title": "价格、估值与盈利不是同一件事",
+          "body": "小米已在近五个交易日盘中及收盘高于固定26.50，11/6收盘也高于200日线29.40。基准SOTP每股34.91→34.93几乎不动，但相对当时股价空间30.26%→14.96%。价格修复明显快于季度底稿变化；SOTP不是目标价或下限。"
+        },
+        {
+          "title": "为什么分数变化",
+          "body": "恒科周期4.7→34.1，权重10%，对综合分的未舍入贡献+2.94；其余七个因子加权变化均为0。恒科收复20日线3972.02、仍低50日线4212.86和200日线4769.32，模型解除原收缩阶段12分风险加项；风险仍72。覆盖分82.5→87.5仅因TSLA由单价补齐完整历史，不能解读为投资胜率提高。"
+        },
+        {
+          "title": "流动性：本地资金没有随美股波动同步骤紧",
+          "body": "10/23→11/6，1个月港元HIBOR 2.77893%→2.56113%，隔夜2.58%→2.12%，银行体系收市总结余541.25亿→540.21亿港元；基本利率维持4.25%。美联储10/28维持3.75%–4.00%。这不否定未来收紧，但当前公开指标不支持已经发生全面港元挤兑或断流。"
+        },
+        {
+          "title": "美股风险向港股传导需要验证",
+          "body": "11/5美股标普、纳指分别跌4.36%、5.52%，11/6分别反弹0.31%、1.09%，周度仍跌2.68%、3.37%；VIX两周19.45→25.64，低于11/5的28.18。美股压力已部分发生，小米同期却跑赢；不能把美股百分比机械折算成港股跌幅。美股周五收盘晚于港股。"
+        },
+        {
+          "title": "汽车、手机与手表：有交付和发布，没有新季利润",
+          "body": "10月全系交付>5万辆，9月>4万辆，两个门槛不能算精确环比。K100标准版已发布，3499元标价/2999元限时价不是销量。Omdia估计Q3小米全球手机出货3070万部、同比−29%，而公司Q3手机毛利尚未知。日本Smart Band 11发售是区域产品进展，不能替代集团连接设备和活跃度指标。"
+        },
+        {
+          "title": "VLA、云与Tesla：更长的任务验证，不等于外部收入",
+          "body": "小米披露另一单工站8小时试验、公寓>30分钟/3房间/50余任务，以及21自由度灵巧手。MiMo账务OpenAPI可拆实付与赠金；World Model 2.0是作者研究。它们都未给出可复核的外部收入或单位经济性。Tesla V3量产准备和弗里蒙特产线措辞不等于公开产量/节拍或发售，仍2/6。"
+        },
+        {
+          "title": "后续观察条件",
+          "body": "短线以11/6低点30.22与200日线29.40区分波动与失守；若回踩承接后重上31.30–31.74且恒科重返50日线，修复延续的证据增加。若连续收在200日线下、反弹不能收回，且恒科再失3972、融资压力同步恶化，再观察小米20/50日线26.98/26.58与固定26.50。11/24拟审议业绩，核对手机毛利、汽车分部经营亏损与现金流；上述为研究条件而非价格预测。"
+        }
+      ],
+      "reviewed_sources": [
+        {
+          "result": "已读；2026仅Q1、Q2",
+          "title": "issuer_directory",
+          "url": "https://ir.mi.com/financial-information/quarterly-results"
+        },
+        {
+          "result": "official_hkex_pdf_read_directory_cross_checked",
+          "title": "official_company_filing",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301169.pdf"
+        },
+        {
+          "result": "company_attributed_statement_and_reuters_read",
+          "title": "company_statement_republished",
+          "url": "https://finance.sina.com.cn/roll/2026-11-01/doc-inixeuac3251721.shtml"
+        },
+        {
+          "result": "launch_report_and_official_store_listing_read",
+          "title": "original_news_reporting",
+          "url": "https://www.ithome.com/0/101/8635.htm"
+        },
+        {
+          "result": "launch_report_and_official_store_listing_read",
+          "title": "original_news_reporting",
+          "url": "https://www.xkb.com.cn/articleDetail/533668"
+        },
+        {
+          "result": "company_authored_release_and_official_product_page_read",
+          "title": "official_company_release_syndicated",
+          "url": "https://prtimes.jp/main/html/rd/p/000000260.000098799.html"
+        },
+        {
+          "result": "issuer_filing_pdfs_read_on_public_mirror_media_crosscheck",
+          "title": "official_company_filing_mirror",
+          "url": "https://bulletin.webull.com/HK_NotTextAnnouncement/2026/10/28/846536935074.PDF"
+        },
+        {
+          "result": "issuer_monthly_return_read_pages_1_2_3_7_9",
+          "title": "official_company_filing_mirror",
+          "url": "https://bulletin.webull.com/HK_NotTextAnnouncement/2026/11/05/847211770286.PDF"
+        },
+        {
+          "result": "original_media_report_read_internal_notice_unavailable",
+          "title": "original_news_reporting",
+          "url": "https://finance.sina.com.cn/tob/2026-11-06/doc-inixuure5672536.shtml"
+        },
+        {
+          "result": "九月40,015来自媒体转述CPCA，不混同早先公司门槛；门槛对门槛不能算精确环比。",
+          "title": "independent_specialist_reporting",
+          "url": "https://cnevpost.com/2026/10/13/xiaomi-auto-sept-2026-deliveries-2/"
+        },
+        {
+          "result": "交叉确认十月>50,000、年内最高、小米2026目标55万辆。",
+          "title": "reuters_wire_reprint",
+          "url": "https://www.investing.com/news/stock-market-news/xiaomis-october-ev-deliveries-top-50000-hit-2026-monthly-high-4989416"
+        },
+        {
+          "result": "页面/索引的11月6日博主说法不作为已核实销量；缺渠道样本与绝对值。",
+          "title": "third_party_social_commentary",
+          "url": "https://3g.sina.com.cn/news/detail/5356535238363514.html"
+        },
+        {
+          "result": "官方PDF相关页已读",
+          "title": "Tesla 股东年报及委托书材料",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/tm2626016d2_ars.pdf"
+        },
+        {
+          "result": "SEC索引已读",
+          "title": "SEC ARS受理索引",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116718/0001104659-26-116718-index.htm"
+        },
+        {
+          "result": "SEC正式正文已读",
+          "title": "Tesla董事会DEFA14A补充材料",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926120263/tm267596d8_defa14a.htm"
+        },
+        {
+          "result": "官方索引已读",
+          "title": "SEC DEFA14A受理索引",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926120263/0001104659-26-120263-index.html"
+        },
+        {
+          "result": "官方PDF第30页等相关部分已读",
+          "title": "Tesla官网转存的股东会报名/规则材料",
+          "url": "https://ir.tesla.com/_flysystem/s3/sec/000110465926116948/tm267596d7_defa14a-gen.pdf"
+        },
+        {
+          "result": "正文已读",
+          "title": "Tesla 2026股东会投票网站",
+          "url": "https://www.votetesla.com/"
+        },
+        {
+          "result": "官方季度PDF相关页已读",
+          "title": "Tesla Q3 2026 update",
+          "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
+        },
+        {
+          "result": "SEC季度表相关上下文已查",
+          "title": "Tesla Q3 2026 Form 10-Q",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm"
+        },
+        {
+          "result": "媒体正文与文内嵌原帖标识已读",
+          "title": "TeslaNorth下单传闻同期报道",
+          "url": "https://teslanorth.com/2026/10/30/elon-optimus-orders-december/"
+        },
+        {
+          "result": "403；仅经同期嵌入引用与post ID核日",
+          "title": "Musk一词回复原帖",
+          "url": "https://x.com/elonmusk/status/2116291272604516401"
+        },
+        {
+          "result": "媒体正文已读/日期冲突",
+          "title": "Motor1后续整理解读",
+          "url": "https://www.motor1.com/news/814187/tesla-optimus-reservation-confusion-explained/"
+        },
+        {
+          "result": "GitHub官方仓库release API条目及完整记录已读",
+          "title": "XiaomiMiMo/MiMo-Code v0.1.16",
+          "url": "https://github.com/XiaomiMiMo/MiMo-Code/releases/tag/v0.1.16"
+        },
+        {
+          "result": "小米官方变更日志正文已读",
+          "title": "MiMo开放平台功能更新",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform"
+        },
+        {
+          "result": "小米官方变更日志正文已读",
+          "title": "MiMo基座发布列表",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/model"
+        },
+        {
+          "result": "小米官方变更日志正文已读",
+          "title": "MiMo Studio更新记录",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/studio"
+        },
+        {
+          "result": "GitHub官方仓库提交元数据已读",
+          "title": "Miloco双模型PR审查合并",
+          "url": "https://github.com/XiaoMi/xiaomi-miloco/commit/05cdb1c77310afcfb77e64349bfb5efbeebded05"
+        },
+        {
+          "result": "媒体正文已读，引用小米技术",
+          "title": "IT之家：工业仿生灵巧手",
+          "url": "https://www.ithome.com/1/018/345.htm"
+        },
+        {
+          "result": "转载报道核对；不是独立机构复现",
+          "title": "广州市科技局转载/灵巧手设计依据",
+          "url": "https://kjj.gz.gov.cn/xydt/content/post_11076939.html"
+        },
+        {
+          "result": "媒体正文已读，引用小米技术",
+          "title": "IT之家：机器人工厂与家庭场景",
+          "url": "https://www.ithome.com/1/021/525.htm"
+        },
+        {
+          "result": "转载正文已读",
+          "title": "北京国际科技创新中心转载北京日报客户端",
+          "url": "https://www.ncsti.gov.cn/kjdt/xwjj/202611/t20261104_261294.html"
+        },
+        {
+          "result": "会务官方正文已读",
+          "title": "世界互联网大会：领先科技奖名单",
+          "url": "https://cn.wicinternet.org/2026-11/03/content_39082072.htm"
+        },
+        {
+          "result": "arXiv作者摘要及版本元数据已读",
+          "title": "Xiaomi Auto World Model 2.0预印本",
+          "url": "https://arxiv.org/abs/2611.01677"
+        },
+        {
+          "result": "作者正文方法部分已读；未复现",
+          "title": "Xiaomi Auto World Model 2.0全文",
+          "url": "https://arxiv.org/html/2611.01677v1"
+        },
+        {
+          "result": "研究项目页已读",
+          "title": "Xiaomi Auto World Model 2.0作者项目页",
+          "url": "https://xiaomiautoworldmodel.github.io/CausalWorldModel/"
+        },
+        {
+          "result": "原机构公开摘要和要点已读；未买付费全文",
+          "title": "TrendForce：Mobile DRAM Contract Price 4Q26",
+          "url": "https://www.trendforce.com/research/download/RP261030GV"
+        },
+        {
+          "result": "原机构公开摘要已读；未买付费全文",
+          "title": "TrendForce：eMMC/UFS Contract Price 4Q26（基准期）",
+          "url": "https://www.trendforce.com/research/download/RP261022CU"
+        },
+        {
+          "result": "研究机构公开新闻稿正文已读",
+          "title": "TrendForce：再植球内存在手机中的渗透率",
+          "url": "https://www.trendforce.com/presscenter/news/20261106-13297.html"
+        },
+        {
+          "result": "公司官方PDF相关页已读",
+          "title": "小米Q2 2026业绩公告",
+          "url": "https://ir.mi.com/static-files/4a85fc36-8a6d-4c24-b45b-b18d5d162e6c"
+        },
+        {
+          "result": "公司IR索引已查",
+          "title": "小米IR季度业绩索引",
+          "url": "https://ir.mi.com/financial-information/quarterly-results/"
+        },
+        {
+          "result": "研究机构全球Q3原文",
+          "url": "https://omdia.tech.informa.com/pr/2026/oct/global-smartphone-shipments-fell-20percent-in-3q26-the-lowest-third-quarter-total-since-2013"
+        },
+        {
+          "result": "总结余、隔夜和1个月拆息定义及历史日值",
+          "url": "https://apidocs.hkma.gov.hk/documentation/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity/"
+        },
+        {
+          "result": "VIX日收盘",
+          "url": "https://www.cboe.com/tradable-products/vix/vix-historical-data"
+        },
+        {
+          "result": "美联储利率决定原文",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm"
+        },
+        {
+          "result": "纳指收盘",
+          "url": "https://fred.stlouisfed.org/series/NASDAQCOM"
+        },
+        {
+          "result": "小米11/6完整收盘",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "result": "恒科11/6完整收盘",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-11-11T08:59:54+00:00",
+      "window": "2026-11-06/2026-11-11",
+      "window_label": "11/11港股完整收盘；对比11/7报告对应的11/6",
+      "comparison_date": "2026-11-06",
+      "recent_events_since": "2026-11-08",
+      "mode": "current_close_review",
+      "summary": "11/11小米收30.10港元、恒科4027.06点。较11/6分别-0.92%和-1.25%，小米超额+0.33个百分点。综合63.4→63.2，风险72→72，覆盖87.5→87.5。恒科周期转为震荡过渡，小米仍在200日线上方，但未收复31.74。",
+      "comparison": {
+        "from": "2026-11-06",
+        "to": "2026-11-11",
+        "xiaomi_return_pct": -0.9216589861751112,
+        "hstech_return_pct": -1.2547109898166653,
+        "relative_return_pp": 0.3330520036415541,
+        "method": "同区间简单收盘收益之差，不含分红"
+      },
+      "limitations": [
+        "小米、恒科收盘已核对；恒科部分供应商尾盘和当日表格有偏差，不宣称日内所有字段一致。",
+        "美股采用11/10已完成常规交易，11/11盘前/盘中不混入。资金、汇价各有截止，不把未完日内或预测值写作收市值。",
+        "自动IR入口的可选缺口保留，人工核实的公告另行标注；财务底稿仍为Q2，未披露不是零。",
+        "媒体、行业零售/批发与公司交付分列；评分含同期行情，不代表独立预测命中率，也不将新闻当成涨跌原因。"
+      ],
+      "analysis_sections": [
+        {
+          "title": "股价：上周五大涨后的整理，还不是新一轮突破",
+          "body": "11/6、11/9、11/10、11/11连续收盘为30.38→30.10→30.60→30.10。今日高31.02、低29.84，收盘低于上版观察的30.22，但仍高于当时200日线29.40和最新200日线29.30。成交约1.10亿股，为此前20日均量0.59倍，上版为1.62倍。缩量说明交易强度下降，不等于已经见底。"
+        },
+        {
+          "title": "恒科与评分：个股区间略抗跌，指数周期降温",
+          "body": "恒科4027.06高于20日线3954.43，低于50日线4179.00和200日线4743.07；20日收益+0.12%→−2.65%。周期因子34.1→31.9，10%权重贡献-0.22分，其他七项贡献均为零。风险模型只有进入收缩等阶段才增加相应罚分，震荡不是新的风险降级。"
+        },
+        {
+          "title": "香港资金与美股波动：分开看融资价格、银行结余和风险偏好",
+          "body": "1个月HIBOR 2.56113→2.59452%（+3.34 bp）；隔夜HIBOR 2.12→2.07%（−5 bp）；银行体系收市总结余 540.21→540.21亿港元（未变）；VIX 25.64→19.46点（−6.18 点）。1个月为11/11定盘，总结余和此处隔夜日值截至11/10；另按香港银行公会相同的上午定盘口径，隔夜利率11/10的2.39607%升至11/11的3.10952%（+71.35个基点）。短端偏紧值得盯，但不能据一次跳升认定持续资金短缺。标普及纳指截至美东11/10较11/6分别涨1.95%和1.98%，VIX下降，不支持美股恐慌正在加剧。"
+        },
+        {
+          "title": "经营：本次更新的是汽车零售结构，不是利润表",
+          "body": "公司10月交付仍只披露超过5万辆。行业10月国内零售50,123辆、批发50,168辆；对比9月同口径零售40,015辆，零售环比+25.26%。澎程N70与N90合计27,132辆，占小米10月国内零售54.13%。车型组合可望影响盈利，但没有单车成交价、折扣及单车毛利，不能从零售量算分部利润。"
+        },
+        {
+          "title": "手机、手表与AIoT：促销和财务分开",
+          "body": "Omdia对Q3小米全球手机出货的最近量化观察仍是3,070万部、同比−29%；公司手机毛利原值8.5%属于Q2。11/11只采纳有年、时间与范围的公开数据；渠道阶段排名、活动支付金额、全集团收入不可互换。"
+        },
+        {
+          "title": "估值与后续条件",
+          "body": "同一套Q2收入年化假设，基准分部估值34.93→34.94港元，相对当时股价空间14.96%→16.08%，变化主要随股价而非利润更新。若放量收复31.74、恒科随后站上约4179点，修复延续的证据会加强；若失守29.30且反弹不能收回，恒科也持续跌破约3954点，则再看小米20/50日线27.74/26.74和固定26.50。11/24拟审议Q3，核对手机毛利、汽车经营亏损与经营现金流。上述均非保证价位。"
+        },
+        {
+          "title": "手机存储：周报价分化，不等于小米毛利回升",
+          "body": "CFM 11/10原表中LPDDR和UFS 2.2所列规格周环比持平，eMMC 5.1 8–64GB各降1美元，128/256GB不变。这是低容量闪存的周报价，不是小米合同；4Q手机DRAM高位持平至小涨仍是TrendForce预测，手机毛利率只保留Q2已披露的8.5%。"
+        },
+        {
+          "title": "MiMo、VLA与Optimus：发布与兑现闸门未变",
+          "body": "MiMo官网基座仍列V2.6，账务工具仍属11/3；11/9代码仓库的文档改动不代表新模型。小米单工位8小时及公寓长程任务没有窗口内跨厂或付费复验。Tesla 11/9 SEC申报属代理投票广告；展会陈列早于上版，尚无新增V3批量台数、稳定节拍或付费交付证明。"
+        }
+      ],
+      "reviewed_sources": [
+        {
+          "title": "小米常规收盘",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "title": "恒科收市快讯",
+          "url": "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26111100701"
+        },
+        {
+          "title": "银行同业流动性口径",
+          "url": "https://apidocs.hkma.gov.hk/documentation/market-data-and-statistics/daily-monetary-statistics/daily-figures-interbank-liquidity/"
+        },
+        {
+          "title": "香港银行公会11/11港元定盘",
+          "url": "https://www.hkab.org.hk/en/rates/hibor/"
+        },
+        {
+          "title": "美股波动率历史",
+          "url": "https://www.cboe.com/tradable-products/vix/vix-historical-data"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://www.ithome.com/1/024/335.htm"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://www.thepaper.cn/newsDetail_forward_34440903"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://www.cada.cn/Trends/info_91_10580.html"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://www.ithome.com/1/024/592.htm"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://cnevpost.com/2026/11/10/china-nev-share-oct-2026/"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1109/2026110900806_c.pdf"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://bulletin.webull.com/HK_NotTextAnnouncement/2026/11/05/847211770286.PDF"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://www.webull.hk/quote/hkg-01810/releases"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1023/2026102301169.pdf"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://ir.mi.com/"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://ir.mi.com/financial-information/quarterly-results"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://m.sohu.com/a/1099600677_115831"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://www.eet-china.com/mp/a538330.html"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://www.jjckb.cn/20261102/4f0e30059b0b41388f819f11a214fbcf/c.html"
+        },
+        {
+          "result": null,
+          "title": null,
+          "url": "https://news.mydrivers.com/1/1157/1157885.htm"
+        },
+        {
+          "result": null,
+          "title": "CFM：LPDDR周报价",
+          "url": "https://chinaflashmarket.com/price/lpddr"
+        },
+        {
+          "result": null,
+          "title": "CFM：UFS周报价",
+          "url": "https://chinaflashmarket.com/price/ufs"
+        },
+        {
+          "result": null,
+          "title": "CFM：eMMC周报价",
+          "url": "https://chinaflashmarket.com/price/emmc"
+        },
+        {
+          "result": null,
+          "title": "TrendForce：4Q26 mobile DRAM",
+          "url": "https://www.trendforce.com/research/download/RP261030GV"
+        },
+        {
+          "result": null,
+          "title": "TrendForce公开报价目录",
+          "url": "https://www.trendforce.com/price/dram/mobileDram_contract"
+        },
+        {
+          "result": null,
+          "title": "TrendForce：4Q26 eMMC/UFS",
+          "url": "https://www.trendforce.com/research/download/RP261022CU"
+        },
+        {
+          "result": null,
+          "title": "MiMo官网基座发布列表",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/model"
+        },
+        {
+          "result": null,
+          "title": "MiMo开放平台官方更新",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform"
+        },
+        {
+          "result": null,
+          "title": "MiMo Studio官方更新",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/studio"
+        },
+        {
+          "result": null,
+          "title": "MiMo Code官方最新发行版",
+          "url": "https://github.com/XiaomiMiMo/MiMo-Code/releases/tag/v0.1.16"
+        },
+        {
+          "result": null,
+          "title": "MiMo Code区间文档提交",
+          "url": "https://github.com/XiaomiMiMo/MiMo-Code/commit/26d1f3a601ab29533a2eaf787895236b92c9aed7"
+        },
+        {
+          "result": null,
+          "title": "GitHub：XiaomiRobotics官方组织公开仓库",
+          "url": "https://api.github.com/orgs/XiaomiRobotics/repos"
+        },
+        {
+          "result": null,
+          "title": "GitHub：XiaomiMiMo官方组织公开仓库",
+          "url": "https://api.github.com/orgs/XiaomiMiMo/repos"
+        },
+        {
+          "result": null,
+          "title": "Hugging Face：XiaomiRobotics公开模型",
+          "url": "https://huggingface.co/api/models"
+        },
+        {
+          "result": null,
+          "title": "Hugging Face：XiaomiMiMo公开模型",
+          "url": "https://huggingface.co/api/models"
+        },
+        {
+          "result": null,
+          "title": "盖世汽车11/8周报",
+          "url": "https://auto.gasgoo.com/news/202611/8I70477286C601.shtml"
+        },
+        {
+          "result": null,
+          "title": "SEC EDGAR：Tesla公司申报序列",
+          "url": "https://data.sec.gov/submissions/CIK0001318605.json"
+        },
+        {
+          "result": null,
+          "title": "Tesla：DEFA14A委托投票追加材料原文",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926124575/tm267596d11_defa14a.htm"
+        },
+        {
+          "result": null,
+          "title": "Tesla IR新闻稿目录",
+          "url": "https://ir.tesla.com/press"
+        },
+        {
+          "result": null,
+          "title": "Tesla股东会官网",
+          "url": "https://www.votetesla.com/"
+        },
+        {
+          "result": null,
+          "title": "新华网11/6进博会报道",
+          "url": "https://www.xinhuanet.com/auto/20261106/f6d8d7e4fc26497a83ab6efa1b1c9ba8/c.html"
+        },
+        {
+          "result": null,
+          "title": "11/9进博会展品报道",
+          "url": "https://finance.eastmoney.com/a/202611093926346549.html"
+        },
+        {
+          "result": null,
+          "title": "小米官方Q2 2026业绩公告",
+          "url": "https://ir.mi.com/static-files/4a85fc36-8a6d-4c24-b45b-b18d5d162e6c"
+        }
+      ]
+    },
+    {
+      "checked_at": "2026-11-26T17:35:17+00:00",
+      "window": "2026-11-11/2026-11-26",
+      "window_label": "11/27开市前；11/26港股完整收盘与Q3财报",
+      "comparison_date": "2026-11-11",
+      "recent_events_since": "2026-11-12",
+      "mode": "current_close_review",
+      "summary": "11/26小米26.60港元、恒科3417.38点；较11/11分别-11.63%、-15.14%，小米超额+3.51个百分点。Q3财报已更新，但缺少同口径中国自家高端机销量占比，完整综合分由上期63.2转为暂停；风险74、覆盖84.3。",
+      "comparison": {
+        "from": "2026-11-11",
+        "to": "2026-11-26",
+        "xiaomi_return_pct": -11.627906976744185,
+        "hstech_return_pct": -15.139580736318802,
+        "relative_return_pp": 3.5116737595746166,
+        "method": "同区间简单收盘收益之差，不含分红"
+      },
+      "limitations": [
+        "报告生成于11/27开市前，行情为11/26港股与11/25美股常规收盘；11/26美股感恩节休市。",
+        "Q3高端手机自身销量占比未披露；4.4%的6000元以上市场份额不能替代32.1%的Q2旧指标。完整综合分暂停，不进行跨口径预测命中率计算。",
+        "Tesla日线改用腾讯完整历史，收盘和OHLC核对；成交量有供应商口径/修订差异，不回写旧档案。",
+        "新闻来源和发生/刊发/补录时间分别标注。后续市场刷新不能视为再次人工核验财报和新闻。"
+      ],
+      "analysis_sections": [
+        {
+          "title": "结论：降低暴露的防守逻辑得到部分支持，不能推出15港元必到",
+          "body": "11/26小米26.60港元、恒科3417.38点；较11/11分别-11.63%、-15.14%，小米超额+3.51个百分点。Q3财报已更新，但缺少同口径中国自家高端机销量占比，完整综合分由上期63.2转为暂停；风险74、覆盖84.3。 恒科已低于3500，但小米尚为26.60。若继续等15，仍需小米另跌43.61%；应把资金管理判断与精确价位预测分开。"
+        },
+        {
+          "title": "26.50观察线与短期走势",
+          "body": "11/24小米最低25.90、收26.50，11/25最低26.46、收26.56；11/26最低26.58、收26.60。最近收盘守住固定26.50，但期间盘中曾失守。现价低于20/50/200日线28.75/26.99/28.90；11/26仅涨0.15%、量比0.71、收盘接近日内低位，未确认止跌。先观察26.50、25.90，再看能否收回约26.99和28.75–28.90；这些是观察位，不是交易承诺。"
+        },
+        {
+          "title": "恒科：一日反弹尚未扭转中期结构",
+          "body": "恒科11/26涨1.16%至3417.38，但仍低于20/50/200日线3787.74/4003.04/4628.31，60日跌24.91%，模型处深度收缩。新低、反弹高点和均线结构需连续观察，RSI约27不等于已经见底。小米本区间相对跑赢3.51个百分点，但近5日相对跑输约0.38个百分点。"
+        },
+        {
+          "title": "评分如何变化：行情、财报与模型调整分别列示",
+          "body": "仅把Q2底稿放到最新行情中，按原权重的诊断分为60.7，较63.2下降主要来自恒科周期；此为本次桥接计算，不是新增历史查询。实际Q3完整分暂停，保留可评分权重82%。云/大模型 68.0→62.0，加权变化-0.840；手机/核心设备 57.0→缺失，加权变化不可算；手表/AIoT 81.0→90.4，加权变化+1.316；汽车/制造 77.8→32.5，加权变化-8.154；恒科周期 31.9→7.0，加权变化-2.490；供应链 35.0→35.0，加权变化+0.000；Tesla映射 45→45，加权变化+0.000；VLA数据链 72.0→72.0，加权变化+0.000。缺失模块不计零、不把其他权重放大凑成总分。"
+        },
+        {
+          "title": "风险分的局限：现金流问题要单独看",
+          "body": "风险分72→74：恒科收缩增加12分，手机毛利9.2%超过旧模型9.0%警戒缓冲线减少10分，其他风险规则不变。Q3经营现金净流出230.344亿元、库存增加254亿元，是模型既有风险公式没有覆盖的重要事项，因此74分不能概括全部经营风险。已新增醒目现金流提醒，但没有事后调整罚分幅度。"
+        },
+        {
+          "title": "资金与美股：压力增强，但不能只看银行结余",
+          "body": "1个月HIBOR由2.59452%升至2.93506%，同口径日终隔夜由2.07%升至3.52%；VIX由19.46升至28.29，标普与纳指同期分别−4.50%/−5.90%。这次短端利率和风险偏好更支持压力增加。11/26总结余561.12亿港元包含20亿贴现窗活动；次日预测不能当实际，也不能把总结余上升解读成股票资金流入。"
+        },
+        {
+          "title": "本轮模型维护与可比边界",
+          "body": "模型2.1.4将Q3作为财务观察期，明确亏损对照Q2；风险分只要求风险公式实际使用的字段，手机高端占比缺失只暂停相关模块及完整综合分。加入美国2026假日与半日市检查，权重、估值倍数和风险罚分不改。历史图切分新财务期/模型口径，旧40条查询不重算。"
+        },
+        {
+          "title": "利润修复不均衡",
+          "body": "手机毛利环比+0.7个百分点、IoT+1.6个百分点；互联网毛利-3.0个百分点，汽车/AI分部毛利持平但经营亏损由2.6升至3.4bn。集团调整净利环比-21.5%。"
+        },
+        {
+          "title": "现金转换压力优先监测",
+          "body": "Q3经营现金净流出23.0344bn，公司指库存增加25.4bn为主要因素。现金资源由Q2末219.3降至196.9bn，借款升至45.453711bn；定期存款和投资减少支持账面现金，不能仅看现金等价物略增而认为资金压力缓解。"
+        },
+        {
+          "title": "口径缺口不能填成完整评分",
+          "body": "Q3缺同口径高端自身销量占比，建议null并保留Q2历史观测。旧MiMo tokens、机器人成功率与训练小时不随季度整体重标；完整综合评分应受缺失字段约束，不能暗填或重分配权重。"
+        },
+        {
+          "title": "MiMo商业化：收入存在有财报支持，独立估值仍缺拆分",
+          "body": "Q3公告明确AI业务收入增长，但与汽车售后混在新业务其他收入中。产品侧新增Code v0.1.17、Studio/Claw更新及UltraSpeed套餐权益；它们支持持续交付，不提供MiMo纯收入、付费客户、留存或毛利。基座目录仍为V2.6，社区V2.7窗口期不当正式预告。"
+        },
+        {
+          "title": "汽车—机器人数据链：Tesla新增共用模型证据，量产闸门分开",
+          "body": "TeslaSI原文确认FSD15与Optimus共用视觉编码器，工程师再说明共用世界模型参与三维标注。这强化跨产品数据复用的对标意义，但未披露机器人稳定节拍、外部订单或实际交付数量。小米Q3重申8小时单工位与公寓任务，不能重复计为新部署。"
+        },
+        {
+          "title": "手机成本：Q3毛利回升与未来NAND缓解是两件事",
+          "body": "手机Q3毛利率9.2%，较Q2升0.7个百分点、较去年同期降1.9个百分点；公告归因高端机结构改善并受关键组件涨价抵消。11/24 CFM既有手机存储周报价持平，eMMC较11/10下调；新增UFS3.1/4.0合约行只有首期基线。TrendForce预测2027 NAND下行，而DRAM仍偏紧，不能外推小米Q4利润。"
+        },
+        {
+          "title": "下一核验节点仍在未来",
+          "body": "Tesla股东会官网仍列12月3日15:00美国中部时间，即香港12月4日05:00。11月投票视频及SEC委托投票材料不是V3发布；关于一两个月后演示的访谈也是预期，不提前通过量产或订单门槛。"
+        },
+        {
+          "title": "估值敏感性",
+          "body": "Q3收入静态年化，沿用三组倍数及金融资源折扣，每股谨慎/基准/乐观值为23.00/34.33/46.85港元。相比Q2，收入结构、现金资源、借款、摊薄股数及汇率都变了。现金资源并非可分配净现金，AI与售后收入未拆分；情景数不代表目标价或下跌底线。"
+        }
+      ],
+      "reviewed_sources": [
+        {
+          "title": "Google Finance close quote",
+          "url": "https://www.google.com/finance/quote/1810:HKG"
+        },
+        {
+          "title": "Investing historical table",
+          "url": "https://www.investing.com/equities/xiaomi-historical-data"
+        },
+        {
+          "title": "Investing historical table",
+          "url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        {
+          "title": "StockAnalysis/S&P Global Market Intelligence",
+          "url": "https://stockanalysis.com/stocks/tsla/history/"
+        },
+        {
+          "title": "Investing regular daily session",
+          "url": "https://www.investing.com/equities/tesla-motors-historical-data"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400538.pdf"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112400539_c.pdf"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://ir.mi.com/static-files/64e70c31-b94e-4e0e-9eaf-bb28f922613f"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://ir.mi.com/static-files/4a85fc36-8a6d-4c24-b45b-b18d5d162e6c"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/1117/2026111701116_c.pdf"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202611251832038655_1.pdf"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://www.mi.com/es/support/terms/lanzamiento-de-xiaomi-18-pro-series/"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://finance.eastmoney.com/a/202611243938545660.html"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://www.mi.com/de/store/new-products/"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://www.ithome.com/1/033/097.htm"
+        },
+        {
+          "title": "公开来源",
+          "url": "https://ir.mi.com/financial-information/quarterly-results"
+        },
+        {
+          "title": "MiMo基座模型更新目录",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/model"
+        },
+        {
+          "title": "MiMo平台更新",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/platform"
+        },
+        {
+          "title": "MiMo Studio更新",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/studio"
+        },
+        {
+          "title": "MiMo Claw更新",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/claw"
+        },
+        {
+          "title": "MiMo Desktop更新",
+          "url": "https://mimo.mi.com/docs/zh-CN/updates/feature/desktop"
+        },
+        {
+          "title": "MiMo-Code v0.1.17官方发行",
+          "url": "https://github.com/XiaomiMiMo/MiMo-Code/releases/tag/v0.1.17"
+        },
+        {
+          "title": "小米2026Q3官方业绩公告",
+          "url": "https://ir.mi.com/static-files/e0d8d0c0-ee3e-40b3-9c2c-b31833e2abc9"
+        },
+        {
+          "title": "小米Q3官方演示材料",
+          "url": "https://ir.mi.com/static-files/64e70c31-b94e-4e0e-9eaf-bb28f922613f"
+        },
+        {
+          "title": "CFM LPDDR周表",
+          "url": "https://chinaflashmarket.com/price/lpddr"
+        },
+        {
+          "title": "CFM UFS周表",
+          "url": "https://chinaflashmarket.com/price/ufs"
+        },
+        {
+          "title": "CFM新增规格公告",
+          "url": "https://chinaflashmarket.com/a/184447"
+        },
+        {
+          "title": "CFM eMMC周表",
+          "url": "https://chinaflashmarket.com/price/emmc"
+        },
+        {
+          "title": "TrendForce NAND展望原文",
+          "url": "https://www.trendforce.com/presscenter/news/20261119-13314.html"
+        },
+        {
+          "title": "TrendForce DRAM/NAND分化原文",
+          "url": "https://www.trendforce.com/presscenter/news/20261125-13321.html"
+        },
+        {
+          "title": "TeslaSI FSD15原帖",
+          "url": "https://x.com/TeslaSI/status/2124229673056113100"
+        },
+        {
+          "title": "Tesla FSD15发布原帖",
+          "url": "https://x.com/Tesla/status/2124222447855743019"
+        },
+        {
+          "title": "Julian Ibarz世界模型原帖",
+          "url": "https://x.com/julianibarz/status/2124559848444694824"
+        },
+        {
+          "title": "Musk AI5方向原帖",
+          "url": "https://x.com/elonmusk/status/2124475458150334900"
+        },
+        {
+          "title": "Tesla年度股东会官网",
+          "url": "https://www.votetesla.com/"
+        },
+        {
+          "title": "Tesla SEC申报目录",
+          "url": "https://data.sec.gov/submissions/CIK0001318605.json"
+        },
+        {
+          "title": "Tesla 11/17投票视频文字稿",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926129146/tm267596d13_defa14a.htm"
+        },
+        {
+          "title": "Tesla 11/23最新股东信材料",
+          "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926131169/tm267596d17_defa14a.htm"
+        },
+        {
+          "title": "TomorrowX访谈媒体记录",
+          "url": "https://groupstarmedia.com/article/d20261118-musktomorrowx1.html"
+        },
+        {
+          "title": "HuggingFace XiaomiMiMo目录",
+          "url": "https://huggingface.co/api/models"
+        },
+        {
+          "title": "HuggingFace XiaomiRobotics目录",
+          "url": "https://huggingface.co/api/models"
+        }
+      ]
+    }
+  ],
+  "market_observation_history": [
+    {
+      "symbol": "1810.HK",
+      "observation": {
+        "date": "2026-09-11",
+        "close": 26.36,
+        "change_pct": 1.7,
+        "previous_close": 25.92,
+        "open": 25.66,
+        "high": 26.66,
+        "low": 25.44,
+        "currency": "HKD",
+        "note": "第二来源价格一致，成交量存在口径/四舍五入差异；本条仅供交叉核验，不覆盖连续行情数据的原始来源。",
+        "volume_vendor_1_approximate": 113530000,
+        "volume_vendor_2": 113534043,
+        "source_urls": [
+          "https://ca.investing.com/equities/xiaomi-historical-data",
+          "https://stockinvest.us/stock-price/1810.HK"
+        ]
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "observation": {
+        "date": "2026-09-14",
+        "close": 27.16,
+        "change_pct": 3.03,
+        "previous_close": 26.36,
+        "open": 26.42,
+        "high": 27.34,
+        "low": 26.42,
+        "volume": 110183277,
+        "volume_unit": "shares",
+        "currency": "HKD",
+        "note": "OHLC及涨跌幅与主任务腾讯连续日线一致。成交量采用主任务核验的腾讯110,183,277股；StockInvest为110,192,077股，相差8,800股，Google Finance/Investing香港显示约110.18M股。本条是审阅对照；主流程已取得完整连续序列，不需手工拼接。Investing加拿大页的27.02/47.67M延迟快照已排除。",
+        "market_phase": "closed",
+        "price_unit": "HKD per share",
+        "primary_series_verification": "主任务同期核验腾讯连续9月14日日线与qt报价；本子任务另以Google Finance、StockInvest和Investing香港核对收盘与OHLC。",
+        "reviewed_at": "2026-09-14T20:24:55+08:00",
+        "source_observed_at": "2026-09-14T16:08:02+08:00",
+        "source_time_note": "Google Finance quote timestamp; StockInvest labels At Close Sep 14, 2026",
+        "verification_status": "closed_ohlc_cross_checked_volume_small_vendor_difference",
+        "volume_other_source": "Google Finance and Investing Hong Kong display 110.18M",
+        "volume_other_source_approximate": 110180000,
+        "volume_secondary_exact": 110192077,
+        "volume_secondary_source": "StockInvest historical daily row",
+        "volume_source": "Tencent continuous daily history, verified by main task in this turn",
+        "source_urls": [
+          "https://stockinvest.us/stock-price/1810.HK",
+          "https://www.google.com/finance/quote/1810:HKG",
+          "https://hk.investing.com/equities/xiaomi-historical-data"
+        ]
+      }
+    },
+    {
+      "symbol": "HSTECH",
+      "observation": {
+        "date": "2026-09-14",
+        "close": 4317.94,
+        "change": -2.63,
+        "change_pct": -0.06,
+        "previous_close": 4320.57,
+        "open": 4290.58,
+        "high": 4337.68,
+        "low": 4290.58,
+        "volume": null,
+        "volume_unit": null,
+        "currency": null,
+        "note": "两源OHLC、前收与涨跌一致。单位为指数点，不是可交易资产港元价格；不得将指数成交额作为成交股数。",
+        "market_phase": "closed",
+        "price_unit": "index points",
+        "primary_series_verification": "主任务亦核验腾讯连续9月14日历史与报价，OHLC一致；腾讯history字段amount=42690847470为成交金额而非成交股数。",
+        "reviewed_at": "2026-09-14T20:24:55+08:00",
+        "source_observed_at": "2026-09-14T16:10:00+08:00",
+        "source_time_note": "华盛通标记已收盘09-14 16:10:00；Investing标记闭盘15:59:59且历史行日期2026-09-14",
+        "turnover_hkd_approximate": 42691000000,
+        "turnover_source": "华盛通显示426.91亿港元，仅为补充行情项",
+        "verification_status": "closed_ohlc_cross_checked_volume_not_validated",
+        "volume_note": "Investing显示聚合交易量895.17M，但本轮未核清指数成交量的单位及汇总口径，故OHLCV中的V留空；不是零成交。",
+        "source_urls": [
+          "https://cn.investing.com/indices/hang-seng-tech-historical-data",
+          "https://www.hstong.com/hk/quotes/10001-HSTECH-HK"
+        ]
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "observation": {
+        "date": "2026-09-17",
+        "close": 26.14,
+        "change": -0.04,
+        "change_pct": -0.15,
+        "previous_close": 26.18,
+        "open": 25.7,
+        "high": 26.44,
+        "low": 25.56,
+        "volume": 89307650,
+        "volume_unit": "shares",
+        "currency": "HKD",
+        "note": "Google Finance与StockInvest收盘/OHLC一致；Investing香港历史行同收26.14，但开高低不同，搜索摘要仍出现26.16延迟价。主模型使用已核验腾讯连续日线，此处仅保留外部审阅，不用异源数据覆盖主序列。",
+        "market_phase": "closed",
+        "price_unit": "HKD per share",
+        "reviewed_at": "2026-09-17T18:35:26+08:00",
+        "source_observed_at": "2026-09-17T16:08:07+08:00",
+        "source_time_note": "Google Finance timestamp; StockInvest explicitly labels At Close Sep17, 2026",
+        "verification_status": "close_cross_checked_ohlc_matches_google_stockinvest_provider_discrepancy_recorded",
+        "volume_other_source": "Google Finance display 89.30M",
+        "volume_other_source_approximate": 89300000,
+        "volume_source": "StockInvest historical row; external audit observation only",
+        "conflicting_vendor_observation": {
+          "date": "2026-09-17",
+          "close": 26.14,
+          "open": 25.8,
+          "high": 26.42,
+          "low": 25.58,
+          "volume_approximate": 89300000,
+          "source_url": "https://hk.investing.com/equities/xiaomi-historical-data"
+        },
+        "source_urls": [
+          "https://www.google.com/finance/quote/1810:HKG",
+          "https://stockinvest.us/stock-price/1810.HK",
+          "https://hk.investing.com/equities/xiaomi-historical-data"
+        ]
+      }
+    },
+    {
+      "symbol": "HSTECH",
+      "observation": {
+        "date": "2026-09-17",
+        "close": 4310.74,
+        "change": -14.71,
+        "change_pct": -0.34,
+        "previous_close": 4325.45,
+        "open": 4281.03,
+        "high": 4313.95,
+        "low": 4254.46,
+        "volume": null,
+        "volume_unit": null,
+        "currency": null,
+        "note": "收盘值由信报、Investing历史与财联社收评一致支持；信报开盘4281.03，Investing历史开盘4283.53，已记差异，最终模型沿用腾讯连续日线口径。",
+        "market_phase": "closed",
+        "price_unit": "index points",
+        "reviewed_at": "2026-09-17T18:35:26+08:00",
+        "source_observed_at": "2026-09-17T16:08:00+08:00",
+        "turnover_hkd_approximate": 43688700000,
+        "turnover_source": "信报港股360显示436.887亿港元",
+        "verification_status": "close_cross_checked_open_vendor_discrepancy_recorded",
+        "volume_note": "指数交易量汇总口径未独立核验，保留空值，不将成交金额当成交股数。",
+        "conflicting_vendor_observation": {
+          "date": "2026-09-17",
+          "close": 4310.74,
+          "open": 4283.53,
+          "high": 4313.95,
+          "low": 4254.46,
+          "reported_volume_approximate": 902520000,
+          "reported_volume_unit": "unspecified_vendor_aggregate",
+          "source_url": "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        },
+        "source_urls": [
+          "https://stock360.hkej.com/?p=1",
+          "https://cn.investing.com/indices/hang-seng-tech-historical-data",
+          "https://finance.eastmoney.com/a/202609173877344460.html"
+        ]
+      }
+    },
+    {
+      "symbol": "1810.HK",
+      "observation": {
+        "date": "2026-09-18",
+        "close": 26.4,
+        "change": 0.26,
+        "change_pct": 0.99,
+        "previous_close": 26.14,
+        "open": 26.16,
+        "high": 26.66,
+        "low": 25.98,
+        "volume": 109849697,
+        "volume_unit": "shares",
+        "currency": "HKD",
+        "note": "三源收盘与OHLC一致；成交量另两源四舍五入显示109.85M。此处仅为独立审阅，模型行情仍使用主任务的连续主源，不手工拼接。",
+        "market_phase": "closed",
+        "price_unit": "HKD per share",
+        "reviewed_at": "2026-09-19T00:38:12+08:00",
+        "source_observed_at": "2026-09-18T16:08:30+08:00",
+        "source_time_note": "Google Finance timestamp; StockInvest explicitly labels At Close Sep18 2026",
+        "verification_status": "closed_ohlc_cross_checked",
+        "volume_other_source": "Google Finance and Investing Hong Kong display 109.85M",
+        "volume_other_source_approximate": 109850000,
+        "volume_source": "StockInvest historical daily row; external audit observation only",
+        "source_urls": [
+          "https://www.google.com/finance/quote/1810:HKG",
+          "https://stockinvest.us/stock-price/1810.HK",
+          "https://hk.investing.com/equities/xiaomi-historical-data"
+        ]
+      }
+    },
+    {
+      "symbol": "HSTECH",
+      "observation": {
+        "date": "2026-09-18",
+        "close": 4405.5,
+        "change": 94.76,
+        "change_pct": 2.2,
+        "previous_close": 4310.74,
+        "open": 4328.41,
+        "high": 4413.11,
+        "low": 4328.41,
+        "volume": null,
+        "volume_unit": null,
+        "currency": null,
+        "note": "信报和Investing历史行收盘、OHLC一致；使用9月18日日市收盘，未混入9月18日晚恒科期货或美国未完成行情。",
+        "market_phase": "closed",
+        "price_unit": "index points",
+        "reviewed_at": "2026-09-19T00:38:12+08:00",
+        "source_observed_at": "2026-09-18T16:08:00+08:00",
+        "turnover_hkd_approximate": 76111800000,
+        "turnover_source": "信报港股360显示761.118亿港元",
+        "verification_status": "closed_ohlc_cross_checked_volume_not_validated",
+        "volume_note": "Investing显示聚合交易量1.77B，指数交易量口径未独立核清，V留空，不把成交金额当成交股数。",
+        "source_urls": [
+          "https://stock360.hkej.com/?p=1",
+          "https://cn.investing.com/indices/hang-seng-tech-historical-data"
+        ]
+      }
+    }
+  ]
+}

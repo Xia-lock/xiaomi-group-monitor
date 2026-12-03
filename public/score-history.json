@@ -3283,7 +3283,7 @@
       "methodology_key": "5d36f30ac962e93f",
       "model_version": "2.1.4",
       "price": 26.6,
-      "provenance": "current_snapshot",
+      "provenance": "dated_json",
       "reconciled_conflict": false,
       "risk_score": 74.0,
       "run_date": "2026-11-27",
@@ -3368,6 +3368,100 @@
       "metric_breaks": [
         "confidence"
       ]
+    },
+    {
+      "break_before": false,
+      "comparable_group_id": "a6673f76b9c13081",
+      "confidence": 82.8,
+      "financial_as_of": "2026-11-24",
+      "financial_period": "2026 Q3",
+      "generated_at": "2026-12-03T07:26:45+00:00",
+      "assessment_as_of": null,
+      "report_kind": null,
+      "long_thesis_score": null,
+      "market_date": "2026-12-02",
+      "measurement_revision": "google-quote-date-v1+hk-calendar-2026+us-calendar-2026",
+      "methodology_key": "5d36f30ac962e93f",
+      "model_version": "2.1.4",
+      "price": 24.92,
+      "provenance": "current_snapshot",
+      "reconciled_conflict": false,
+      "risk_score": 74.0,
+      "run_date": "2026-12-03",
+      "run_id": "2d608473-710d-43ab-9cf6-80dd79fd27ff",
+      "scoring_basis": "v2 深度模型：财务覆盖与行情日期校验",
+      "segment_id": "segment-5",
+      "version_changed": false,
+      "metric_segment_ids": {
+        "confidence": "segment-5:google-quote-date-v1+hk-calendar-2026+us-calendar-2026",
+        "long_thesis_score": "segment-5",
+        "risk_score": "segment-5"
+      },
+      "pillars": {
+        "hstech_cycle": {
+          "available": true,
+          "score": 6.0
+        },
+        "core_devices": {
+          "available": false,
+          "score": null
+        },
+        "ecosystem_aiot": {
+          "available": true,
+          "score": 90.4
+        },
+        "ev_manufacturing": {
+          "available": true,
+          "score": 32.5
+        },
+        "ai_cloud_models": {
+          "available": true,
+          "score": 62.0
+        },
+        "vla_data_loop": {
+          "available": true,
+          "score": 72.0
+        },
+        "supply_chain": {
+          "available": true,
+          "score": 35.0
+        },
+        "tesla_v3_readthrough": {
+          "available": true,
+          "score": 45.0
+        }
+      },
+      "source_health": {
+        "core_current": true,
+        "counts": {
+          "ok": 15,
+          "ok_fallback": 3,
+          "optional_missing": 4
+        },
+        "markets": {
+          "xiaomi": {
+            "status": "current",
+            "quote_date": "2026-12-02"
+          },
+          "hstech": {
+            "status": "current",
+            "quote_date": "2026-12-02"
+          },
+          "tesla": {
+            "status": "current",
+            "quote_date": "2026-12-02"
+          }
+        }
+      },
+      "break_reasons": [],
+      "change_notes": [],
+      "measurement_break_metrics": [
+        "confidence"
+      ],
+      "measurement_change_notes": [
+        "Q3财务期升级；亏损改用明确前一季对照。风险分仅校验其实际使用的字段，其他模块缺失不再连带隐藏风险分；加分/罚分数值与八权重未改。美股2026假日及半日收盘核验单列。旧评分不回算。"
+      ],
+      "metric_breaks": []
     }
   ]
 }
